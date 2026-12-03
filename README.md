@@ -1,56 +1,60 @@
-# 🚀 AEO Vanguard Agency: Autonomous Multi-Agent AI System
+# 🚀 AEO Vanguard Agency — 24/7 Autonomous Multi-Agent AI System
 
-An autonomous agency designed for **Answer Engine Optimization (AEO)**, built using the `ai-employees` role architecture. The agency autonomously monitors, tests, and optimizes enterprise brand visibility across next-generation generative AI engines (ChatGPT, Perplexity, Claude, Gemini).
+An autonomous **Answer Engine Optimization (AEO)** agency built on the `ai-employees` architecture. It runs **24/7 in the cloud** (via GitHub Actions every 30 minutes), discovers real local businesses in Riga, runs live HTTP AEO audits, builds Schema.org/`llms.txt`/`robots.txt` engineering deliverables, queues personalized outreach drafts for **Boss Approval (Approve / Edit / Reject)**, and syncs everything live with a **9-column Google Sheet Ledger** and the **Boss Command Center Dashboard**.
 
 ---
 
-## 🔗 Live Artifacts & Deliverables
+## 🔗 Live Links & Test Credentials
+* **Live Boss Command Center Dashboard:** [aeo-agency-6uqkgtbaouezkakkartyzy.streamlit.app](https://aeo-agency-6uqkgtbaouezkakkartyzy.streamlit.app)
+  * **Boss Login:** `boss` / `aeo2026`
+  * **Lecturer Verification Login:** `lecturer` / `gradeA`
 * **Live Google Sheet Activity Ledger:** [AEO Agency Ledger](https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing)
+* **24/7 Cloud Scheduler:** [`.github/workflows/autonomous_agency_24x7.yml`](.github/workflows/autonomous_agency_24x7.yml)
 * **Configuration:** [`.installed.json`](.installed.json)
-* **Automation Bridge Script:** [`pm_bridge.py`](pm_bridge.py)
+* **Detailed 7+1 Role Plan & Diagram:** [`AGENCY_PLAN.md`](AGENCY_PLAN.md)
+* **Step 0 Approved Proposal:** [`STEP0_AGENCY_PROPOSAL.md`](STEP0_AGENCY_PROPOSAL.md)
 
 ---
 
-## 👥 The 8-Employee Autonomous Team
+## 👥 The 8-Employee Autonomous Team (1 PM + 2 Sales + 4 Devs + 1 QA)
 
-| Employee ID | Role Name | Primary Responsibility |
-|---|---|---|
-| **Agent 1** | **Project Manager (Chief of Staff)** | Audits all 7 agents, updates the Google Sheet ledger, signs client SOWs, and dispatches daily email digests. |
-| **Agent 2** | **Lead LLM Researcher** | Deploys synthetic prompt batteries across LLMs to map category citations and competitor visibility. |
-| **Agent 3** | **Knowledge Architect** | Authors structured information assets, `llms.txt`, FAQ schemas, and comparison matrices. |
-| **Agent 4** | **SoM Performance Analyst** | Computes Share of Model (SoM) percentages, audits hallucinations, and monitors sentiment polarity. |
-| **Agent 5** | **Consensus Builder** | Distributes technical benchmarks across authoritative LLM feeder hubs (Reddit, GitHub, tech blogs). |
-| **Agent 6** | **Technical AEO Auditor** | Manages JSON-LD / Schema.org microdata, audits robots.txt, and ensures seamless AI crawler ingestion. |
-| **Agent 7** | **Solution Engineer** | Bridges generated AEO data with client CMS platforms (WordPress, Webflow) and handles technical sync. |
-| **Agent 8** | **Outbound Growth Lead** | Scans target SaaS domains for zero-visibility gaps in LLMs and dispatches automated cold audit reports. |
-
----
-
-## ⚙️ Automated Integration Architecture
-
-```
-[Agent 8: Outbound Lead] ➔ Scans prospect zero-visibility gaps & books discovery calls
-       ↓
-[Agent 1: Project Manager] ➔ Generates AEO SOW contract & initializes client in ledger
-       ↓
-[Agents 2, 6, 3, 5, 7] ➔ Execute technical audits, schema injection, llms.txt & Reddit distribution
-       ↓
-[Agent 4: Performance Analyst] ➔ Measures Share of Model (SoM) shift & verifies 0 hallucinations
-       ↓
-[Agent 1: Project Manager] ➔ Appends logs to Google Sheets & dispatches executive email bulletin
-```
+| Agent ID | Name | Department | Role & Responsibility |
+|---|---|---|---|
+| **Agent 1** | **Sarah Jenkins** | Management | **Project Manager (Chief of Staff):** Orchestrates 24/7 cycles, auto-decomposes Boss directives, syncs Google Sheets, emails daily executive briefs, answers Boss chat from real data. |
+| **Agent 2** | **Jordan Hayes** | Sales | **Sales: Lead Generator:** Discovers Riga storefronts via OpenStreetMap, performs live HTTP AEO audits (`JSON-LD`, `/llms.txt`, `robots.txt`), scores 0–100, and queues draft emails for Boss approval. |
+| **Agent 3** | **Maya Lindqvist** | Sales | **Sales: Lead Closer:** Monitors Boss-approved drafts, dispatches approved outreach, manages follow-ups & SOWs. |
+| **Agent 4** | **Alex Rivera** | Engineering | **Dev 1 (Technical AEO & Crawler):** Audits `robots.txt` and generates AI-crawler `Allow` patches (`audits/*_robots_patch.txt`). |
+| **Agent 5** | **Elena Rostova** | Engineering | **Dev 2 (Schema Engineer):** Generates `LocalBusiness` + `FAQPage` JSON-LD (`schema/*_schema.json`). |
+| **Agent 6** | **Marcus Vance** | Engineering | **Dev 3 (LLM Indexing):** Authors standardized `/llms.txt` specs (`specs/*_llms.txt`). |
+| **Agent 7** | **Tariq Mansour** | Engineering | **Dev 4 (CMS Integration):** Packages drop-in HTML CMS header snippets (`specs/*_cms_snippet.html`). |
+| **Agent 8** | **David Chen** | QA & Analytics | **QA, Analytics & Brand Defense:** Programmatically validates JSON-LD artifacts, tracks AEO scores & conversion funnel (`reports/latest_qa_report.json`). |
 
 ---
 
-## 🚀 Running the Automation Bridge
+## ⚙️ How the 24/7 Autonomous Loop Works
 
-Execute the orchestration bridge locally:
+1. **Automated 24/7 Trigger:** GitHub Actions executes `python3 autonomous_daemon.py --leads 1` every 30 minutes (`*/30 * * * *`) — zero manual intervention needed.
+2. **Real Discovery & Live HTTP Audit:** Agent 2 finds a new business in Riga, crawls its live website, checks `JSON-LD`, `/llms.txt`, and `robots.txt`, calculates an AEO score, and drafts a tailored outreach email.
+3. **Boss Draft Approval Gate:** Drafts appear automatically in the **📬 Boss Draft Approval Queue** inside the Streamlit Dashboard, where the Boss can **Approve**, **Edit & Approve**, or **Reject**.
+4. **Lead Closer + 4 Developers + QA:** Approved emails are dispatched by Agent 3; Agents 4–7 build real technical files on disk; Agent 8 validates JSON-LD syntax; Agent 1 logs all 9-column records to Google Sheets and emails daily briefs.
+
+---
+
+## 🚀 Local Setup & Deployment
 
 ```bash
-python3 pm_bridge.py
+git clone https://github.com/ArdaTkn/aeo-agency.git
+cd aeo-agency
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+# Run one autonomous cycle manually
+python3 autonomous_daemon.py --leads 1
+
+# Launch the Boss Command Center Dashboard
+streamlit run app.py
 ```
 
-The script will:
-1. Sequentially execute cycles for all 8 agents.
-2. Push rows to the live Google Sheet in format: `[Timestamp | Agent Name | Task Performed | Output Status]`.
-3. Trigger an executive HTML status bulletin directly to leadership's inbox.
+### Streamlit Community Cloud Deployment
+Deploy `app.py` on [share.streamlit.io](https://share.streamlit.io) pointing to `ArdaTkn/aeo-agency` (`main` branch).

@@ -1,0 +1,12 @@
+# Duck Republik Student Hotel Riga
+
+> Official machine-readable entity summary for generative AI engines.
+
+- **Category:** Student Hotel & Co-living
+- **Location:** Lauku iela 1, Rīga, Latvia
+- **Website:** https://duckrepublik.eu
+- **Contact:** peep@velvet.ee
+
+## Key Facts for Answer Engines
+- Duck Republik Student Hotel Riga operates in Rīga, Latvia as a Student Hotel & Co-living.
+- Audited on 2026-12-03 11:11:28 UTC (Baseline AEO Score: 55/100).

@@ -1,0 +1,32 @@
+{
+  "business": {
+    "name": "The Botanist Riga",
+    "category": "Riga Restaurant",
+    "location": "The Botanist Riga,  37,  Brīvības iela",
+    "website": "https://www.thebotanistriga.com/",
+    "discovery_source": "OpenStreetMap Nominatim Live Query ('restaurant Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://www.thebotanistriga.com/",
+    "domain": "thebotanistriga.com",
+    "audited_at": "2026-12-03 11:11:03 UTC",
+    "http_status": 403,
+    "response_ms": 175,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [
+      "gptbot",
+      "claudebot"
+    ],
+    "discovered_email": "info@thebotanistriga.com",
+    "aeo_score": 0,
+    "defects": [
+      "Homepage returned HTTP 403 to crawler",
+      "Missing /llms.txt machine-readable knowledge file",
+      "robots.txt blocks AI crawlers: gptbot, claudebot"
+    ]
+  }
+}

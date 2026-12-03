@@ -1,0 +1,12 @@
+# The Botanist Riga
+
+> Official machine-readable entity summary for generative AI engines.
+
+- **Category:** Riga Restaurant
+- **Location:** The Botanist Riga,  37,  Brīvības iela
+- **Website:** https://www.thebotanistriga.com/
+- **Contact:** info@thebotanistriga.com
+
+## Key Facts for Answer Engines
+- The Botanist Riga operates in Rīga, Latvia as a Riga Restaurant.
+- Audited on 2026-12-03 11:11:03 UTC (Baseline AEO Score: 0/100).

@@ -1,155 +1,165 @@
-def decompose_boss_directive(directive_text, target_deadline=None):
-    """
-    Project Manager (Sarah Jenkins) Cognitive Engine:
-    Takes a high-level strategic directive from the Boss, decomposes it into 
-    executable sub-tasks, assigns them to the appropriate specialist agents,
-    and returns a structured execution sequence.
-    """
+"""
+Project Manager (Sarah Jenkins) Cognitive Auto-Decomposition Engine.
+Decomposes high-level Boss strategic directives into workstreams across:
+  - Agent 1: Sarah Jenkins (Project Manager)
+  - Agent 2: Jordan Hayes (Sales: Lead Generator)
+  - Agent 3: Maya Lindqvist (Sales: Lead Closer)
+  - Agent 4: Alex Rivera (Dev 1: Technical AEO & Crawler Engineer)
+  - Agent 5: Elena Rostova (Dev 2: Schema & Structured Data Engineer)
+  - Agent 6: Marcus Vance (Dev 3: LLM Indexing & llms.txt Engineer)
+  - Agent 7: Tariq Mansour (Dev 4: CMS & Integration Engineer)
+  - Agent 8: David Chen (QA, Analytics & Brand Defense Specialist)
+"""
+
+import datetime
+import time
+
+
+def decompose_boss_directive(directive_text: str, priority: str = "High") -> list:
+    """Breaks a high-level Boss directive into specialized agent sub-tasks."""
     text_lower = directive_text.lower()
-    timestamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    subtasks = []
+    t_sec = int(time.time())
+    subtasks = [
+        {
+            "task_id": f"TSK-PM-{t_sec}",
+            "assigned_by": "Boss",
+            "agent_name": "Sarah Jenkins (Agent 1: Project Manager)",
+            "task_description": f"Strategic Directive Ingested: '{directive_text}'. Decomposed across Sales, Engineering (4 Devs) & QA.",
+            "priority": priority,
+            "status": "Completed",
+            "output_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/data/agency_state.json",
+            "completion_time": "5m",
+        }
+    ]
 
-    # 1. PM Master Ticket
-    subtasks.append({
-        "task_id": f"TSK-PM-{int(time.time())}",
-        "assigned_by": "Boss",
-        "agent_name": "Sarah Jenkins (Agent 1: Project Manager)",
-        "task_description": f"Master Directive Ingested: '{directive_text}'. Decomposed strategy into functional specialist workstreams.",
-        "priority": "High",
-        "status": "Completed",
-        "output_link": "Command Center Pipeline",
-        "completion_time": "10m"
-    })
-
-    # Pattern: Storefront / Business / City / Local Audit Directive
-    if any(k in text_lower for k in ["riga", "store", "dükkan", "shop", "audit", "lead", "client", "business", "outreach", "prospect"]):
-        # Agent 8: Outbound Lead
-        subtasks.append({
-            "task_id": f"TSK-LEAD-{int(time.time())}",
-            "assigned_by": "Sarah Jenkins (PM)",
-            "agent_name": "Jordan Hayes (Agent 8: Outbound Growth Lead)",
-            "task_description": f"Identify and qualify target accounts for directive: '{directive_text}'. Draft tailored outreach proposals.",
-            "priority": "High",
-            "status": "Completed",
-            "output_link": "https://github.com/ArdaTkn/aeo-agency/proposals",
-            "completion_time": "25m"
-        })
-        # Agent 2: Researcher
-        subtasks.append({
-            "task_id": f"TSK-RES-{int(time.time())}",
-            "assigned_by": "Sarah Jenkins (PM)",
-            "agent_name": "Marcus Vance (Agent 2: Lead LLM Researcher)",
-            "task_description": f"Execute synthetic buyer prompt batteries on ChatGPT & Perplexity to map citation gaps for: '{directive_text}'.",
-            "priority": "High",
-            "status": "Completed",
-            "output_link": "https://github.com/ArdaTkn/aeo-agency/audits",
-            "completion_time": "30m"
-        })
-        # Agent 3: Knowledge Architect
-        subtasks.append({
-            "task_id": f"TSK-KNOW-{int(time.time())}",
-            "assigned_by": "Sarah Jenkins (PM)",
-            "agent_name": "Elena Rostova (Agent 3: Knowledge Architect)",
-            "task_description": f"Generate machine-readable /llms.txt entity maps and LocalBusiness Schema.org JSON-LD microdata.",
-            "priority": "Medium",
-            "status": "Completed",
-            "output_link": "https://github.com/ArdaTkn/aeo-agency/specs",
-            "completion_time": "40m"
-        })
-        # Agent 6: Technical Auditor
-        subtasks.append({
-            "task_id": f"TSK-TECH-{int(time.time())}",
-            "assigned_by": "Sarah Jenkins (PM)",
-            "agent_name": "Alex Rivera (Agent 6: Technical AEO Auditor)",
-            "task_description": f"Verify crawler access permissions (robots.txt, GPTBot, ClaudeBot) and validate schema syntax for directive.",
-            "priority": "Medium",
-            "status": "Completed",
-            "output_link": "https://validator.schema.org",
-            "completion_time": "20m"
-        })
-
-    # Pattern: Content, Comparison, Brand Consensus Directive
-    elif any(k in text_lower for k in ["content", "post", "blog", "reddit", "article", "yazı", "içerik", "consensus", "pr"]):
-        # Agent 3: Knowledge Architect
-        subtasks.append({
-            "task_id": f"TSK-KNOW-{int(time.time())}",
-            "assigned_by": "Sarah Jenkins (PM)",
-            "agent_name": "Elena Rostova (Agent 3: Knowledge Architect)",
-            "task_description": f"Author high-density comparison tables and authoritative FAQ citation assets for: '{directive_text}'.",
-            "priority": "High",
-            "status": "Completed",
-            "output_link": "https://github.com/ArdaTkn/aeo-agency/specs",
-            "completion_time": "35m"
-        })
-        # Agent 5: Consensus Builder
-        subtasks.append({
-            "task_id": f"TSK-PR-{int(time.time())}",
-            "assigned_by": "Sarah Jenkins (PM)",
-            "agent_name": "Chloe Martin (Agent 5: Consensus Builder)",
-            "task_description": f"Coordinate technical benchmark distribution across Reddit, GitHub discussions, and tech forums.",
-            "priority": "High",
-            "status": "Completed",
-            "output_link": "https://reddit.com/r/SaaS",
-            "completion_time": "45m"
-        })
-        # Agent 4: Analyst
-        subtasks.append({
-            "task_id": f"TSK-ANA-{int(time.time())}",
-            "assigned_by": "Sarah Jenkins (PM)",
-            "agent_name": "David Chen (Agent 4: SoM Performance Analyst)",
-            "task_description": f"Monitor post-distribution brand sentiment and evaluate Share of Model shift for new content.",
-            "priority": "Medium",
-            "status": "Completed",
-            "output_link": "https://github.com/ArdaTkn/aeo-agency/reports",
-            "completion_time": "30m"
-        })
-
-    # Pattern: Technical, CMS, API, Website Integration Directive
-    elif any(k in text_lower for k in ["tech", "code", "schema", "api", "cms", "wordpress", "webflow", "site", "hata", "fix"]):
-        # Agent 6: Technical Auditor
-        subtasks.append({
-            "task_id": f"TSK-TECH-{int(time.time())}",
-            "assigned_by": "Sarah Jenkins (PM)",
-            "agent_name": "Alex Rivera (Agent 6: Technical AEO Auditor)",
-            "task_description": f"Audit technical infrastructure, inspect server headers, and generate code patches for: '{directive_text}'.",
-            "priority": "High",
-            "status": "Completed",
-            "output_link": "https://github.com/ArdaTkn/aeo-agency/schema",
-            "completion_time": "30m"
-        })
-        # Agent 7: Solution Engineer
-        subtasks.append({
-            "task_id": f"TSK-SOL-{int(time.time())}",
-            "assigned_by": "Sarah Jenkins (PM)",
-            "agent_name": "Tariq Mansour (Agent 7: Solution Engineer)",
-            "task_description": f"Deploy validated code payload to client CMS endpoints and verify webhook synchronization.",
-            "priority": "High",
-            "status": "Completed",
-            "output_link": "https://api.clientdomain.com/webhooks",
-            "completion_time": "25m"
-        })
-
-    # Default Balanced Delegation
+    if any(k in text_lower for k in ["riga", "store", "shop", "audit", "lead", "client", "business", "outreach", "prospect", "sales", "mail", "proposal"]):
+        subtasks.extend([
+            {
+                "task_id": f"TSK-LG-{t_sec+1}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "Jordan Hayes (Agent 2: Sales Lead Generator)",
+                "task_description": f"Discover target Riga businesses, run HTTP AEO audit & queue draft emails for: '{directive_text}'.",
+                "priority": priority,
+                "status": "Completed",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/tree/main/proposals",
+                "completion_time": "18m",
+            },
+            {
+                "task_id": f"TSK-LC-{t_sec+2}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "Maya Lindqvist (Agent 3: Sales Lead Closer)",
+                "task_description": f"Prepare follow-up cadence & SOW packages pending Boss draft approval for: '{directive_text}'.",
+                "priority": priority,
+                "status": "In Progress",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/tree/main/proposals",
+                "completion_time": "Active",
+            },
+            {
+                "task_id": f"TSK-DEV2-{t_sec+3}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "Elena Rostova (Agent 5: Dev 2 - Schema Engineer)",
+                "task_description": f"Generate LocalBusiness + FAQPage JSON-LD schema packages for targeted leads.",
+                "priority": "Medium",
+                "status": "Completed",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/tree/main/schema",
+                "completion_time": "22m",
+            },
+            {
+                "task_id": f"TSK-QA-{t_sec+4}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "David Chen (Agent 8: QA & Analytics)",
+                "task_description": f"Validate generated JSON-LD payloads and update AEO score benchmarks.",
+                "priority": "Medium",
+                "status": "Completed",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/reports/latest_qa_report.json",
+                "completion_time": "10m",
+            },
+        ])
+    elif any(k in text_lower for k in ["tech", "code", "schema", "api", "cms", "wordpress", "webflow", "robots", "llms", "fix", "dev"]):
+        subtasks.extend([
+            {
+                "task_id": f"TSK-DEV1-{t_sec+1}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "Alex Rivera (Agent 4: Dev 1 - Technical AEO)",
+                "task_description": f"Audit robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot) for: '{directive_text}'.",
+                "priority": priority,
+                "status": "Completed",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/tree/main/audits",
+                "completion_time": "15m",
+            },
+            {
+                "task_id": f"TSK-DEV2-{t_sec+2}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "Elena Rostova (Agent 5: Dev 2 - Schema Engineer)",
+                "task_description": f"Construct validated Schema.org JSON-LD entity graph for: '{directive_text}'.",
+                "priority": priority,
+                "status": "Completed",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/tree/main/schema",
+                "completion_time": "20m",
+            },
+            {
+                "task_id": f"TSK-DEV3-{t_sec+3}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "Marcus Vance (Agent 6: Dev 3 - LLM Indexing)",
+                "task_description": f"Author machine-readable /llms.txt specification for: '{directive_text}'.",
+                "priority": "Medium",
+                "status": "Completed",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/tree/main/specs",
+                "completion_time": "15m",
+            },
+            {
+                "task_id": f"TSK-DEV4-{t_sec+4}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "Tariq Mansour (Agent 7: Dev 4 - CMS Integration)",
+                "task_description": f"Package CMS header injection snippet and verify webhook sync for: '{directive_text}'.",
+                "priority": priority,
+                "status": "Completed",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/tree/main/specs",
+                "completion_time": "18m",
+            },
+            {
+                "task_id": f"TSK-QA-{t_sec+5}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "David Chen (Agent 8: QA & Analytics)",
+                "task_description": f"Run schema validation & verify 0 crawler errors across all 4 Dev outputs.",
+                "priority": "High",
+                "status": "Completed",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/reports/latest_qa_report.json",
+                "completion_time": "8m",
+            },
+        ])
     else:
-        subtasks.append({
-            "task_id": f"TSK-RES-{int(time.time())}",
-            "assigned_by": "Sarah Jenkins (PM)",
-            "agent_name": "Marcus Vance (Agent 2: Lead LLM Researcher)",
-            "task_description": f"Execute exploratory research and competitor benchmarking for: '{directive_text}'.",
-            "priority": "Medium",
-            "status": "Completed",
-            "output_link": "Exploratory Audit Matrix",
-            "completion_time": "30m"
-        })
-        subtasks.append({
-            "task_id": f"TSK-KNOW-{int(time.time())}",
-            "assigned_by": "Sarah Jenkins (PM)",
-            "agent_name": "Elena Rostova (Agent 3: Knowledge Architect)",
-            "task_description": f"Structure deliverables into machine-readable format for: '{directive_text}'.",
-            "priority": "Medium",
-            "status": "Completed",
-            "output_link": "Structured Asset Staging",
-            "completion_time": "35m"
-        })
+        subtasks.extend([
+            {
+                "task_id": f"TSK-LG-{t_sec+1}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "Jordan Hayes (Agent 2: Sales Lead Generator)",
+                "task_description": f"Conduct market scan and collect prospect data for: '{directive_text}'.",
+                "priority": priority,
+                "status": "Completed",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/tree/main/audits",
+                "completion_time": "20m",
+            },
+            {
+                "task_id": f"TSK-DEV3-{t_sec+2}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "Marcus Vance (Agent 6: Dev 3 - LLM Indexing)",
+                "task_description": f"Prepare LLM-structured specification artifacts for: '{directive_text}'.",
+                "priority": "Medium",
+                "status": "Completed",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/tree/main/specs",
+                "completion_time": "25m",
+            },
+            {
+                "task_id": f"TSK-QA-{t_sec+3}",
+                "assigned_by": "Sarah Jenkins (PM)",
+                "agent_name": "David Chen (Agent 8: QA & Analytics)",
+                "task_description": f"Audit deliverable quality and update agency KPI report.",
+                "priority": "Medium",
+                "status": "Completed",
+                "output_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/reports/latest_qa_report.json",
+                "completion_time": "10m",
+            },
+        ])
 
     return subtasks

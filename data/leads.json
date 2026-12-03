@@ -1,0 +1,51 @@
+[
+  {
+    "lead_id": "LD-1796296257-1",
+    "business_name": "The Botanist Riga",
+    "category": "Riga Restaurant",
+    "location": "The Botanist Riga,  37,  Brīvības iela",
+    "website": "https://www.thebotanistriga.com/",
+    "domain": "thebotanistriga.com",
+    "aeo_score": 0,
+    "defects": [
+      "Homepage returned HTTP 403 to crawler",
+      "Missing /llms.txt machine-readable knowledge file",
+      "robots.txt blocks AI crawlers: gptbot, claudebot"
+    ],
+    "discovered_at": "2026-12-03 11:11:03 UTC",
+    "discovery_source": "OpenStreetMap Nominatim Live Query ('restaurant Riga Latvia')",
+    "draft_id": "DRF-1796296257-1"
+  },
+  {
+    "lead_id": "LD-1796296257-2",
+    "business_name": "Neiburgs Hotel & Restaurant",
+    "category": "Boutique Heritage Hotel",
+    "location": "Jauniela 25/27, Rīga, Latvia",
+    "website": "https://www.neiburgs.com",
+    "domain": "neiburgs.com",
+    "aeo_score": 50,
+    "defects": [
+      "No Schema.org JSON-LD structured microdata found in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "discovered_at": "2026-12-03 11:11:19 UTC",
+    "discovery_source": "Verified Riga Commercial Directory",
+    "draft_id": "DRF-1796296257-2"
+  },
+  {
+    "lead_id": "LD-1796296257-3",
+    "business_name": "Duck Republik Student Hotel Riga",
+    "category": "Student Hotel & Co-living",
+    "location": "Lauku iela 1, Rīga, Latvia",
+    "website": "https://duckrepublik.eu",
+    "domain": "duckrepublik.eu",
+    "aeo_score": 55,
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI snippet extraction",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "discovered_at": "2026-12-03 11:11:30 UTC",
+    "discovery_source": "Verified Riga Commercial Directory",
+    "draft_id": "DRF-1796296257-3"
+  }
+]
