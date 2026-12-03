@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Rīgas vēstures un kuģniecības muzejs",
+    "category": "Riga Museum",
+    "city": "Riga",
+    "location": "Rīgas vēstures un kuģniecības muzejs,  4,  Palasta iela",
+    "website": "https://www.rigamuz.lv",
+    "osm_phone": "+ 371 67 356676",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://www.rigamuz.lv",
+    "domain": "rigamuz.lv",
+    "audited_at": "2026-12-03 12:38:32 UTC",
+    "http_status": 200,
+    "response_ms": 183,
+    "title": "Rīgas vēstures un kuģniecības muzejs",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@rigamuz.lv",
+    "phone": "+ 371 67 356676",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+v%C4%93stures+un+ku%C4%A3niec%C4%ABbas+muzejs+R%C4%ABgas+v%C4%93stures+un+ku%C4%A3niec%C4%ABbas+muzejs%2C++4%2C++Palasta+iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

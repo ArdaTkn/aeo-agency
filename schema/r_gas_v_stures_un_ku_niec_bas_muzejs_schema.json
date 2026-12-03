@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Rīgas vēstures un kuģniecības muzejs",
+      "url": "https://www.rigamuz.lv",
+      "telephone": "+ 371 67 356676",
+      "email": "info@rigamuz.lv",
+      "description": "Rīgas vēstures un kuģniecības muzejs — Riga Museum in Rīgas vēstures un kuģniecības muzejs,  4,  Palasta iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rīgas vēstures un kuģniecības muzejs,  4,  Palasta iela",
+        "addressLocality": "Riga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Rīgas vēstures un kuģniecības muzejs for Riga Museum in Riga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rīgas vēstures un kuģniecības muzejs operates at Rīgas vēstures un kuģniecības muzejs,  4,  Palasta iela providing verified Riga Museum services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -27,7 +27,7 @@ jobs:
 
       - name: Execute 8-Agent Autonomous Cycle
         run: |
-          python3 autonomous_daemon.py --leads 1
+          python3 autonomous_daemon.py --leads 5
 
       - name: Commit and Push 24/7 Telemetry & Artifacts
         run: |

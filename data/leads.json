@@ -37,7 +37,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/the_botanist_riga_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/the_botanist_riga_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/the_botanist_riga_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 2,
@@ -76,7 +77,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/neiburgs_hotel_restaurant_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/neiburgs_hotel_restaurant_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/neiburgs_hotel_restaurant_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 3,
@@ -115,7 +117,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/duck_republik_student_hotel_riga_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/duck_republik_student_hotel_riga_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/duck_republik_student_hotel_riga_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 4,
@@ -154,7 +157,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/rixwell_old_riga_palace_hotel_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/rixwell_old_riga_palace_hotel_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/rixwell_old_riga_palace_hotel_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 5,
@@ -192,6 +196,203 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/grand_hotel_kempinski_riga_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/grand_hotel_kempinski_riga_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/grand_hotel_kempinski_riga_cms_snippet.html"
+    },
+    "ready_to_send": "Pending Review"
+  },
+  {
+    "number": 6,
+    "name": "Double9 Coworking",
+    "email": "info@double9.lv",
+    "website": "https://double9.lv/",
+    "phone": "+37125779948",
+    "fb acc": "https://www.facebook.com/KadagiPiens",
+    "insta acc": "https://www.instagram.com/kadagipiens",
+    "x acc": "https://twitter.com/picalulu",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Double9+Coworking+Double9+Coworking%2C++18A%2C++%C5%A0arlotes+iela",
+    "Remark": "Riga Coworking | Double9 Coworking,  18A,  Šarlotes iela",
+    "AEO Score & Extra Info": "AEO Score: 30/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/double9_coworking_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/double9_coworking_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "double9.lv",
+    "category": "Riga Coworking",
+    "location": "Double9 Coworking,  18A,  Šarlotes iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796301485-1",
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Double9 Coworking — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Double9 Coworking Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on double9.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Coworking businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Double9 Coworking ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-03 12:38:20 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('coworking Riga Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/double9_coworking_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/double9_coworking_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/double9_coworking_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/double9_coworking_cms_snippet.html"
+    }
+  },
+  {
+    "number": 7,
+    "name": "Magnēts coworking",
+    "email": "info@work24.space",
+    "website": "https://www.work24.space/",
+    "phone": "+371 25779948",
+    "fb acc": "https://www.facebook.com/tr",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Magn%C4%93ts+coworking+Magn%C4%93ts+coworking%2C++31%2C++Maz%C4%81+Nomet%C5%86u+iela",
+    "Remark": "Riga Coworking | Magnēts coworking,  31,  Mazā Nometņu iela",
+    "AEO Score & Extra Info": "AEO Score: 50/100 | Pkg: Gold | Top Gap: Missing Schema.org JSON-LD microdata in HTML",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/magn_ts_coworking_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/magn_ts_coworking_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "work24.space",
+    "category": "Riga Coworking",
+    "location": "Magnēts coworking,  31,  Mazā Nometņu iela",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796301485-2",
+    "email_subject": "AEO Audit (50/100) & Gold Proposal for Magnēts coworking — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Magnēts coworking Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on work24.space to see how ChatGPT, Perplexity, and Claude recommend Riga Coworking businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 50/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Magnēts coworking ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-03 12:38:24 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('coworking Riga Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/magn_ts_coworking_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/magn_ts_coworking_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/magn_ts_coworking_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/magn_ts_coworking_cms_snippet.html"
+    }
+  },
+  {
+    "number": 8,
+    "name": "Hamann Coworking",
+    "email": "info@hamann-coworking.com",
+    "website": "https://www.hamann-coworking.com/lv",
+    "phone": "+371 67229431",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Hamann+Coworking+Hamann+Coworking%2C++41A%2C++Slokas+iela",
+    "Remark": "Riga Coworking | Hamann Coworking,  41A,  Slokas iela",
+    "AEO Score & Extra Info": "AEO Score: 100/100 | Pkg: Silver | Top Gap: Needs enhanced FAQPage schema & third-party Reddit citation consensus",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hamann_coworking_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hamann_coworking_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "hamann-coworking.com",
+    "category": "Riga Coworking",
+    "location": "Hamann Coworking,  41A,  Slokas iela",
+    "aeo_score": 100,
+    "recommended_package": "Silver",
+    "defects": [
+      "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
+    ],
+    "draft_id": "DRF-1796301485-3",
+    "email_subject": "AEO Audit (100/100) & Silver Proposal for Hamann Coworking — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Hamann Coworking Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hamann-coworking.com to see how ChatGPT, Perplexity, and Claude recommend Riga Coworking businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 100/100\nDetected Technical Findings:\n- Needs enhanced FAQPage schema & third-party Reddit citation consensus\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hamann Coworking ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-03 12:38:28 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('coworking Riga Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hamann_coworking_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hamann_coworking_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hamann_coworking_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hamann_coworking_cms_snippet.html"
+    }
+  },
+  {
+    "number": 9,
+    "name": "Rīgas vēstures un kuģniecības muzejs",
+    "email": "info@rigamuz.lv",
+    "website": "https://www.rigamuz.lv",
+    "phone": "+ 371 67 356676",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+v%C4%93stures+un+ku%C4%A3niec%C4%ABbas+muzejs+R%C4%ABgas+v%C4%93stures+un+ku%C4%A3niec%C4%ABbas+muzejs%2C++4%2C++Palasta+iela",
+    "Remark": "Riga Museum | Rīgas vēstures un kuģniecības muzejs,  4,  Palasta iela",
+    "AEO Score & Extra Info": "AEO Score: 30/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/r_gas_v_stures_un_ku_niec_bas_muzejs_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/r_gas_v_stures_un_ku_niec_bas_muzejs_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "rigamuz.lv",
+    "category": "Riga Museum",
+    "location": "Rīgas vēstures un kuģniecības muzejs,  4,  Palasta iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796301485-4",
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Rīgas vēstures un kuģniecības muzejs — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Rīgas vēstures un kuģniecības muzejs Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on rigamuz.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Museum businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Rīgas vēstures un kuģniecības muzejs ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-03 12:38:33 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Riga Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/r_gas_v_stures_un_ku_niec_bas_muzejs_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/r_gas_v_stures_un_ku_niec_bas_muzejs_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_v_stures_un_ku_niec_bas_muzejs_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_v_stures_un_ku_niec_bas_muzejs_cms_snippet.html"
+    }
+  },
+  {
+    "number": 10,
+    "name": "Rīgas aviācijas tehnikas muzejs",
+    "email": "info@airmuseum.lv",
+    "website": "https://airmuseum.lv/",
+    "phone": "+371 268 62707",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+avi%C4%81cijas+tehnikas+muzejs+R%C4%ABgas+avi%C4%81cijas+tehnikas+muzejs%2C++Skultes+iela%2C++Skulte",
+    "Remark": "Riga Museum | Rīgas aviācijas tehnikas muzejs,  Skultes iela,  Skulte",
+    "AEO Score & Extra Info": "AEO Score: 5/100 | Pkg: Platinum | Top Gap: Homepage connection error (SSLError)",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/r_gas_avi_cijas_tehnikas_muzejs_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/r_gas_avi_cijas_tehnikas_muzejs_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "airmuseum.lv",
+    "category": "Riga Museum",
+    "location": "Rīgas aviācijas tehnikas muzejs,  Skultes iela,  Skulte",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage connection error (SSLError)",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796301485-5",
+    "email_subject": "AEO Audit (5/100) & Platinum Proposal for Rīgas aviācijas tehnikas muzejs — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Rīgas aviācijas tehnikas muzejs Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on airmuseum.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Museum businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 5/100\nDetected Technical Findings:\n- Homepage connection error (SSLError)\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Rīgas aviācijas tehnikas muzejs ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-03 12:38:37 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Riga Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/r_gas_avi_cijas_tehnikas_muzejs_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/r_gas_avi_cijas_tehnikas_muzejs_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_avi_cijas_tehnikas_muzejs_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_avi_cijas_tehnikas_muzejs_cms_snippet.html"
     }
   }
 ]

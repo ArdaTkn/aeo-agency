@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Rīgas aviācijas tehnikas muzejs",
+    "category": "Riga Museum",
+    "city": "Riga",
+    "location": "Rīgas aviācijas tehnikas muzejs,  Skultes iela,  Skulte",
+    "website": "https://airmuseum.lv/",
+    "osm_phone": "+371 268 62707",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://airmuseum.lv/",
+    "domain": "airmuseum.lv",
+    "audited_at": "2026-12-03 12:38:37 UTC",
+    "http_status": null,
+    "response_ms": null,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": null,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@airmuseum.lv",
+    "phone": "+371 268 62707",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+avi%C4%81cijas+tehnikas+muzejs+R%C4%ABgas+avi%C4%81cijas+tehnikas+muzejs%2C++Skultes+iela%2C++Skulte",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage connection error (SSLError)",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

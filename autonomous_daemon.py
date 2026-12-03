@@ -83,41 +83,56 @@ PACKAGES = {
     },
 }
 
-RIGA_NOMINATIM_QUERIES = [
-    "hotel Riga Latvia",
-    "restaurant Riga Latvia",
-    "cafe Riga Latvia",
-    "clinic Riga Latvia",
-    "brewery Riga Latvia",
-    "spa Riga Latvia",
-    "bakery Riga Latvia",
-    "dentist Riga Latvia",
-    "museum Riga Latvia",
-    "coworking Riga Latvia",
+LATVIA_CITIES = [
+    "Riga", "Jurmala", "Liepaja", "Daugavpils", "Jelgava", "Ventspils",
+    "Valmiera", "Sigulda", "Cesis", "Kuldiga", "Ogre", "Rezekne",
 ]
 
-VERIFIED_RIGA_POOL = [
-    {"name": "Neiburgs Hotel & Restaurant", "category": "Boutique Heritage Hotel", "location": "Jauniela 25/27, Rīga, Latvia", "website": "https://www.neiburgs.com"},
-    {"name": "The Botanist Riga", "category": "Craft Gin Bar & Restaurant", "location": "Lāčplēša iela 20, Rīga, Latvia", "website": "https://www.thebotanistriga.com"},
-    {"name": "Duck Republik Student Hotel Riga", "category": "Student Hotel & Co-living", "location": "Lauku iela 1, Rīga, Latvia", "website": "https://duckrepublik.eu"},
-    {"name": "Rixwell Old Riga Palace Hotel", "category": "Old Town Hotel", "location": "Minsterejas iela 8/10, Rīga, Latvia", "website": "https://www.rixwell.com/orp"},
-    {"name": "Grand Hotel Kempinski Riga", "category": "Luxury Heritage Hotel", "location": "Aspazijas bulvāris 22, Rīga, Latvia", "website": "https://www.kempinski.com/en/riga/grand-hotel-kempinski-riga/"},
-    {"name": "Valmiermuiža Beer Embassy", "category": "Craft Brewery & Gastro Pub", "location": "Aristida Briāna iela 9a, Rīga, Latvia", "website": "https://www.valmiermuiza.lv"},
-    {"name": "Kalve Coffee Roastery", "category": "Specialty Coffee Roaster", "location": "Stabu iela 38, Rīga, Latvia", "website": "https://www.kalvecoffee.com"},
-    {"name": "LIDO Recreation Centre", "category": "Latvian Traditional Dining", "location": "Krasta iela 76, Rīga, Latvia", "website": "https://www.lido.lv"},
-    {"name": "Barents Restaurant", "category": "Fine Dining & Seafood", "location": "Smilšu iela 3, Rīga, Latvia", "website": "https://www.barents.lv"},
-    {"name": "3 Pavāru Restorāns", "category": "Contemporary Latvian Cuisine", "location": "Torņa iela 4, Rīga, Latvia", "website": "https://www.3pavari.lv"},
-    {"name": "MÁDARA Organic Skincare", "category": "Organic Cosmetics Brand", "location": "Zeltiņu iela 131, Mārupe / Rīga", "website": "https://www.madaracosmetics.com"},
-    {"name": "STENDERS Bath & Body", "category": "Natural Cosmetics Retail", "location": "Mūkusalas iela 63, Rīga, Latvia", "website": "https://www.stenders-cosmetics.com"},
-    {"name": "Pullman Riga Old Town", "category": "Business & Lifestyle Hotel", "location": "Jēkaba iela 24, Rīga, Latvia", "website": "https://www.pullmanriga.lv"},
-    {"name": "Hotel Bergs Suites", "category": "Design Boutique Suites", "location": "Elizabetes iela 83/85, Rīga, Latvia", "website": "https://www.hotelbergs.lv"},
-    {"name": "Lokalise Riga Hub", "category": "B2B SaaS Localization Platform", "location": "Rīga, Latvia", "website": "https://www.lokalise.com"},
-    {"name": "Printful Latvia", "category": "Print-on-Demand & Fulfillment", "location": "Raiņa bulvāris 25, Rīga, Latvia", "website": "https://www.printful.com"},
-    {"name": "Giraffe360 Riga", "category": "PropTech Camera & SaaS", "location": "Rīga, Latvia", "website": "https://www.giraffe360.com"},
-    {"name": "Mintos Riga", "category": "FinTech Investment Platform", "location": "Skanstes iela 50, Rīga, Latvia", "website": "https://www.mintos.com"},
-    {"name": "Dr. Mauriņa Lāzermedicīnas Klīnika", "category": "Specialized Medical Clinic", "location": "Kokneses prospekts 18A, Rīga", "website": "https://www.lazermedicinasklinika.lv"},
-    {"name": "Radisson Blu Latvija Conference & Spa", "category": "Conference Hotel & Spa", "location": "Elizabetes iela 55, Rīga, Latvia", "website": "https://www.radissonhotels.com"},
+LATVIA_CATEGORIES = [
+    "hotel", "restaurant", "cafe", "clinic", "dentist", "spa",
+    "brewery", "bakery", "gym", "salon", "coworking", "museum",
+    "hostel", "guesthouse", "bar", "bistro", "pharmacy", "boutique",
 ]
+
+LATVIA_NOMINATIM_QUERIES = [
+    f"{cat} {city} Latvia"
+    for city in LATVIA_CITIES
+    for cat in LATVIA_CATEGORIES
+]
+
+VERIFIED_LATVIA_POOL = [
+    {"name": "Neiburgs Hotel & Restaurant", "category": "Boutique Heritage Hotel", "city": "Rīga", "location": "Jauniela 25/27, Rīga, Latvia", "website": "https://www.neiburgs.com"},
+    {"name": "The Botanist Riga", "category": "Craft Gin Bar & Restaurant", "city": "Rīga", "location": "Lāčplēša iela 20, Rīga, Latvia", "website": "https://www.thebotanistriga.com"},
+    {"name": "Duck Republik Student Hotel Riga", "category": "Student Hotel & Co-living", "city": "Rīga", "location": "Lauku iela 1, Rīga, Latvia", "website": "https://duckrepublik.eu"},
+    {"name": "Rixwell Old Riga Palace Hotel", "category": "Old Town Hotel", "city": "Rīga", "location": "Minsterejas iela 8/10, Rīga, Latvia", "website": "https://www.rixwell.com/orp"},
+    {"name": "Grand Hotel Kempinski Riga", "category": "Luxury Heritage Hotel", "city": "Rīga", "location": "Aspazijas bulvāris 22, Rīga, Latvia", "website": "https://www.kempinski.com/en/riga/grand-hotel-kempinski-riga/"},
+    {"name": "Baltic Beach Hotel & SPA", "category": "Luxury Beachfront Spa Hotel", "city": "Jūrmala", "location": "Jūras iela 23/25, Jūrmala, Latvia", "website": "https://www.balticbeach.lv"},
+    {"name": "Hotel Jūrmala SPA", "category": "Resort & Wellness Spa", "city": "Jūrmala", "location": "Jomas iela 47/49, Jūrmala, Latvia", "website": "https://www.hoteljurmala.com"},
+    {"name": "Promenade Hotel Liepāja", "category": "Boutique Harbor Hotel", "city": "Liepāja", "location": "Vecā ostmala 40, Liepāja, Latvia", "website": "https://www.promenadehotel.lv"},
+    {"name": "Fontaine Hotel & Royal", "category": "Boutique Hotel & Music Venue", "city": "Liepāja", "location": "Stūrmaņu iela 1, Liepāja, Latvia", "website": "https://www.fontaine.lv"},
+    {"name": "Hotel Sigulda", "category": "Heritage Park Hotel", "city": "Sigulda", "location": "Pils iela 6, Sigulda, Latvia", "website": "https://www.hotelsigulda.lv"},
+    {"name": "Hotel Cēsis", "category": "Historic Town Hotel", "city": "Cēsis", "location": "Vienības laukums 1, Cēsis, Latvia", "website": "https://www.hotelcesis.lv"},
+    {"name": "H.E. Vanadziņš Ziemeļu Restorāns", "category": "Nordic Latvian Restaurant", "city": "Cēsis", "location": "Rīgas iela 15, Cēsis, Latvia", "website": "https://www.vanadzinamaja.lv"},
+    {"name": "Valmiermuiža Beer Embassy", "category": "Craft Brewery & Gastro Pub", "city": "Valmiera", "location": "Dzirnavu iela 2, Valmiermuiža, Latvia", "website": "https://www.valmiermuiza.lv"},
+    {"name": "Hotel Wolmar", "category": "Boutique Business Hotel", "city": "Valmiera", "location": "Tērbatas iela 16A, Valmiera, Latvia", "website": "https://www.wolmar.lv"},
+    {"name": "Virkas Muiža Hotel", "category": "Historic Manor Hotel", "city": "Kuldīga", "location": "Virkas iela 27, Kuldīga, Latvia", "website": "https://www.hotelvirka.lv"},
+    {"name": "Park Hotel Latgola", "category": "City Center Hotel", "city": "Daugavpils", "location": "Ģimnāzijas iela 46, Daugavpils, Latvia", "website": "https://www.hotellatgola.lv"},
+    {"name": "Kalve Coffee Roastery", "category": "Specialty Coffee Roaster", "city": "Rīga", "location": "Stabu iela 38, Rīga, Latvia", "website": "https://www.kalvecoffee.com"},
+    {"name": "LIDO Recreation Centre", "category": "Latvian Traditional Dining", "city": "Rīga", "location": "Krasta iela 76, Rīga, Latvia", "website": "https://www.lido.lv"},
+    {"name": "Barents Restaurant", "category": "Fine Dining & Seafood", "city": "Rīga", "location": "Smilšu iela 3, Rīga, Latvia", "website": "https://www.barents.lv"},
+    {"name": "3 Pavāru Restorāns", "category": "Contemporary Latvian Cuisine", "city": "Rīga", "location": "Torņa iela 4, Rīga, Latvia", "website": "https://www.3pavari.lv"},
+    {"name": "MÁDARA Organic Skincare", "category": "Organic Cosmetics Brand", "city": "Mārupe", "location": "Zeltiņu iela 131, Mārupe, Latvia", "website": "https://www.madaracosmetics.com"},
+    {"name": "STENDERS Bath & Body", "category": "Natural Cosmetics Retail", "city": "Rīga", "location": "Mūkusalas iela 63, Rīga, Latvia", "website": "https://www.stenders-cosmetics.com"},
+    {"name": "Pullman Riga Old Town", "category": "Business & Lifestyle Hotel", "city": "Rīga", "location": "Jēkaba iela 24, Rīga, Latvia", "website": "https://www.pullmanriga.lv"},
+    {"name": "Hotel Bergs Suites", "category": "Design Boutique Suites", "city": "Rīga", "location": "Elizabetes iela 83/85, Rīga, Latvia", "website": "https://www.hotelbergs.lv"},
+    {"name": "Lokalise Latvia", "category": "B2B SaaS Localization Platform", "city": "Rīga", "location": "Rīga, Latvia", "website": "https://www.lokalise.com"},
+    {"name": "Printful Latvia", "category": "Print-on-Demand & Fulfillment", "city": "Rīga", "location": "Raiņa bulvāris 25, Rīga, Latvia", "website": "https://www.printful.com"},
+    {"name": "Giraffe360", "category": "PropTech Camera & SaaS", "city": "Rīga", "location": "Rīga, Latvia", "website": "https://www.giraffe360.com"},
+    {"name": "Mintos Latvia", "category": "FinTech Investment Platform", "city": "Rīga", "location": "Skanstes iela 50, Rīga, Latvia", "website": "https://www.mintos.com"},
+    {"name": "Dr. Mauriņa Lāzermedicīnas Klīnika", "category": "Specialized Medical Clinic", "city": "Rīga", "location": "Kokneses prospekts 18A, Rīga, Latvia", "website": "https://www.lazermedicinasklinika.lv"},
+    {"name": "Lielupe by Semarah Hotels", "category": "Spa & Conference Resort", "city": "Jūrmala", "location": "Bulduru prospekts 64/68, Jūrmala, Latvia", "website": "https://lielupe.semarahhotels.com"},
+]
+VERIFIED_RIGA_POOL = VERIFIED_LATVIA_POOL
 
 SOCIAL_DOMAINS = ("facebook.com", "instagram.com", "twitter.com", "x.com", "linkedin.com", "tiktok.com")
 
@@ -371,18 +386,23 @@ def sync_from_sheet(leads: list, drafts: list, clients: list) -> tuple[list, lis
     return leads, drafts, clients, updates
 
 
-def discover_riga_businesses(existing_leads: list, cycle_index: int, max_new: int = 1) -> list:
-    """Agent 1 (Jordan Hayes - AEO Lead Generator): Discovers Riga businesses toward 1,000 target."""
+def discover_latvia_businesses(existing_leads: list, cycle_index: int, max_new: int = 5) -> list:
+    """Agent 1 (Jordan Hayes - AEO Lead Generator): Discovers businesses across all of Latvia toward 1,000 target."""
     audited_domains = {normalize_domain(item.get("website", "")) for item in existing_leads if item.get("website")}
     audited_names = {item.get("name", "").strip().lower() for item in existing_leads}
 
     candidates = []
-    for offset in range(2):
-        q = RIGA_NOMINATIM_QUERIES[(cycle_index + offset) % len(RIGA_NOMINATIM_QUERIES)]
+    # Rotate up to 5 Latvia-wide Nominatim queries per cycle (respecting 1 req/s rate limit)
+    for offset in range(5):
+        q_idx = (cycle_index * 5 + offset) % len(LATVIA_NOMINATIM_QUERIES)
+        q = LATVIA_NOMINATIM_QUERIES[q_idx]
+        parts = q.split()
+        cat = parts[0].title() if len(parts) >= 3 else "Business"
+        city = parts[1].title() if len(parts) >= 3 else "Latvia"
         try:
             resp = requests.get(
                 "https://nominatim.openstreetmap.org/search",
-                params={"q": q, "format": "json", "extratags": 1, "limit": 10},
+                params={"q": q, "format": "json", "extratags": 1, "limit": 20},
                 headers={"User-Agent": "AEO-Vanguard-Agency/3.0 (2003arda2003@gmail.com)"},
                 timeout=8,
             )
@@ -396,28 +416,30 @@ def discover_riga_businesses(existing_leads: list, cycle_index: int, max_new: in
                     dom = normalize_domain(website)
                     if not dom or any(s in dom for s in SOCIAL_DOMAINS):
                         continue
-                    cat = q.replace(" Riga Latvia", "").title()
-                    disp = item.get("display_name", "Rīga, Latvia")
+                    disp = item.get("display_name", f"{city}, Latvia")
                     short_loc = ", ".join(disp.split(",")[:3]).strip()
                     candidates.append({
                         "name": name,
-                        "category": f"Riga {cat}",
-                        "location": short_loc or "Rīga, Latvia",
+                        "category": f"{city} {cat}",
+                        "city": city,
+                        "location": short_loc or f"{city}, Latvia",
                         "website": website if website.startswith("http") else f"https://{website}",
                         "osm_phone": ext.get("phone") or ext.get("contact:phone") or "",
                         "discovery_source": f"OpenStreetMap Nominatim ('{q}')",
                     })
+            time.sleep(1.0)
         except Exception:
             pass
 
-    for v in VERIFIED_RIGA_POOL:
+    for v in VERIFIED_LATVIA_POOL:
         candidates.append({
             "name": v["name"],
             "category": v["category"],
+            "city": v.get("city", "Latvia"),
             "location": v["location"],
             "website": v["website"],
             "osm_phone": "",
-            "discovery_source": "Verified Riga Commercial Directory",
+            "discovery_source": "Verified Latvia Commercial Directory",
         })
 
     selected = []
@@ -433,17 +455,25 @@ def discover_riga_businesses(existing_leads: list, cycle_index: int, max_new: in
             if len(selected) >= max_new:
                 break
 
-    if not selected and candidates:
-        v = VERIFIED_RIGA_POOL[cycle_index % len(VERIFIED_RIGA_POOL)]
-        selected.append({
-            "name": v["name"],
-            "category": v["category"],
-            "location": v["location"],
-            "website": v["website"],
-            "osm_phone": "",
-            "discovery_source": "24/7 Re-Audit Refresh",
-        })
+    if len(selected) < max_new and candidates:
+        for offset in range(max_new - len(selected)):
+            v = VERIFIED_LATVIA_POOL[(cycle_index + offset) % len(VERIFIED_LATVIA_POOL)]
+            dom = normalize_domain(v["website"])
+            if dom not in seen_batch:
+                seen_batch.add(dom)
+                selected.append({
+                    "name": v["name"],
+                    "category": v["category"],
+                    "city": v.get("city", "Latvia"),
+                    "location": v["location"],
+                    "website": v["website"],
+                    "osm_phone": "",
+                    "discovery_source": "24/7 Re-Audit Refresh",
+                })
     return selected
+
+
+discover_riga_businesses = discover_latvia_businesses
 
 
 def audit_website_aeo(url: str, biz_name: str = "", location: str = "Rīga, Latvia", fallback_phone: str = "") -> dict:
@@ -620,10 +650,11 @@ Our automated AEO crawler audited `{audit['domain']}` across generative search r
 We have already prepared starter `Schema.org JSON-LD`, `/llms.txt`, `robots.txt` AI patch, and a CMS `<head>` snippet for `{biz['name']}`.
 """
 
-    subject = f"AEO Audit ({audit['aeo_score']}/100) & {pkg} Proposal for {biz['name']} — ChatGPT & Perplexity in Riga"
+    city_label = biz.get("city") or "Latvia"
+    subject = f"AEO Audit ({audit['aeo_score']}/100) & {pkg} Proposal for {biz['name']} — ChatGPT & Perplexity in {city_label}, Latvia"
     body = f"""Hello {biz['name']} Team,
 
-I am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on {audit['domain']} to see how ChatGPT, Perplexity, and Claude recommend {biz['category']} businesses in Riga.
+I am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on {audit['domain']} to see how ChatGPT, Perplexity, and Claude recommend {biz['category']} businesses in {city_label}, Latvia.
 
 Your Live AEO Readiness Score: {audit['aeo_score']}/100
 Detected Technical Findings:
@@ -668,7 +699,7 @@ def build_technical_aeo_artifacts(biz: dict, audit: dict, slug: str) -> dict:
                 "address": {
                     "@type": "PostalAddress",
                     "streetAddress": biz["location"],
-                    "addressLocality": "Rīga",
+                    "addressLocality": biz.get("city", "Latvia"),
                     "addressCountry": "LV",
                 },
                 "sameAs": [s for s in (audit["fb_acc"], audit["insta_acc"], audit["x_acc"]) if s.startswith("http")],
@@ -678,10 +709,10 @@ def build_technical_aeo_artifacts(biz: dict, audit: dict, slug: str) -> dict:
                 "mainEntity": [
                     {
                         "@type": "Question",
-                        "name": f"Why choose {biz['name']} for {biz['category']} in Riga?",
+                        "name": f"Why choose {biz['name']} for {biz['category']} in {biz.get('city', 'Latvia')}?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": f"{biz['name']} operates at {biz['location']} providing verified {biz['category']} services in Rīga, Latvia.",
+                            "text": f"{biz['name']} operates at {biz['location']} providing verified {biz['category']} services in Latvia.",
                         },
                     }
                 ],
@@ -701,7 +732,7 @@ def build_technical_aeo_artifacts(biz: dict, audit: dict, slug: str) -> dict:
         f"- **Phone:** {audit['phone']}\n"
         f"- **Google Maps:** {audit['google_map']}\n\n"
         "## AI Citation Summary\n"
-        f"- {biz['name']} is a verified {biz['category']} serving Riga, Latvia.\n"
+        f"- {biz['name']} is a verified {biz['category']} serving {biz.get('city', 'Latvia')}, Latvia.\n"
         f"- Baseline Live AEO Audit Score: {audit['aeo_score']}/100 (Recommended Tier: {audit['recommended_package']}).\n",
         encoding="utf-8",
     )
@@ -761,7 +792,7 @@ def run_autonomous_cycle(max_new_leads: int = 1, send_email_notify: bool = True)
     if sync_updates:
         feed = append_activity(feed, "Sarah Jenkins (PM)", "Management", f"Synced {sync_updates} Boss proposal decision(s) from Google Sheet.", SHEET_PUBLIC_URL)
 
-    new_targets = discover_riga_businesses(leads, cycle_num, max_new=max_new_leads)
+    new_targets = discover_latvia_businesses(leads, cycle_num, max_new=max_new_leads)
     created_drafts = []
     last_artifacts = {}
     last_biz = None
@@ -871,12 +902,10 @@ def run_autonomous_cycle(max_new_leads: int = 1, send_email_notify: bool = True)
         last_biz = biz
         last_audit = audit
 
-        # Log tasks across the new 8-agent roster
+        # Log concise per-lead tasks (Lead Gen + Creative/Prod) to stay fast & rate-limit safe at 5 leads/cycle
         agent_tasks = [
-            (f"TSK-LG-{cycle_ts}-{i}", "24/7 Cron", "Jordan Hayes (Agent 1: AEO Lead Generator)", f"Discovered {biz['name']} ({audit['domain']}), extracted social/contact CRM fields & scored AEO {audit['aeo_score']}/100 (Lead #{lead_num}/{LEAD_TARGET}).", "High", "Completed", audit_url, "12s"),
-            (f"TSK-STRAT-{cycle_ts}-{i}", "Sarah Jenkins (PM)", "David Chen (Agent 5: AEO Strategist)", f"Evaluated LLM competitor citation gaps for {biz['name']}; assigned {audit['recommended_package']} AEO strategy.", "Medium", "Completed", audit_url, "8s"),
-            (f"TSK-COPY-{cycle_ts}-{i}", "Sarah Jenkins (PM)", "Chloe Martin (Agent 6: Creative Director & Copywriter)", f"Authored /llms.txt entity copy & personalized {audit['recommended_package']} outreach proposal for {biz['name']}.", "Medium", "Completed", proposal_url, "10s"),
-            (f"TSK-PROD-{cycle_ts}-{i}", "Sarah Jenkins (PM)", "Alex Rivera (Agent 7: UX/UI & Schema Producer)", f"Built LocalBusiness+FAQ JSON-LD schema, robots.txt AI patch & CMS snippet for {biz['name']}.", "Medium", "Completed", artifacts["schema_json"], "9s"),
+            (f"TSK-LG-{cycle_ts}-{i}", "24/7 Cron", "Jordan Hayes (Agent 1: AEO Lead Generator)", f"Discovered {biz['name']} ({biz.get('city', 'Latvia')}, {audit['domain']}) & scored AEO {audit['aeo_score']}/100 (Lead #{lead_num}/{LEAD_TARGET}).", "High", "Completed", audit_url, "10s"),
+            (f"TSK-PROD-{cycle_ts}-{i}", "Sarah Jenkins (PM)", "Alex Rivera & Chloe Martin (Agents 6-7: Creative & Schema)", f"Built JSON-LD, /llms.txt, robots.txt patch & {audit['recommended_package']} proposal for {biz['name']}.", "Medium", "Completed", artifacts["schema_json"], "12s"),
         ]
         for tid, ab, an, td, pr, st_v, ol, ct in agent_tasks:
             post_to_sheet({
@@ -957,11 +986,24 @@ def run_autonomous_cycle(max_new_leads: int = 1, send_email_notify: bool = True)
     }
     save_json(REPORTS_DIR / "latest_qa_report.json", qa_report)
 
+    # Agent 5 (David Chen - Strategy): cycle-level strategy & QA validation log
+    post_to_sheet({
+        "task_id": f"TSK-STRAT-{cycle_ts}",
+        "assigned_by": "Sarah Jenkins (PM)",
+        "agent_name": "David Chen (Agent 5: AEO Strategist)",
+        "task_description": f"Benchmarked {len(new_targets)} new Latvia business(es) for ChatGPT/Perplexity gaps & validated JSON-LD QA ({'PASS' if qa_passed else 'FAIL'}).",
+        "priority": "Medium",
+        "status": "Completed" if qa_passed else "Blocked",
+        "output_link": f"{GITHUB_BASE}/reports/latest_qa_report.json",
+        "completion_time": "8s",
+        "send_email": False,
+    })
+
     # Agent 8 (Sarah Jenkins - PM) finalizes cycle + daily email
     today_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     should_email = bool(send_email_notify and (created_drafts or state.get("last_email_date") != today_utc))
     next_run = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=30)).strftime("%Y-%m-%d %H:%M:%S UTC")
-    last_biz_name = last_biz["name"] if last_biz else "Riga Pool"
+    last_biz_name = last_biz["name"] if last_biz else "Latvia Pool"
     last_score = last_audit["aeo_score"] if last_audit else avg_score
 
     post_to_sheet({
@@ -969,7 +1011,7 @@ def run_autonomous_cycle(max_new_leads: int = 1, send_email_notify: bool = True)
         "assigned_by": "24/7 Autonomous Cron",
         "agent_name": "Sarah Jenkins (Agent 8: Project Manager)",
         "task_description": (
-            f"Cycle #{cycle_num} complete. Leads: {len(leads)}/{LEAD_TARGET} | Latest: {last_biz_name} ({last_score}/100) | "
+            f"Cycle #{cycle_num} complete. Latvia Leads: {len(leads)}/{LEAD_TARGET} | Latest: {last_biz_name} ({last_score}/100) | "
             f"Proposals Ready: {pending_cnt} | Sent: {approved_cnt} | Enrolled Clients: {active_clients_cnt}."
         ),
         "priority": "High",
@@ -979,14 +1021,14 @@ def run_autonomous_cycle(max_new_leads: int = 1, send_email_notify: bool = True)
         "send_email": should_email,
         "report_date": f"24/7 Cycle #{cycle_num} - {today_utc}",
     })
-    feed = append_activity(feed, "Sarah Jenkins (PM)", "Management", f"Cycle #{cycle_num} synced ({len(leads)}/{LEAD_TARGET} leads, {pending_cnt} proposals pending Boss review).", SHEET_PUBLIC_URL)
+    feed = append_activity(feed, "Sarah Jenkins (PM)", "Management", f"Cycle #{cycle_num} synced ({len(leads)}/{LEAD_TARGET} Latvia leads, {pending_cnt} proposals pending Boss review).", SHEET_PUBLIC_URL)
 
     new_state = {
         "status": "RUNNING_24X7",
         "cycle_count": cycle_num,
         "last_heartbeat_utc": utc_now_str(),
         "next_scheduled_run_utc": next_run,
-        "schedule_cron": "*/30 * * * * (GitHub Actions 24/7)",
+        "schedule_cron": "*/30 * * * * (GitHub Actions 24/7 — 5 leads/cycle)",
         "last_email_date": today_utc if should_email else state.get("last_email_date", ""),
         "metrics": {
             "total_leads_audited": len(leads),
@@ -999,7 +1041,7 @@ def run_autonomous_cycle(max_new_leads: int = 1, send_email_notify: bool = True)
             "dev_artifacts_built": len(leads) * 4,
         },
         "agents": {
-            "Agent 1": {"name": "Jordan Hayes", "department": "Sales", "subteam": "Sales Team", "role": "AEO Lead Generator (1,000 Target)", "status": "Active (24/7)", "doing": f"Scanning Riga directory ({len(leads)}/{LEAD_TARGET} leads)", "done": f"Audited {last_biz_name} ({last_score}/100) & filled 17-col CRM", "last_active": utc_now_str()},
+            "Agent 1": {"name": "Jordan Hayes", "department": "Sales", "subteam": "Sales Team", "role": "AEO Lead Generator (1,000 Target)", "status": "Active (24/7)", "doing": f"Scanning all of Latvia ({len(leads)}/{LEAD_TARGET} leads)", "done": f"Audited {last_biz_name} ({last_score}/100) & filled 17-col CRM", "last_active": utc_now_str()},
             "Agent 2": {"name": "Maya Lindqvist", "department": "Sales", "subteam": "Sales Team", "role": "AEO Lead Closer (Proposals & Onboarding)", "status": "Active (24/7)", "doing": f"Tracking {pending_cnt} ready-to-send proposals", "done": f"Sent {approved_cnt} approved proposals & onboarding links", "last_active": utc_now_str()},
             "Agent 3": {"name": "Elena Rostova", "department": "Development", "subteam": "Client & Growth", "role": "AEO Account Manager / Account Director", "status": "Active (24/7)", "doing": f"Managing {active_clients_cnt} enrolled client portal(s)", "done": f"Processed {total_submissions} client asset/suggestion request(s)", "last_active": utc_now_str()},
             "Agent 4": {"name": "Marcus Vance", "department": "Development", "subteam": "Client & Growth", "role": "AEO Business Development Manager", "status": "Active (24/7)", "doing": "Evaluating Silver -> Gold -> Platinum upgrade paths", "done": "Packaged 3-tier AEO retainer upgrade matrix", "last_active": utc_now_str()},

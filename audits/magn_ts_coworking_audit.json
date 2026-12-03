@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Magnēts coworking",
+    "category": "Riga Coworking",
+    "city": "Riga",
+    "location": "Magnēts coworking,  31,  Mazā Nometņu iela",
+    "website": "https://www.work24.space/",
+    "osm_phone": "+371 25779948",
+    "discovery_source": "OpenStreetMap Nominatim ('coworking Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://www.work24.space/",
+    "domain": "work24.space",
+    "audited_at": "2026-12-03 12:38:23 UTC",
+    "http_status": 200,
+    "response_ms": 265,
+    "title": "Work24 Kopstrādes biroja telpas",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@work24.space",
+    "phone": "+371 25779948",
+    "fb_acc": "https://www.facebook.com/tr",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Magn%C4%93ts+coworking+Magn%C4%93ts+coworking%2C++31%2C++Maz%C4%81+Nomet%C5%86u+iela",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

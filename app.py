@@ -576,8 +576,8 @@ if st.session_state.portal_role == "boss":
                 today_lbl = datetime.datetime.now(datetime.timezone.utc).strftime("%d %b %Y")
                 st.caption(f"📅 {today_lbl} · Cycle #{s.get('cycle_count', 0)}")
                 if st.button("⚡ Run Live Cycle →", type="primary", use_container_width=True):
-                    with st.spinner("Agent 1 discovering Riga business & running live HTTP AEO audit..."):
-                        res = run_autonomous_cycle(max_new_leads=1, send_email_notify=True)
+                    with st.spinner("Agent 1 discovering Latvia businesses & running live HTTP AEO audits..."):
+                        res = run_autonomous_cycle(max_new_leads=2, send_email_notify=True)
                         st.session_state.session_cycle_override = res
                         st.cache_data.clear()
                     st.rerun()
@@ -603,7 +603,7 @@ if st.session_state.portal_role == "boss":
                     <div class="muse-kpi">
                         <div class="muse-kpi-label">Leads Discovered (1,000 Target)</div>
                         <div><span class="muse-kpi-val">{len(lds)}</span><span class="delta-pos">{pct_target}% of goal</span></div>
-                        <div class="muse-sub">Live HTTP + OSM Riga Crawler →</div>
+                        <div class="muse-sub">Live HTTP + OSM Latvia Crawler →</div>
                     </div>
                     """,
                     unsafe_allow_html=True,
@@ -635,7 +635,7 @@ if st.session_state.portal_role == "boss":
                 st.markdown(
                     f"""
                     <div class="muse-kpi">
-                        <div class="muse-kpi-label">Avg Riga AEO Readiness Score</div>
+                        <div class="muse-kpi-label">Avg Latvia AEO Readiness Score</div>
                         <div><span class="muse-kpi-val">{avg_sc}</span><span class="{badge_cls}">/ 100</span></div>
                         <div class="muse-sub">Lower score = Higher AEO sales upside →</div>
                     </div>
@@ -706,7 +706,7 @@ if st.session_state.portal_role == "boss":
     # ---------------------------------------------------------
     elif active_tab.startswith("📋"):
         st.markdown("## 📋 Master Lead CRM — `Book1.xlsx` 17-Column Schema")
-        st.markdown(f"**Agent 1 (Jordan Hayes — AEO Lead Generator)** continuously discovers & audits businesses toward the **1,000-Lead Goal** (`{len(leads)} / {LEAD_TARGET}`).")
+        st.markdown(f"**Agent 1 (Jordan Hayes — AEO Lead Generator)** continuously discovers & audits businesses across **all of Latvia** (5 new leads every 30 min) toward the **1,000-Lead Goal** (`{len(leads)} / {LEAD_TARGET}`).")
         st.progress(min(1.0, len(leads) / LEAD_TARGET))
 
         if leads:

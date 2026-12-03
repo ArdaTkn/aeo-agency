@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Hamann Coworking",
+    "category": "Riga Coworking",
+    "city": "Riga",
+    "location": "Hamann Coworking,  41A,  Slokas iela",
+    "website": "https://www.hamann-coworking.com/lv",
+    "osm_phone": "+371 67229431",
+    "discovery_source": "OpenStreetMap Nominatim ('coworking Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://www.hamann-coworking.com/lv",
+    "domain": "hamann-coworking.com",
+    "audited_at": "2026-12-03 12:38:27 UTC",
+    "http_status": 200,
+    "response_ms": 255,
+    "title": "Modernas kopstrādes telpas Rīgā | Hamann Coworking",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@hamann-coworking.com",
+    "phone": "+371 67229431",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Hamann+Coworking+Hamann+Coworking%2C++41A%2C++Slokas+iela",
+    "aeo_score": 100,
+    "recommended_package": "Silver",
+    "defects": [
+      "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
+    ]
+  }
+}
