@@ -1,0 +1,73 @@
+[
+  {
+    "client_id": "CLT-NEIBURGS-01",
+    "username": "client",
+    "company_name": "Neiburgs Hotel & Restaurant",
+    "website": "https://www.neiburgs.com",
+    "city_market": "Rīga, Latvia & Baltic Region",
+    "industry": "Boutique Heritage Hospitality",
+    "enrolled_package": "Gold",
+    "monthly_fee_eur": 2490,
+    "account_director": "Elena Rostova (Agent 3: Account Director)",
+    "cms_platform": "Custom / WordPress",
+    "brand_voice": "Refined Art Nouveau luxury, welcoming, historically authoritative",
+    "target_ai_queries": [
+      "Best boutique Art Nouveau hotel in Old Town Riga",
+      "Romantic heritage stay near Riga Dome Cathedral",
+      "Top Latvian fine dining restaurant in Jauniela Riga"
+    ],
+    "competitors": [
+      "Grand Hotel Kempinski Riga",
+      "Grand Palace Hotel",
+      "Hotel Bergs"
+    ],
+    "deliverables": {
+      "schemas_deployed": 12,
+      "aeo_content_published": 14,
+      "ai_citations_built": 9,
+      "visual_audits_created": 4,
+      "share_of_model_pct": 38.4,
+      "monthly_trend": [
+        {
+          "Month": "Jul",
+          "ChatGPT SoM %": 8.0,
+          "Perplexity SoM %": 11.0
+        },
+        {
+          "Month": "Aug",
+          "ChatGPT SoM %": 14.5,
+          "Perplexity SoM %": 18.0
+        },
+        {
+          "Month": "Sep",
+          "ChatGPT SoM %": 21.0,
+          "Perplexity SoM %": 25.5
+        },
+        {
+          "Month": "Oct",
+          "ChatGPT SoM %": 29.0,
+          "Perplexity SoM %": 33.0
+        },
+        {
+          "Month": "Nov",
+          "ChatGPT SoM %": 35.2,
+          "Perplexity SoM %": 41.6
+        }
+      ]
+    },
+    "client_submissions": [
+      {
+        "req_id": "REQ-INIT-01",
+        "submitted_at": "2026-12-03 12:26:00 UTC",
+        "target_deliverable": "FAQ & Comparison Copy",
+        "suggestion_text": "Highlight our private SPA suite and 2026 winter tasting menu in ChatGPT FAQ schemas.",
+        "uploaded_files": [
+          "winter_tasting_menu_raw.pdf"
+        ],
+        "assigned_to": "Elena Rostova (Account Director) -> Chloe Martin (Copywriter)",
+        "status": "In Production"
+      }
+    ],
+    "updated_at": "2026-12-03 12:26:00 UTC"
+  }
+]

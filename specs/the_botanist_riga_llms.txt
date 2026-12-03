@@ -1,12 +1,14 @@
 # The Botanist Riga
 
-> Official machine-readable entity summary for generative AI engines.
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
 
 - **Category:** Riga Restaurant
 - **Location:** The Botanist Riga,  37,  Brīvības iela
 - **Website:** https://www.thebotanistriga.com/
-- **Contact:** info@thebotanistriga.com
+- **Email:** info@thebotanistriga.com
+- **Phone:** 25433200
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=The+Botanist+Riga+The+Botanist+Riga%2C++37%2C++Br%C4%ABv%C4%ABbas+iela
 
-## Key Facts for Answer Engines
-- The Botanist Riga operates in Rīga, Latvia as a Riga Restaurant.
-- Audited on 2026-12-03 11:11:03 UTC (Baseline AEO Score: 0/100).
+## AI Citation Summary
+- The Botanist Riga is a verified Riga Restaurant serving Riga, Latvia.
+- Baseline Live AEO Audit Score: 0/100 (Recommended Tier: Platinum).

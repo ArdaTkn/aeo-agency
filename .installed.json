@@ -1,85 +1,87 @@
 {
   "framework": "ai-employees",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "agency_name": "AEO Vanguard Agency",
   "agency_type": "Answer Engine Optimization (AEO)",
-  "operation_mode": "24/7 Autonomous Cloud Execution + Boss Approval Gate",
+  "operation_mode": "24/7 Autonomous Cloud Execution + Dual-Portal (Admin Boss + Client Dashboard)",
+  "lead_crm_schema": "Book1.xlsx (17 columns, 1,000-lead target)",
   "installed_at": "2026-10-29T10:00:00Z",
-  "updated_at": "2026-12-03T11:00:00Z",
+  "updated_at": "2026-12-03T12:25:00Z",
   "installed_employees": [
     {
       "id": "emp_01",
       "agent_number": "Agent 1",
-      "name": "Sarah Jenkins",
-      "department": "Management",
-      "role": "Project Manager (Chief of Staff)",
+      "name": "Jordan Hayes",
+      "department": "Sales Team",
+      "role": "AEO Lead Generator (Target: 1,000 Leads)",
       "status": "active_24x7",
-      "capabilities": ["audit_ledger", "auto_decompose_directives", "sync_boss_decisions", "dispatch_daily_bulletin", "real_data_boss_chat"]
+      "capabilities": ["nominatim_riga_discovery", "social_and_contact_scraping", "live_http_aeo_audit", "book1_17col_crm"]
     },
     {
       "id": "emp_02",
       "agent_number": "Agent 2",
-      "name": "Jordan Hayes",
-      "department": "Sales",
-      "role": "Sales: Lead Generator",
+      "name": "Maya Lindqvist",
+      "department": "Sales Team",
+      "role": "AEO Lead Closer (Proposals: View/Edit/Send & Onboarding)",
       "status": "active_24x7",
-      "capabilities": ["nominatim_riga_discovery", "live_http_aeo_audit", "draft_outreach_for_boss_approval"]
+      "capabilities": ["silver_gold_platinum_proposals", "boss_approval_dispatch", "response_and_onboarding_tracking"]
     },
     {
       "id": "emp_03",
       "agent_number": "Agent 3",
-      "name": "Maya Lindqvist",
-      "department": "Sales",
-      "role": "Sales: Lead Closer",
+      "name": "Elena Rostova",
+      "department": "Development — Client & Growth",
+      "role": "AEO Account Manager / Account Director",
       "status": "active_24x7",
-      "capabilities": ["dispatch_boss_approved_emails", "follow_up_cadence", "sow_closing_handoff"]
+      "capabilities": ["client_portal_onboarding", "raw_asset_and_suggestion_intake", "client_expectation_management"]
     },
     {
       "id": "emp_04",
       "agent_number": "Agent 4",
-      "name": "Alex Rivera",
-      "department": "Engineering",
-      "role": "Dev 1: Technical AEO & Crawler Engineer",
+      "name": "Marcus Vance",
+      "department": "Development — Client & Growth",
+      "role": "AEO Business Development Manager",
       "status": "active_24x7",
-      "capabilities": ["robots_txt_audit", "ai_crawler_policy_patch", "http_header_diagnostics"]
+      "capabilities": ["silver_to_gold_platinum_upgrades", "account_revenue_expansion", "new_vertical_growth"]
     },
     {
       "id": "emp_05",
       "agent_number": "Agent 5",
-      "name": "Elena Rostova",
-      "department": "Engineering",
-      "role": "Dev 2: Schema & Structured Data Engineer",
+      "name": "David Chen",
+      "department": "Development — Strategy",
+      "role": "AEO Brand / Visibility & Content Strategist",
       "status": "active_24x7",
-      "capabilities": ["localbusiness_json_ld", "faqpage_schema_generation"]
+      "capabilities": ["chatgpt_perplexity_competitor_research", "reddit_citation_mapping", "som_qa_analytics"]
     },
     {
       "id": "emp_06",
       "agent_number": "Agent 6",
-      "name": "Marcus Vance",
-      "department": "Engineering",
-      "role": "Dev 3: LLM Indexing & llms.txt Engineer",
+      "name": "Chloe Martin",
+      "department": "Development — Creative & Production",
+      "role": "Creative Director & AEO Citation Copywriter",
       "status": "active_24x7",
-      "capabilities": ["llms_txt_specification", "citation_entity_formatting"]
+      "capabilities": ["llms_txt_copywriting", "faq_and_comparison_scripts", "outreach_proposal_copy"]
     },
     {
       "id": "emp_07",
       "agent_number": "Agent 7",
-      "name": "Tariq Mansour",
-      "department": "Engineering",
-      "role": "Dev 4: CMS & Integration Engineer",
+      "name": "Alex Rivera",
+      "department": "Development — Creative & Production",
+      "role": "Graphic / UX Designer & AEO Schema/Visual Producer",
       "status": "active_24x7",
-      "capabilities": ["cms_header_snippet_packaging", "webhook_deployment_prep"]
+      "capabilities": ["json_ld_schema_engineering", "robots_txt_ai_patches", "cms_header_snippets", "visual_audit_cards"]
     },
     {
       "id": "emp_08",
       "agent_number": "Agent 8",
-      "name": "David Chen",
-      "department": "QA & Analytics",
-      "role": "QA, Analytics & Brand Defense Specialist",
+      "name": "Sarah Jenkins",
+      "department": "Management",
+      "role": "Project Manager (Chief of Staff)",
       "status": "active_24x7",
-      "capabilities": ["json_ld_validation", "som_analytics", "hallucination_and_blocker_qa"]
+      "capabilities": ["audit_all_7_agents", "auto_decompose_boss_directives", "google_sheet_sync", "daily_email_brief", "ai_advisor_chat"]
     }
   ],
+  "client_packages": ["Silver (€1,290/mo)", "Gold (€2,490/mo)", "Platinum (€4,900/mo)"],
   "automation_bridges": {
     "github_actions_24x7": {
       "enabled": true,
@@ -95,13 +97,12 @@
     "email_reporting_node": {
       "enabled": true,
       "recipient": "2003arda2003@gmail.com",
-      "delivery_channel": "Google Apps Script MailApp API",
-      "schedule": "Daily Executive Brief + Boss Approval Verification"
+      "delivery_channel": "Google Apps Script MailApp API"
     },
-    "boss_command_center": {
+    "dual_portal_dashboard": {
       "enabled": true,
       "public_url": "https://aeo-agency-6uqkgtbaouezkakkartyzy.streamlit.app",
-      "auto_refresh_seconds": 30
+      "portals": ["Admin Boss Dashboard", "Client Dashboard (Welcome, Profile/Package, AEO Metrics, Asset Upload)"]
     }
   }
 }

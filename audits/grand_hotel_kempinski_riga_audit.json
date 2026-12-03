@@ -1,0 +1,35 @@
+{
+  "business": {
+    "name": "Grand Hotel Kempinski Riga",
+    "category": "Luxury Heritage Hotel",
+    "location": "Aspazijas bulvāris 22, Rīga, Latvia",
+    "website": "https://www.kempinski.com/en/riga/grand-hotel-kempinski-riga/",
+    "osm_phone": "",
+    "discovery_source": "Verified Riga Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.kempinski.com/en/riga/grand-hotel-kempinski-riga/",
+    "domain": "kempinski.com",
+    "audited_at": "2026-12-03 12:26:43 UTC",
+    "http_status": 200,
+    "response_ms": 469,
+    "title": "5 Star Luxury Hotel in Riga, Latvia | Grand Hotel Kempinski Riga",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "reservations.riga@kempinski.com",
+    "phone": "+37167671111",
+    "fb_acc": "https://www.facebook.com/kempinskiriga",
+    "insta_acc": "https://www.instagram.com/kempinskiriga",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Grand+Hotel+Kempinski+Riga+Aspazijas+bulv%C4%81ris+22%2C+R%C4%ABga%2C+Latvia",
+    "aeo_score": 100,
+    "recommended_package": "Silver",
+    "defects": [
+      "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
+    ]
+  }
+}

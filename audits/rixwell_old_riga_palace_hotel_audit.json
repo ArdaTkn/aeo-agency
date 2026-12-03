@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Rixwell Old Riga Palace Hotel",
+    "category": "Old Town Hotel",
+    "location": "Minsterejas iela 8/10, Rīga, Latvia",
+    "website": "https://www.rixwell.com/orp",
+    "osm_phone": "",
+    "discovery_source": "Verified Riga Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.rixwell.com/orp",
+    "domain": "rixwell.com",
+    "audited_at": "2026-12-03 12:26:33 UTC",
+    "http_status": 404,
+    "response_ms": 1451,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@rixwell.com",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Rixwell+Old+Riga+Palace+Hotel+Minsterejas+iela+8%2F10%2C+R%C4%ABga%2C+Latvia",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 404",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

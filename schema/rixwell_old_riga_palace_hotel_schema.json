@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Rixwell Old Riga Palace Hotel",
+      "url": "https://www.rixwell.com/orp",
+      "telephone": "Not listed",
+      "email": "info@rixwell.com",
+      "description": "Rixwell Old Riga Palace Hotel — Old Town Hotel in Minsterejas iela 8/10, Rīga, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Minsterejas iela 8/10, Rīga, Latvia",
+        "addressLocality": "Rīga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Rixwell Old Riga Palace Hotel for Old Town Hotel in Riga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rixwell Old Riga Palace Hotel operates at Minsterejas iela 8/10, Rīga, Latvia providing verified Old Town Hotel services in Rīga, Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -4,14 +4,15 @@
     "category": "Boutique Heritage Hotel",
     "location": "Jauniela 25/27, Rīga, Latvia",
     "website": "https://www.neiburgs.com",
+    "osm_phone": "",
     "discovery_source": "Verified Riga Commercial Directory"
   },
   "audit": {
     "url": "https://www.neiburgs.com",
     "domain": "neiburgs.com",
-    "audited_at": "2026-12-03 11:11:17 UTC",
+    "audited_at": "2026-12-03 12:26:14 UTC",
     "http_status": 200,
-    "response_ms": 855,
+    "response_ms": 631,
     "title": "Hotel and restaurant Neiburgs - izsmalcināta pieredze pašā Vecrīgas sirdī - Hotel Neiburgs",
     "has_meta_description": true,
     "has_json_ld": false,
@@ -19,9 +20,16 @@
     "robots_status": 200,
     "robots_blocks_ai": [],
     "discovered_email": "reservation@neiburgs.com",
+    "phone": "+37120235504",
+    "fb_acc": "https://www.facebook.com/Neiburgs",
+    "insta_acc": "https://www.instagram.com/neiburgs_hotel",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Neiburgs+Hotel+%26+Restaurant+Jauniela+25%2F27%2C+R%C4%ABga%2C+Latvia",
     "aeo_score": 50,
+    "recommended_package": "Gold",
     "defects": [
-      "No Schema.org JSON-LD structured microdata found in HTML",
+      "Missing Schema.org JSON-LD microdata in HTML",
       "Missing /llms.txt machine-readable knowledge file"
     ]
   }

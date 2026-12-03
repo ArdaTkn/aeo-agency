@@ -1,12 +1,14 @@
 # Neiburgs Hotel & Restaurant
 
-> Official machine-readable entity summary for generative AI engines.
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
 
 - **Category:** Boutique Heritage Hotel
 - **Location:** Jauniela 25/27, Rīga, Latvia
 - **Website:** https://www.neiburgs.com
-- **Contact:** reservation@neiburgs.com
+- **Email:** reservation@neiburgs.com
+- **Phone:** +37120235504
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Neiburgs+Hotel+%26+Restaurant+Jauniela+25%2F27%2C+R%C4%ABga%2C+Latvia
 
-## Key Facts for Answer Engines
-- Neiburgs Hotel & Restaurant operates in Rīga, Latvia as a Boutique Heritage Hotel.
-- Audited on 2026-12-03 11:11:17 UTC (Baseline AEO Score: 50/100).
+## AI Citation Summary
+- Neiburgs Hotel & Restaurant is a verified Boutique Heritage Hotel serving Riga, Latvia.
+- Baseline Live AEO Audit Score: 50/100 (Recommended Tier: Gold).

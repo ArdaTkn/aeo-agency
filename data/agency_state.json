@@ -1,82 +1,100 @@
 {
   "status": "RUNNING_24X7",
   "cycle_count": 1,
-  "last_heartbeat_utc": "2026-12-03 11:11:46 UTC",
-  "next_scheduled_run_utc": "2026-12-03 11:41:43 UTC",
+  "last_heartbeat_utc": "2026-12-03 12:26:55 UTC",
+  "next_scheduled_run_utc": "2026-12-03 12:56:54 UTC",
   "schedule_cron": "*/30 * * * * (GitHub Actions 24/7)",
   "last_email_date": "",
   "metrics": {
-    "total_leads_audited": 3,
-    "pending_approvals": 3,
+    "total_leads_audited": 5,
+    "lead_target": 1000,
+    "pending_approvals": 5,
     "approved_dispatched": 0,
     "rejected_drafts": 0,
-    "average_aeo_score": 35.0,
-    "dev_artifacts_built": 12
+    "average_aeo_score": 43.0,
+    "enrolled_clients": 1,
+    "dev_artifacts_built": 20
   },
   "agents": {
     "Agent 1": {
-      "name": "Sarah Jenkins",
-      "department": "Management",
-      "role": "Project Manager (Chief of Staff)",
-      "status": "Active (24/7)",
-      "current_task": "Audited Cycle #1 & synced ledger",
-      "last_active": "2026-12-03 11:11:46 UTC"
-    },
-    "Agent 2": {
       "name": "Jordan Hayes",
       "department": "Sales",
-      "role": "Sales: Lead Generator",
+      "subteam": "Sales Team",
+      "role": "AEO Lead Generator (1,000 Target)",
       "status": "Active (24/7)",
-      "current_task": "Audited Duck Republik Student Hotel Riga & drafted outreach",
-      "last_active": "2026-12-03 11:11:46 UTC"
+      "doing": "Scanning Riga directory (5/1000 leads)",
+      "done": "Audited Grand Hotel Kempinski Riga (100/100) & filled 17-col CRM",
+      "last_active": "2026-12-03 12:26:55 UTC"
     },
-    "Agent 3": {
+    "Agent 2": {
       "name": "Maya Lindqvist",
       "department": "Sales",
-      "role": "Sales: Lead Closer",
+      "subteam": "Sales Team",
+      "role": "AEO Lead Closer (Proposals & Onboarding)",
       "status": "Active (24/7)",
-      "current_task": "Monitoring Boss Queue (0 approved)",
-      "last_active": "2026-12-03 11:11:46 UTC"
+      "doing": "Tracking 5 ready-to-send proposals",
+      "done": "Sent 0 approved proposals & onboarding links",
+      "last_active": "2026-12-03 12:26:55 UTC"
+    },
+    "Agent 3": {
+      "name": "Elena Rostova",
+      "department": "Development",
+      "subteam": "Client & Growth",
+      "role": "AEO Account Manager / Account Director",
+      "status": "Active (24/7)",
+      "doing": "Managing 1 enrolled client portal(s)",
+      "done": "Processed 1 client asset/suggestion request(s)",
+      "last_active": "2026-12-03 12:26:55 UTC"
     },
     "Agent 4": {
-      "name": "Alex Rivera",
-      "department": "Engineering",
-      "role": "Dev 1: Technical AEO & Crawler Engineer",
+      "name": "Marcus Vance",
+      "department": "Development",
+      "subteam": "Client & Growth",
+      "role": "AEO Business Development Manager",
       "status": "Active (24/7)",
-      "current_task": "Generated robots.txt patch for Duck Republik Student Hotel Riga",
-      "last_active": "2026-12-03 11:11:46 UTC"
+      "doing": "Evaluating Silver -> Gold -> Platinum upgrade paths",
+      "done": "Packaged 3-tier AEO retainer upgrade matrix",
+      "last_active": "2026-12-03 12:26:55 UTC"
     },
     "Agent 5": {
-      "name": "Elena Rostova",
-      "department": "Engineering",
-      "role": "Dev 2: Schema & Structured Data Engineer",
+      "name": "David Chen",
+      "department": "Development",
+      "subteam": "Strategy",
+      "role": "AEO Visibility & Content Strategist",
       "status": "Active (24/7)",
-      "current_task": "Built JSON-LD Schema for Duck Republik Student Hotel Riga",
-      "last_active": "2026-12-03 11:11:46 UTC"
+      "doing": "Mapping ChatGPT & Perplexity citation gaps",
+      "done": "Completed competitor AEO strategy for Grand Hotel Kempinski Riga",
+      "last_active": "2026-12-03 12:26:55 UTC"
     },
     "Agent 6": {
-      "name": "Marcus Vance",
-      "department": "Engineering",
-      "role": "Dev 3: LLM Indexing & llms.txt Engineer",
+      "name": "Chloe Martin",
+      "department": "Development",
+      "subteam": "Creative & Production",
+      "role": "Creative Director & AEO Copywriter",
       "status": "Active (24/7)",
-      "current_task": "Authored /llms.txt spec for Duck Republik Student Hotel Riga",
-      "last_active": "2026-12-03 11:11:46 UTC"
+      "doing": "Drafting high-citation FAQ & /llms.txt copy",
+      "done": "Wrote /llms.txt & outreach proposal for Grand Hotel Kempinski Riga",
+      "last_active": "2026-12-03 12:26:55 UTC"
     },
     "Agent 7": {
-      "name": "Tariq Mansour",
-      "department": "Engineering",
-      "role": "Dev 4: CMS & Integration Engineer",
+      "name": "Alex Rivera",
+      "department": "Development",
+      "subteam": "Creative & Production",
+      "role": "UX/UI Designer & AEO Schema/Visual Producer",
       "status": "Active (24/7)",
-      "current_task": "Packaged CMS snippet for Duck Republik Student Hotel Riga",
-      "last_active": "2026-12-03 11:11:46 UTC"
+      "doing": "Generating Schema.org JSON-LD & visual audit cards",
+      "done": "Delivered JSON-LD, robots.txt patch & CMS snippet",
+      "last_active": "2026-12-03 12:26:55 UTC"
     },
     "Agent 8": {
-      "name": "David Chen",
-      "department": "QA & Analytics",
-      "role": "QA, Analytics & Brand Defense Specialist",
+      "name": "Sarah Jenkins",
+      "department": "Management",
+      "subteam": "Management",
+      "role": "Project Manager (Chief of Staff)",
       "status": "Active (24/7)",
-      "current_task": "Validated Cycle #1 schemas (Avg 35.0/100)",
-      "last_active": "2026-12-03 11:11:46 UTC"
+      "doing": "Auditing all 7 agents & 24/7 ledger sync",
+      "done": "Completed Cycle #1 & executive brief",
+      "last_active": "2026-12-03 12:26:55 UTC"
     }
   }
 }

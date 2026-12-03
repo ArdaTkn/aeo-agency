@@ -1,0 +1,24 @@
+# AEO Growth & Visibility Proposal: Neiburgs Hotel & Restaurant
+
+**Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
+**Target Website:** https://www.neiburgs.com  
+**Audit Date:** 2026-12-03 12:26:14 UTC  
+**Live AEO Readiness Score:** **50 / 100**  
+**Recommended Package:** **Gold AEO Plan (€2490/month)**
+
+---
+
+## 1. Executive Diagnostic Findings
+Our automated AEO crawler audited `neiburgs.com` across generative search readiness signals:
+- Missing Schema.org JSON-LD microdata in HTML
+- Missing /llms.txt machine-readable knowledge file
+
+## 2. Recommended Gold AEO Deliverables
+- 500 prompt tests/mo (ChatGPT+Perplexity+Claude), full FAQ+LocalBusiness schema, 12 Reddit/authority citations, weekly SoM tracking.
+- **Monthly AI Prompt Audits:** 500 queries across ChatGPT, Perplexity & Claude
+- **Structured Schemas Deployed:** 15 JSON-LD entity graphs/mo
+- **AEO Knowledge Assets:** 16 comparison tables, FAQs & `/llms.txt` updates/mo
+- **Authority Citations:** 12 Reddit / industry consensus placements/mo
+
+## 3. Ready-to-Deploy Starter Assets Included
+We have already prepared starter `Schema.org JSON-LD`, `/llms.txt`, `robots.txt` AI patch, and a CMS `<head>` snippet for `Neiburgs Hotel & Restaurant`.

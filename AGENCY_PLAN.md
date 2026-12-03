@@ -1,181 +1,129 @@
-# Step 2: Comprehensive Agency Plan (7+1 Team & 24/7 Autonomous Architecture)
+# Step 2: Comprehensive Agency Plan (8-Employee AEO Agency + Dual Portal)
 
 ---
 
-## 1. Agency Overview & Autonomous 24/7 Philosophy
+## 1. Agency Overview & Dual-Portal Operating Model
 * **Agency Name:** AEO Vanguard Agency
 * **Agency Type:** Answer Engine Optimization (AEO)
-* **Operating Model:** Fully autonomous 24/7 background loop (`autonomous_daemon.py` running every 30 minutes via GitHub Actions) combined with a **Human-in-the-Loop Boss Approval Gate** for outbound client emails.
-* **Department Split (8 Employees):**
-  * **1 Project Manager** (Management & Orchestration)
-  * **2 Sales Agents** (1 Lead Generator + 1 Lead Closer)
-  * **4 Developers** (Technical AEO/Crawlers, Schema/JSON-LD, LLM Indexing/`llms.txt`, CMS Integrations)
-  * **1 QA & Analytics Specialist** (Artifact Verification, Share of Model & Brand Defense)
+* **24/7 Cloud Execution:** `autonomous_daemon.py` runs autonomously every 30 minutes via GitHub Actions (`*/30 * * * *`), discovering Riga businesses, extracting contact/social CRM signals into the 17-column `Book1.xlsx` schema, running live HTTP AEO audits, and routing proposals for Boss approval.
+* **Dual-Portal Dashboard:**
+  * **Admin / Boss Portal:** Live 8-agent Doing/Done tracker, 1,000-Lead 17-column CRM (`Book1.xlsx` + `.xlsx` export), Proposals Queue (`View / Edit / Send`), Client Requests monitor, and AI Advisor chat.
+  * **Client Portal:** Welcome & Profile Setup, Enrolled Package (`Silver` / `Gold` / `Platinum`), Live AEO Deliverables Dashboard (JSON-LD schemas, `/llms.txt` & FAQ content, AI citations, Share of Model %), and Raw Graphic / Text Suggestion Uploader.
 
 ---
 
-## 2. Detailed 7+1 Employee Specifications
+## 2. Detailed 8-Employee Specifications (Sales 2 · Dev/Client/Strategy/Creative 5 · PM 1)
 
-### Agent 1: Project Manager (Chief of Staff) — [Management]
-* **Name & Job Title:** Sarah Jenkins | Project Manager & Chief of Staff
-* **Responsibilities:**
-  - Orchestrates all 7 employees across 24/7 cron cycles without manual intervention.
-  - Auto-decomposes high-level Boss directives into specialist sub-tasks.
-  - Syncs Boss Approve/Edit/Reject decisions from the Google Sheet back into the pipeline.
-  - Emails daily executive briefs to `2003arda2003@gmail.com` and answers Boss questions from live data.
-* **Inputs:** Boss strategic directives, 24/7 cron triggers, execution receipts from Sales, Engineering, and QA.
-* **Outputs:** `data/agency_state.json`, 9-column Google Sheet ledger entries, daily HTML executive briefings, Boss chat responses.
-* **Tools & Integrations:** Python Daemon, Google Apps Script Webhook, Streamlit Command Center, GitHub Actions.
-* **KPIs:** 100% ledger synchronization rate, 0 unaddressed blocked tasks, <30m cycle orchestration latency.
-* **Workflow:** Reports directly to **The Boss**; coordinates **Sales (Agents 2–3)**, **Engineering (Agents 4–7)**, and **QA (Agent 8)**.
+### Agent 1: Jordan Hayes — Sales: AEO Lead Generator (Target: 1,000 Leads)
+* **Responsibilities:** Discovers Riga businesses via OpenStreetMap Nominatim & commercial directories, extracts email/phone/FB/IG/X/Reddit/Google Maps, performs live HTTP AEO audits (`JSON-LD`, `/llms.txt`, `robots.txt`), scores 0–100, and fills the 17-column `Book1.xlsx` CRM.
+* **Inputs:** Rotating Riga queries, live website HTML, existing `data/leads.json`.
+* **Outputs:** 17-column CRM entries, `audits/<slug>_audit.json`, draft queue items (`Pending Review`).
+* **Tools:** OpenStreetMap Nominatim API, Python `requests`, Regex/HTML extractors, Google Sheets.
+* **KPIs:** Progress toward 1,000 leads, live audit accuracy, contact/social extraction coverage.
+* **Workflow:** Reports to **Sarah Jenkins (PM)**; hands audited leads to **Maya Lindqvist (Lead Closer)** & Creative/Strategy squad.
 
----
+### Agent 2: Maya Lindqvist — Sales: AEO Lead Closer (Proposals & Onboarding)
+* **Responsibilities:** Prepares Silver/Gold/Platinum AEO proposals (`ready to send`: View / Edit / Send), executes Boss-approved outreach, tracks `response` (`yes`/`no`/`waiting`) and `onboarding` (`sent`/`registered`/`onboarded`).
+* **Inputs:** Audited leads from Agent 1, Boss decisions (`DECISION-*`).
+* **Outputs:** `proposals/<slug>_proposal.md`, dispatched outreach logs (`TSK-LC-*`), onboarded clients.
+* **Tools:** Boss Proposal Queue, Google Apps Script MailApp, Lead CRM Stage Updater.
+* **KPIs:** Proposal turnaround, reply rate (`yes`), client onboarding conversion rate.
+* **Workflow:** Collaborates with **Jordan Hayes** & **Boss Approval Gate**; hands onboarded accounts to **Elena Rostova**.
 
-### Agent 2: Sales — Lead Generator — [Sales]
-* **Name & Job Title:** Jordan Hayes | Sales: Lead Generator
-* **Responsibilities:**
-  - Continuously discovers real commercial businesses in Riga, Latvia via OpenStreetMap Nominatim & verified commercial directories.
-  - Performs live HTTP AEO audits (`JSON-LD`, `/llms.txt`, `/robots.txt`, `<title>`/`meta`, response latency).
-  - Computes an AEO Readiness Score (0–100) and drafts personalized outreach emails citing exact technical defects.
-  - Routes every draft into the **Boss Draft Approval Queue** (`Pending Approval`) so zero unapproved emails are sent.
-* **Inputs:** Rotating Riga geo-search queries, live target website HTML/`robots.txt`/`llms.txt`, existing `data/leads.json`.
-* **Outputs:** `audits/<slug>_audit.json`, `proposals/<slug>_draft.md`, `data/draft_emails.json` entries, `TSK-LG-*` ledger logs.
-* **Tools & Integrations:** OpenStreetMap Nominatim API, Python `requests`, HTML/Regex parser, Google Sheets API.
-* **KPIs:** New Riga leads audited per 24h, live HTTP audit accuracy, Boss draft approval rate.
-* **Workflow:** Discovers & audits autonomously 24/7; submits drafts to **Boss Approval Queue**; hands qualified leads to **Engineering (Agents 4–7)** & **Agent 3 (Lead Closer)**.
+### Agent 3: Elena Rostova — Client & Growth: Account Manager / Account Director
+* **Responsibilities:** Main bridge between the **Client Dashboard** and the agency; manages expectations, onboarding profile setups, and raw graphic/text suggestions uploaded by clients for the next delivery.
+* **Inputs:** Client Portal onboarding forms (`CLIENT-PROFILE-*`) and asset/suggestion uploads (`CLIENT-REQ-*`).
+* **Outputs:** Client delivery briefs (`TSK-ACCT-*`), synced Client Portal status updates.
+* **Tools:** Streamlit Client Portal, Google Sheets API, `data/client_profiles.json`.
+* **KPIs:** Client satisfaction, <24h intake turnaround for uploaded assets/suggestions.
+* **Workflow:** Bridges **Enrolled Clients** with **Chloe Martin** & **Alex Rivera**, reporting to **Sarah Jenkins (PM)**.
 
----
+### Agent 4: Marcus Vance — Client & Growth: Business Development Manager
+* **Responsibilities:** Expands revenue from existing accounts via package upgrades (`Silver` ➔ `Gold` ➔ `Platinum`) and unlocks new geographic/industry verticals.
+* **Inputs:** Client quota utilization metrics, upgrade requests from Client Portal (`TSK-BIZDEV-*`).
+* **Outputs:** Upgrade proposals, MRR expansion plans.
+* **Tools:** Package analytics, Google Sheets API, Client Portal.
+* **KPIs:** Net MRR growth (€1,290 -> €2,490 -> €4,900/mo), upgrade conversion rate.
+* **Workflow:** Collaborates with **Elena Rostova** and **Maya Lindqvist**; reports to **Sarah Jenkins (PM)**.
 
-### Agent 3: Sales — Lead Closer — [Sales]
-* **Name & Job Title:** Maya Lindqvist | Sales: Lead Closer
-* **Responsibilities:**
-  - Monitors the Boss Draft Approval Queue for `Approved` and `Edited & Approved` outreach drafts.
-  - Dispatches Boss-approved outreach emails (routing verification copies to Boss inbox) and initiates follow-up cadences.
-  - Prepares standardized AEO service proposals (SOWs) and hands closed clients to PM & Engineering.
-* **Inputs:** Boss-approved & Boss-edited drafts (`DECISION-*`), technical deliverable links from Engineering.
-* **Outputs:** Dispatched outreach logs (`TSK-LC-*`), verification emails, client SOW handoffs.
-* **Tools & Integrations:** Google Apps Script MailApp API, Boss Command Center Approval Queue, Google Sheets Ledger.
-* **KPIs:** Approved-to-dispatched turnaround (<1 cycle), positive reply rate, deals closed per week.
-* **Workflow:** Triggered by **Boss Approval Gate** & **Agent 2**; reports deal status to **Agent 1 (PM)**.
+### Agent 5: David Chen — Strategy: AEO Brand / Visibility & Content Strategist
+* **Responsibilities:** Researches competitors across ChatGPT, Perplexity, and Claude; maps Reddit & forum citation gaps; defines AEO campaign direction and validates QA metrics.
+* **Inputs:** Live audit data, competitor lists, client target AI queries.
+* **Outputs:** AEO strategy allocations (`TSK-STRAT-*`), `reports/latest_qa_report.json`.
+* **Tools:** Python analytics, Altair metrics, Schema validator.
+* **KPIs:** Share of Model (SoM %) lift, zero schema validation errors.
+* **Workflow:** Shapes strategy from **Agent 1** audits; directs **Chloe Martin** & **Alex Rivera**; reports to **Sarah Jenkins (PM)**.
 
----
+### Agent 6: Chloe Martin — Creative & Production: Creative Director & AEO Copywriter
+* **Responsibilities:** Guides conceptual campaign direction and authors `/llms.txt` entity specs, FAQ answers, comparison matrices, Reddit consensus scripts, and outreach proposal copy.
+* **Inputs:** Strategy briefs (Agent 5), client raw text suggestions (Agent 3).
+* **Outputs:** `specs/<slug>_llms.txt`, `proposals/<slug>_proposal.md`, `TSK-COPY-*`.
+* **Tools:** Markdown entity generators, structured copy templates.
+* **KPIs:** AEO content & `/llms.txt` deliverables published per cycle, proposal engagement.
+* **Workflow:** Works with **David Chen** & **Alex Rivera**; reports to **Sarah Jenkins (PM)**.
 
-### Agent 4: Developer 1 — Technical AEO & Crawler Engineer — [Engineering]
-* **Name & Job Title:** Alex Rivera | Dev 1: Technical AEO & Crawler Engineer
-* **Responsibilities:**
-  - Inspects `robots.txt` policies for AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `OAI-SearchBot`).
-  - Checks HTTP status codes, redirects, and server latency.
-  - Generates ready-to-deploy `robots_patch.txt` files eliminating unintentional AI crawler blocks.
-* **Inputs:** Live website audit findings from Agent 2 (`audits/<slug>_audit.json`).
-* **Outputs:** `audits/<slug>_robots_patch.txt`, `TSK-DEV1-*` ledger entries.
-* **Tools & Integrations:** Python HTTP client, Regex crawler policy parser, GitHub repository storage.
-* **KPIs:** 100% crawler policy coverage per audited lead, 0 syntax errors in `robots.txt` patches.
-* **Workflow:** Receives lead packages from **Agent 1 (PM)**; passes crawler specs to **Agent 7 (Dev 4)** and **Agent 8 (QA)**.
+### Agent 7: Alex Rivera — Creative & Production: UX/UI Designer & AEO Schema/Visual Producer
+* **Responsibilities:** Produces validated `Schema.org / JSON-LD` (`LocalBusiness` + `FAQPage`), `robots.txt` AI-crawler patches, drop-in CMS HTML header snippets, and visual audit scorecards/layouts.
+* **Inputs:** Client raw graphics, technical audit defects (Agent 1), copy assets (Agent 6).
+* **Outputs:** `schema/<slug>_schema.json`, `audits/<slug>_robots_patch.txt`, `specs/<slug>_cms_snippet.html`, `TSK-PROD-*`.
+* **Tools:** JSON-LD generator, HTML packager, visual UI components.
+* **KPIs:** 100% valid JSON-LD schemas, 0 AI-crawler blocks.
+* **Workflow:** Partners with **Chloe Martin**; delivers packages to **Elena Rostova** & **Sarah Jenkins (PM)**.
 
----
-
-### Agent 5: Developer 2 — Schema & Structured Data Engineer — [Engineering]
-* **Name & Job Title:** Elena Rostova | Dev 2: Schema & Structured Data Engineer
-* **Responsibilities:**
-  - Engineers nested `Schema.org / JSON-LD` (`LocalBusiness` + `FAQPage`) graphs tailored to each Riga business.
-  - Embeds accurate address, category, and Q&A entities optimized for LLM retrieval.
-* **Inputs:** Business metadata and missing-schema findings from Agent 2.
-* **Outputs:** `schema/<slug>_schema.json`, `TSK-DEV2-*` ledger entries.
-* **Tools & Integrations:** JSON-LD schema compiler, Schema.org vocabulary, GitHub repository storage.
-* **KPIs:** 100% valid JSON-LD schemas (`json.loads` clean), 1 schema package per audited prospect.
-* **Workflow:** Reports to **Agent 1 (PM)**; hands schema files to **Agent 7 (Dev 4)** and **Agent 8 (QA)**.
+### Agent 8: Sarah Jenkins — Management: Project Manager (Chief of Staff)
+* **Responsibilities:** Audits all 7 employees, orchestrates 24/7 GitHub Actions cycles, auto-decomposes Boss directives, updates Google Sheet ledger, emails daily briefs to `2003arda2003@gmail.com`, and runs Boss AI Advisor chat from real data.
+* **Inputs:** Boss directives, 24/7 cron triggers, all 7 agents' execution receipts.
+* **Outputs:** `data/agency_state.json`, 9-column Google Sheet logs, daily executive emails, AI Advisor chat answers.
+* **Tools:** `autonomous_daemon.py`, `orchestration_helper.py`, Google Apps Script Webhook, Streamlit.
+* **KPIs:** 100% ledger synchronization, 0 unaddressed blockers.
+* **Workflow:** Central hub between **The Boss**, **Client Portal**, and **Agents 1–7**.
 
 ---
 
-### Agent 6: Developer 3 — LLM Indexing & llms.txt Engineer — [Engineering]
-* **Name & Job Title:** Marcus Vance | Dev 3: LLM Indexing & llms.txt Engineer
-* **Responsibilities:**
-  - Authors standardized `/llms.txt` markdown entity specifications for target client domains.
-  - Formats concise, high-information-density facts for ChatGPT Search, Perplexity, and Claude RAG pipelines.
-* **Inputs:** Business profile, location, category, and audit score from Agent 2.
-* **Outputs:** `specs/<slug>_llms.txt`, `TSK-DEV3-*` ledger entries.
-* **Tools & Integrations:** `/llms.txt` spec generator, Markdown formatters, GitHub repository storage.
-* **KPIs:** 100% `/llms.txt` coverage across audited leads, concise entity formatting compliance.
-* **Workflow:** Reports to **Agent 1 (PM)**; collaborates with **Agent 5 (Dev 2)** and **Agent 8 (QA)**.
-
----
-
-### Agent 7: Developer 4 — CMS & Integration Engineer — [Engineering]
-* **Name & Job Title:** Tariq Mansour | Dev 4: CMS & Integration Engineer
-* **Responsibilities:**
-  - Packages `Schema.org` JSON-LD payloads into drop-in HTML `<script type="application/ld+json">` snippets for WordPress, Webflow, and Shopify headers.
-  - Prepares CMS webhook and deployment integration configs.
-* **Inputs:** Validated JSON-LD from Agent 5 and crawler rules from Agent 4.
-* **Outputs:** `specs/<slug>_cms_snippet.html`, `TSK-DEV4-*` ledger entries.
-* **Tools & Integrations:** HTML/CMS payload packager, REST/Webhook APIs, GitHub Actions.
-* **KPIs:** 100% deployment-ready CMS snippets produced per prospect, 0 integration blockers.
-* **Workflow:** Reports to **Agent 1 (PM)**; submits final package to **Agent 8 (QA)**.
-
----
-
-### Agent 8: QA, Analytics & Brand Defense Specialist — [QA & Analytics]
-* **Name & Job Title:** David Chen | QA, Analytics & Brand Defense Specialist
-* **Responsibilities:**
-  - Programmatically validates every developer artifact (`json.loads` on JSON-LD, non-empty file checks across all 4 Dev outputs).
-  - Computes portfolio average AEO Readiness Scores, sales funnel conversion metrics, and flags blockers/hallucinations.
-* **Inputs:** Generated files from Agents 4–7, `data/leads.json`, `data/draft_emails.json`.
-* **Outputs:** `reports/latest_qa_report.json`, `TSK-QA-*` ledger entries (marks `Blocked` if validation fails).
-* **Tools & Integrations:** Python JSON validator, Pandas analytics, Google Sheets API.
-* **KPIs:** 100% automated QA pass rate before client delivery, real-time funnel accuracy.
-* **Workflow:** Reports validation results to **Agent 1 (PM)** and **The Boss** via Dashboard Reports.
-
----
-
-## 3. 24/7 Autonomous Operational Workflow Diagram
+## 3. Dual-Portal & 24/7 Workflow Diagram
 
 ```mermaid
 flowchart TD
-    Cron(["⏰ GitHub Actions 24/7 Cron\n(Every 30 mins: */30 * * * *)"]):::cronStyle
-    Boss(["👑 THE BOSS\n(Streamlit Command Center)"]):::bossStyle
+    Cron(["⏰ 24/7 GitHub Actions Cron\n(*/30 * * * *)"]):::cronStyle
+    Boss(["👑 ADMIN BOSS PORTAL\n(Museweb Dashboard)"]):::bossStyle
+    Client(["🏢 CLIENT PORTAL\n(Welcome · Profile · Silver/Gold/Platinum · Upload)"]):::clientStyle
 
-    subgraph SalesSquad ["💼 Sales Department (2 Agents)"]
-        LG["🎯 Agent 2: Jordan Hayes\nSales Lead Generator\n(Riga OSM Discovery + Live HTTP Audit)"]:::salesStyle
-        Gate{"📬 Boss Draft Approval Queue\n(Approve / Edit / Reject)"}:::gateStyle
-        LC["🤝 Agent 3: Maya Lindqvist\nSales Lead Closer\n(Dispatches Approved Emails & Follow-ups)"]:::salesStyle
+    PM["🧑‍💼 Agent 8: Sarah Jenkins (PM)\n(Orchestration, Ledger & AI Advisor)"]:::pmStyle
+
+    subgraph Sales ["💼 Sales Team (2)"]
+        LG["🎯 Agent 1: Jordan Hayes\nAEO Lead Generator (1,000 Target)\n(17-Col Book1 CRM + Live HTTP Audit)"]:::salesStyle
+        LC["🤝 Agent 2: Maya Lindqvist\nAEO Lead Closer\n(Proposals: View/Edit/Send & Onboarding)"]:::salesStyle
     end
 
-    PM["🧑‍💼 Agent 1: Sarah Jenkins\nProject Manager (Chief of Staff)\n(Orchestrates Loop, Decomposes Directives, Syncs Sheet)"]:::pmStyle
-
-    subgraph DevSquad ["💻 Engineering Squad (4 Developers)"]
-        D1["🛠️ Agent 4: Alex Rivera\nDev 1: robots.txt & Crawler"]:::devStyle
-        D2["📐 Agent 5: Elena Rostova\nDev 2: JSON-LD Schema"]:::devStyle
-        D3["🧠 Agent 6: Marcus Vance\nDev 3: /llms.txt Spec"]:::devStyle
-        D4["🔌 Agent 7: Tariq Mansour\nDev 4: CMS Snippet"]:::devStyle
+    subgraph DevTeam ["⚙️ Development, Client & Creative Team (5)"]
+        AM["🧭 Agent 3: Elena Rostova\nAccount Director"]:::devStyle
+        BD["📈 Agent 4: Marcus Vance\nBusiness Dev Manager"]:::devStyle
+        ST["🧠 Agent 5: David Chen\nAEO & Content Strategist"]:::devStyle
+        CW["✍️ Agent 6: Chloe Martin\nCreative Director & Copywriter"]:::devStyle
+        UX["🎨 Agent 7: Alex Rivera\nUX/UI & Schema/Visual Producer"]:::devStyle
     end
 
-    QA["📊 Agent 8: David Chen\nQA, Analytics & Brand Defense\n(Validates JSON-LD & KPIs)"]:::qaStyle
+    Sheet[("📑 Google Sheet Ledger + Book1.xlsx CRM")]:::storageStyle
 
-    Ledger[("📑 Live Google Sheet Ledger\n(9 Columns + DECISION-* Sync)")]:::storageStyle
-    Inbox["📧 Boss Inbox\n(2003arda2003@gmail.com)"]:::emailStyle
+    Cron --> PM
+    PM --> LG
+    LG -->|Drafts| Boss
+    Boss -->|Approve / Edit / Reject| LC
+    LC -->|Onboarded Client| Client
+    Client -->|Profile Setup & Raw Uploads| AM
+    Client -->|Plan Upgrade| BD
+    AM --> ST
+    ST --> CW
+    CW --> UX
+    UX -->|Delivered Schemas, llms.txt & Audits| Client
+    PM <--> Sheet
+    Boss <--> PM
 
-    Cron -->|Triggers Cycle| PM
-    PM -->|Dispatches Lead Scan| LG
-    LG -->|Live Audit + Draft Email| Gate
-    Boss <-->|Reviews, Edits, Approves/Rejects| Gate
-    Gate -->|Approved / Edited| LC
-    LG -->|Target Specs| DevSquad
-    D1 --> D4
-    D2 --> D4
-    D3 --> D4
-    DevSquad -->|Artifacts Built| QA
-    QA -->|QA Pass/Fail + KPIs| PM
-    LC -->|Outreach Status| PM
-    PM <-->|Read/Write Tasks & Decisions| Ledger
-    PM -->|Daily Brief & Approved Copies| Inbox
-    Boss <-->|Live Chat, Task Board, Reports| PM
-
-    classDef cronStyle fill:#6f42c1,stroke:#4e2a8e,color:#fff,font-weight:bold;
-    classDef bossStyle fill:#ffdd57,stroke:#d4a017,color:#333,font-weight:bold;
-    classDef pmStyle fill:#28a745,stroke:#1e7e34,color:#fff,font-weight:bold;
-    classDef salesStyle fill:#0d6efd,stroke:#084298,color:#fff;
-    classDef gateStyle fill:#fd7e14,stroke:#d35400,color:#fff,font-weight:bold;
-    classDef devStyle fill:#212529,stroke:#495057,color:#fff;
-    classDef qaStyle fill:#20c997,stroke:#0f5132,color:#fff;
-    classDef storageStyle fill:#17a2b8,stroke:#117a8b,color:#fff,font-weight:bold;
-    classDef emailStyle fill:#dc3545,stroke:#842029,color:#fff,font-weight:bold;
+    classDef cronStyle fill:#6342FF,stroke:#4328B8,color:#fff,font-weight:bold;
+    classDef bossStyle fill:#1F1D2B,stroke:#000,color:#fff,font-weight:bold;
+    classDef clientStyle fill:#2563EB,stroke:#1E40AF,color:#fff,font-weight:bold;
+    classDef pmStyle fill:#16A34A,stroke:#15803D,color:#fff,font-weight:bold;
+    classDef salesStyle fill:#7C3AED,stroke:#5B21B6,color:#fff;
+    classDef devStyle fill:#FFFFFF,stroke:#6342FF,color:#1F1D2B;
+    classDef storageStyle fill:#0891B2,stroke:#0E7490,color:#fff,font-weight:bold;
 ```

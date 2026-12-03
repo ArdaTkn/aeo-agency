@@ -1,58 +1,79 @@
 [
   {
-    "timestamp": "2026-12-03 11:11:06 UTC",
+    "timestamp": "2026-12-03 12:26:14 UTC",
     "agent": "Jordan Hayes (Lead Gen)",
     "department": "Sales",
-    "action": "Audited The Botanist Riga (Score 0/100) & queued draft DRF-1796296257-1 for Boss approval.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/the_botanist_riga_draft.md"
+    "action": "Added Lead #1/1000: The Botanist Riga (Score 0/100, Platinum tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/the_botanist_riga_audit.json"
   },
   {
-    "timestamp": "2026-12-03 11:11:17 UTC",
-    "agent": "Engineering Squad (4 Devs)",
-    "department": "Engineering",
-    "action": "Built robots_patch, JSON-LD schema, llms.txt & CMS snippet for The Botanist Riga.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/the_botanist_riga_schema.json"
+    "timestamp": "2026-12-03 12:26:14 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Platinum proposal for The Botanist Riga.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/the_botanist_riga_proposal.md"
   },
   {
-    "timestamp": "2026-12-03 11:11:21 UTC",
+    "timestamp": "2026-12-03 12:26:24 UTC",
     "agent": "Jordan Hayes (Lead Gen)",
     "department": "Sales",
-    "action": "Audited Neiburgs Hotel & Restaurant (Score 50/100) & queued draft DRF-1796296257-2 for Boss approval.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/neiburgs_hotel_restaurant_draft.md"
+    "action": "Added Lead #2/1000: Neiburgs Hotel & Restaurant (Score 50/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/neiburgs_hotel_restaurant_audit.json"
   },
   {
-    "timestamp": "2026-12-03 11:11:28 UTC",
-    "agent": "Engineering Squad (4 Devs)",
-    "department": "Engineering",
-    "action": "Built robots_patch, JSON-LD schema, llms.txt & CMS snippet for Neiburgs Hotel & Restaurant.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/neiburgs_hotel_restaurant_schema.json"
+    "timestamp": "2026-12-03 12:26:24 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Neiburgs Hotel & Restaurant.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/neiburgs_hotel_restaurant_proposal.md"
   },
   {
-    "timestamp": "2026-12-03 11:11:32 UTC",
+    "timestamp": "2026-12-03 12:26:33 UTC",
     "agent": "Jordan Hayes (Lead Gen)",
     "department": "Sales",
-    "action": "Audited Duck Republik Student Hotel Riga (Score 55/100) & queued draft DRF-1796296257-3 for Boss approval.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/duck_republik_student_hotel_riga_draft.md"
+    "action": "Added Lead #3/1000: Duck Republik Student Hotel Riga (Score 55/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/duck_republik_student_hotel_riga_audit.json"
   },
   {
-    "timestamp": "2026-12-03 11:11:42 UTC",
-    "agent": "Engineering Squad (4 Devs)",
-    "department": "Engineering",
-    "action": "Built robots_patch, JSON-LD schema, llms.txt & CMS snippet for Duck Republik Student Hotel Riga.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/duck_republik_student_hotel_riga_schema.json"
+    "timestamp": "2026-12-03 12:26:33 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Duck Republik Student Hotel Riga.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/duck_republik_student_hotel_riga_proposal.md"
   },
   {
-    "timestamp": "2026-12-03 11:11:43 UTC",
-    "agent": "David Chen (QA & Analytics)",
-    "department": "QA & Analytics",
-    "action": "QA Validation PASSED. Avg AEO Score across 3 Riga businesses: 35.0/100.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/reports/latest_qa_report.json"
+    "timestamp": "2026-12-03 12:26:43 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #4/1000: Rixwell Old Riga Palace Hotel (Score 10/100, Platinum tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/rixwell_old_riga_palace_hotel_audit.json"
   },
   {
-    "timestamp": "2026-12-03 11:11:46 UTC",
+    "timestamp": "2026-12-03 12:26:43 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Platinum proposal for Rixwell Old Riga Palace Hotel.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/rixwell_old_riga_palace_hotel_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-03 12:26:52 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #5/1000: Grand Hotel Kempinski Riga (Score 100/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/grand_hotel_kempinski_riga_audit.json"
+  },
+  {
+    "timestamp": "2026-12-03 12:26:52 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for Grand Hotel Kempinski Riga.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/grand_hotel_kempinski_riga_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-03 12:26:55 UTC",
     "agent": "Sarah Jenkins (PM)",
     "department": "Management",
-    "action": "Cycle #1 synced to Google Sheet. Pending Boss approvals: 3.",
+    "action": "Cycle #1 synced (5/1000 leads, 5 proposals pending Boss review).",
     "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
   }
 ]
