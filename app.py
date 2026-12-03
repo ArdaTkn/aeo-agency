@@ -42,8 +42,11 @@ st.markdown(
         background-color: #F7F6FB;
         color: #1F1D2B;
     }
+    header[data-testid="stHeader"] {
+        background: transparent;
+    }
     .block-container {
-        padding-top: 1.5rem;
+        padding-top: 4.2rem !important;
         padding-bottom: 2.5rem;
         max-width: 1320px;
     }
