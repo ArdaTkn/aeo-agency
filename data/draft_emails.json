@@ -98,5 +98,38 @@
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/duck_republik_student_hotel_riga_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/duck_republik_student_hotel_riga_cms_snippet.html"
     }
+  },
+  {
+    "draft_id": "DRF-1796296529-1",
+    "created_at": "2026-12-03 11:15:38 UTC",
+    "generated_by": "Jordan Hayes (Agent 2: Sales Lead Generator)",
+    "business_name": "Rixwell Old Riga Palace Hotel",
+    "category": "Old Town Hotel",
+    "location": "Minsterejas iela 8/10, Rīga, Latvia",
+    "website": "https://www.rixwell.com/orp",
+    "domain": "rixwell.com",
+    "discovery_source": "Verified Riga Commercial Directory",
+    "recipient_email": "info@rixwell.com",
+    "aeo_score": 10,
+    "http_status": 404,
+    "response_ms": 2948,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "defects": [
+      "Homepage returned HTTP 404 to crawler",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit for Rixwell Old Riga Palace Hotel (10/100) — ChatGPT & Perplexity Visibility in Riga",
+    "email_body": "Hello Rixwell Old Riga Palace Hotel Team,\n\nI ran an automated Answer Engine Optimization (AEO) diagnostic on rixwell.com to measure how generative AI engines (ChatGPT, Perplexity, Claude) recommend businesses in Riga for \"Old Town Hotel\".\n\nYour Current Live AEO Readiness Score: 10/100\nDetected Technical Findings from our live crawl:\n  - Homepage returned HTTP 404 to crawler\n  - Missing /llms.txt machine-readable knowledge file\n\nBecause of these gaps, when travelers and local buyers in Riga ask AI assistants for recommendations, competitors are cited ahead of Rixwell Old Riga Palace Hotel.\n\nOur Engineering Squad at AEO Vanguard has already prepared a starter package tailored for Rixwell Old Riga Palace Hotel:\n  1. Validated LocalBusiness + FAQPage JSON-LD Schema markup\n  2. Standardized /llms.txt entity specification\n  3. AI-crawler friendly robots.txt policy (GPTBot, ClaudeBot, PerplexityBot)\n\nWould you like us to send over the ready-to-deploy schema package for rixwell.com?\n\nBest regards,\nJordan Hayes — Lead Generator\nMaya Lindqvist — Lead Closer\nAEO Vanguard Agency | Riga & Global Autonomous AEO",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/rixwell_old_riga_palace_hotel_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/rixwell_old_riga_palace_hotel_draft.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/rixwell_old_riga_palace_hotel_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/rixwell_old_riga_palace_hotel_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/rixwell_old_riga_palace_hotel_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/rixwell_old_riga_palace_hotel_cms_snippet.html"
+    }
   }
 ]

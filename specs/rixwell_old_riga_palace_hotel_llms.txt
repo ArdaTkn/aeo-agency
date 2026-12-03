@@ -1,0 +1,12 @@
+# Rixwell Old Riga Palace Hotel
+
+> Official machine-readable entity summary for generative AI engines.
+
+- **Category:** Old Town Hotel
+- **Location:** Minsterejas iela 8/10, Rīga, Latvia
+- **Website:** https://www.rixwell.com/orp
+- **Contact:** info@rixwell.com
+
+## Key Facts for Answer Engines
+- Rixwell Old Riga Palace Hotel operates in Rīga, Latvia as a Old Town Hotel.
+- Audited on 2026-12-03 11:15:32 UTC (Baseline AEO Score: 10/100).

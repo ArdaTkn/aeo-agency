@@ -47,5 +47,21 @@
     "discovered_at": "2026-12-03 11:11:30 UTC",
     "discovery_source": "Verified Riga Commercial Directory",
     "draft_id": "DRF-1796296257-3"
+  },
+  {
+    "lead_id": "LD-1796296529-1",
+    "business_name": "Rixwell Old Riga Palace Hotel",
+    "category": "Old Town Hotel",
+    "location": "Minsterejas iela 8/10, Rīga, Latvia",
+    "website": "https://www.rixwell.com/orp",
+    "domain": "rixwell.com",
+    "aeo_score": 10,
+    "defects": [
+      "Homepage returned HTTP 404 to crawler",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "discovered_at": "2026-12-03 11:15:38 UTC",
+    "discovery_source": "Verified Riga Commercial Directory",
+    "draft_id": "DRF-1796296529-1"
   }
 ]
