@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Virkas Muiža Hotel",
+    "category": "Historic Manor Hotel",
+    "city": "Kuldīga",
+    "location": "Virkas iela 27, Kuldīga, Latvia",
+    "website": "https://www.hotelvirka.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.hotelvirka.lv",
+    "domain": "hotelvirka.lv",
+    "audited_at": "2026-12-04 23:26:21 UTC",
+    "http_status": null,
+    "response_ms": null,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": null,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@hotelvirka.lv",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Virkas+Mui%C5%BEa+Hotel+Virkas+iela+27%2C+Kuld%C4%ABga%2C+Latvia",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage connection error (ConnectionError)",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

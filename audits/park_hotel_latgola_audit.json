@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Park Hotel Latgola",
+    "category": "City Center Hotel",
+    "city": "Daugavpils",
+    "location": "Ģimnāzijas iela 46, Daugavpils, Latvia",
+    "website": "https://www.hotellatgola.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.hotellatgola.lv",
+    "domain": "hotellatgola.lv",
+    "audited_at": "2026-12-04 23:26:25 UTC",
+    "http_status": 200,
+    "response_ms": 2953,
+    "title": "Park Hotel Latgola",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "reception@hotellatgola.lv",
+    "phone": "Not listed",
+    "fb_acc": "https://www.facebook.com/hotellatgola.lv",
+    "insta_acc": "None detected",
+    "x_acc": "https://twitter.com/HotelLatgola",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Park+Hotel+Latgola+%C4%A2imn%C4%81zijas+iela+46%2C+Daugavpils%2C+Latvia",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

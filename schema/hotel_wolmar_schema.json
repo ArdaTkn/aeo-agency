@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Hotel Wolmar",
+      "url": "https://www.wolmar.lv",
+      "telephone": "Not listed",
+      "email": "info@wolmar.lv",
+      "description": "Hotel Wolmar — Boutique Business Hotel in Tērbatas iela 16A, Valmiera, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Tērbatas iela 16A, Valmiera, Latvia",
+        "addressLocality": "Valmiera",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Hotel Wolmar for Boutique Business Hotel in Valmiera?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hotel Wolmar operates at Tērbatas iela 16A, Valmiera, Latvia providing verified Boutique Business Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

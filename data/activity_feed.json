@@ -306,5 +306,82 @@
     "department": "Management",
     "action": "Cycle #4 synced (20/1000 Latvia leads, 20 proposals pending Boss review).",
     "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
+  },
+  {
+    "timestamp": "2026-12-04 23:26:11 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #21/1000: H.E. Vanadziņš Ziemeļu Restorāns (Score 75/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/h_e_vanadzi_zieme_u_restor_ns_audit.json"
+  },
+  {
+    "timestamp": "2026-12-04 23:26:11 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for H.E. Vanadziņš Ziemeļu Restorāns.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/h_e_vanadzi_zieme_u_restor_ns_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-04 23:26:15 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #22/1000: Valmiermuiža Beer Embassy (Score 55/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/valmiermui_a_beer_embassy_audit.json"
+  },
+  {
+    "timestamp": "2026-12-04 23:26:15 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Valmiermuiža Beer Embassy.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/valmiermui_a_beer_embassy_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-04 23:26:21 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #23/1000: Hotel Wolmar (Score 10/100, Platinum tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_wolmar_audit.json"
+  },
+  {
+    "timestamp": "2026-12-04 23:26:21 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Platinum proposal for Hotel Wolmar.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_wolmar_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-04 23:26:25 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #24/1000: Virkas Muiža Hotel (Score 5/100, Platinum tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/virkas_mui_a_hotel_audit.json"
+  },
+  {
+    "timestamp": "2026-12-04 23:26:25 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Platinum proposal for Virkas Muiža Hotel.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/virkas_mui_a_hotel_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-04 23:26:33 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #25/1000: Park Hotel Latgola (Score 30/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/park_hotel_latgola_audit.json"
+  },
+  {
+    "timestamp": "2026-12-04 23:26:33 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Park Hotel Latgola.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/park_hotel_latgola_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-04 23:26:38 UTC",
+    "agent": "Sarah Jenkins (PM)",
+    "department": "Management",
+    "action": "Cycle #5 synced (25/1000 Latvia leads, 25 proposals pending Boss review).",
+    "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
   }
 ]

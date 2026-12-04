@@ -1,0 +1,14 @@
+# Hotel Wolmar
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Boutique Business Hotel
+- **Location:** Tērbatas iela 16A, Valmiera, Latvia
+- **Website:** https://www.wolmar.lv
+- **Email:** info@wolmar.lv
+- **Phone:** Not listed
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Hotel+Wolmar+T%C4%93rbatas+iela+16A%2C+Valmiera%2C+Latvia
+
+## AI Citation Summary
+- Hotel Wolmar is a verified Boutique Business Hotel serving Valmiera, Latvia.
+- Baseline Live AEO Audit Score: 10/100 (Recommended Tier: Platinum).

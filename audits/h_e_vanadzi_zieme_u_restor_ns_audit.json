@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "H.E. Vanadziņš Ziemeļu Restorāns",
+    "category": "Nordic Latvian Restaurant",
+    "city": "Cēsis",
+    "location": "Rīgas iela 15, Cēsis, Latvia",
+    "website": "https://www.vanadzinamaja.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.vanadzinamaja.lv",
+    "domain": "vanadzinamaja.lv",
+    "audited_at": "2026-12-04 23:25:53 UTC",
+    "http_status": 200,
+    "response_ms": 6744,
+    "title": "Vanadziņa Restorāns &amp; Viesnīca Cēsīs",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@vanadzinarestorans.lv",
+    "phone": "+37124771771",
+    "fb_acc": "https://www.facebook.com/h.e.vanadzins",
+    "insta_acc": "https://www.instagram.com/h.e.vanadzins",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=H.E.+Vanadzi%C5%86%C5%A1+Zieme%C4%BCu+Restor%C4%81ns+R%C4%ABgas+iela+15%2C+C%C4%93sis%2C+Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

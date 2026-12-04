@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Valmiermuiža Beer Embassy",
+      "url": "https://www.valmiermuiza.lv",
+      "telephone": "Not listed",
+      "email": "info@valmiermuiza.lv",
+      "description": "Valmiermuiža Beer Embassy — Craft Brewery & Gastro Pub in Dzirnavu iela 2, Valmiermuiža, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Dzirnavu iela 2, Valmiermuiža, Latvia",
+        "addressLocality": "Valmiera",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Valmiermuiža Beer Embassy for Craft Brewery & Gastro Pub in Valmiera?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Valmiermuiža Beer Embassy operates at Dzirnavu iela 2, Valmiermuiža, Latvia providing verified Craft Brewery & Gastro Pub services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

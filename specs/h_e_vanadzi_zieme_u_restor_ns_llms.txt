@@ -1,0 +1,14 @@
+# H.E. Vanadziņš Ziemeļu Restorāns
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Nordic Latvian Restaurant
+- **Location:** Rīgas iela 15, Cēsis, Latvia
+- **Website:** https://www.vanadzinamaja.lv
+- **Email:** info@vanadzinarestorans.lv
+- **Phone:** +37124771771
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=H.E.+Vanadzi%C5%86%C5%A1+Zieme%C4%BCu+Restor%C4%81ns+R%C4%ABgas+iela+15%2C+C%C4%93sis%2C+Latvia
+
+## AI Citation Summary
+- H.E. Vanadziņš Ziemeļu Restorāns is a verified Nordic Latvian Restaurant serving Cēsis, Latvia.
+- Baseline Live AEO Audit Score: 75/100 (Recommended Tier: Silver).
