@@ -152,5 +152,82 @@
     "department": "Management",
     "action": "Cycle #2 synced (10/1000 Latvia leads, 10 proposals pending Boss review).",
     "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
+  },
+  {
+    "timestamp": "2026-12-04 07:22:36 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #11/1000: Old City Boutique Hotel (Score 5/100, Platinum tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/old_city_boutique_hotel_audit.json"
+  },
+  {
+    "timestamp": "2026-12-04 07:22:36 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Platinum proposal for Old City Boutique Hotel.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/old_city_boutique_hotel_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-04 07:22:40 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #12/1000: Hotel Jūrmala SPA (Score 30/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_j_rmala_spa_audit.json"
+  },
+  {
+    "timestamp": "2026-12-04 07:22:40 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Hotel Jūrmala SPA.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_j_rmala_spa_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-04 07:22:46 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #13/1000: Siva Hotel (Score 30/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/siva_hotel_audit.json"
+  },
+  {
+    "timestamp": "2026-12-04 07:22:46 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Siva Hotel.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/siva_hotel_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-04 07:22:51 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #14/1000: Gan bei - Via Jurmala Outlet Village (Score 75/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/gan_bei_via_jurmala_outlet_village_audit.json"
+  },
+  {
+    "timestamp": "2026-12-04 07:22:51 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for Gan bei - Via Jurmala Outlet Village.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/gan_bei_via_jurmala_outlet_village_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-04 07:22:55 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #15/1000: FTD Pizza Jūrmala (Score 0/100, Platinum tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/ftd_pizza_j_rmala_audit.json"
+  },
+  {
+    "timestamp": "2026-12-04 07:22:55 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Platinum proposal for FTD Pizza Jūrmala.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/ftd_pizza_j_rmala_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-04 07:22:58 UTC",
+    "agent": "Sarah Jenkins (PM)",
+    "department": "Management",
+    "action": "Cycle #3 synced (15/1000 Latvia leads, 15 proposals pending Boss review).",
+    "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
   }
 ]

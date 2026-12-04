@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Hotel Jūrmala SPA",
+    "category": "Jurmala Hotel",
+    "city": "Jurmala",
+    "location": "Hotel Jūrmala SPA,  47/49,  Jomas iela",
+    "website": "https://www.hoteljurmala.com/",
+    "osm_phone": "67784415",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Jurmala Latvia')"
+  },
+  "audit": {
+    "url": "https://www.hoteljurmala.com/",
+    "domain": "hoteljurmala.com",
+    "audited_at": "2026-12-04 07:22:36 UTC",
+    "http_status": 200,
+    "response_ms": 575,
+    "title": "Jūrmala SPA Hotel | Jūrmala SPA Hotel",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "booking@hoteljurmala.com",
+    "phone": "67784415",
+    "fb_acc": "https://www.facebook.com/tr",
+    "insta_acc": "https://www.instagram.com/hoteljurmala",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Hotel+J%C5%ABrmala+SPA+Hotel+J%C5%ABrmala+SPA%2C++47%2F49%2C++Jomas+iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

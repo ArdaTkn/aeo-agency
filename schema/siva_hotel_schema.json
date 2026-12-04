@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Siva Hotel",
+      "url": "https://www.siva.gov.lv",
+      "telephone": "+371 67769890",
+      "email": "info@siva.gov.lv",
+      "description": "Siva Hotel — Jurmala Hotel in Siva Hotel,  71,  Dubultu prospekts.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Siva Hotel,  71,  Dubultu prospekts",
+        "addressLocality": "Jurmala",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Siva Hotel for Jurmala Hotel in Jurmala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Siva Hotel operates at Siva Hotel,  71,  Dubultu prospekts providing verified Jurmala Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Old City Boutique Hotel",
+    "category": "Riga Boutique",
+    "city": "Riga",
+    "location": "Old City Boutique Hotel,  10,  Teātra iela",
+    "website": "http://www.oldcityhotel.lv",
+    "osm_phone": "",
+    "discovery_source": "OpenStreetMap Nominatim ('boutique Riga Latvia')"
+  },
+  "audit": {
+    "url": "http://www.oldcityhotel.lv",
+    "domain": "oldcityhotel.lv",
+    "audited_at": "2026-12-04 07:22:32 UTC",
+    "http_status": null,
+    "response_ms": null,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": null,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@oldcityhotel.lv",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Old+City+Boutique+Hotel+Old+City+Boutique+Hotel%2C++10%2C++Te%C4%81tra+iela",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage connection error (ConnectionError)",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

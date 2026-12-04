@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Siva Hotel",
+    "category": "Jurmala Hotel",
+    "city": "Jurmala",
+    "location": "Siva Hotel,  71,  Dubultu prospekts",
+    "website": "https://www.siva.gov.lv",
+    "osm_phone": "+371 67769890",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Jurmala Latvia')"
+  },
+  "audit": {
+    "url": "https://www.siva.gov.lv",
+    "domain": "siva.gov.lv",
+    "audited_at": "2026-12-04 07:22:40 UTC",
+    "http_status": 200,
+    "response_ms": 1133,
+    "title": "Sākumlapa | Sociālās integrācijas valsts aģentūra",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@siva.gov.lv",
+    "phone": "+371 67769890",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Siva+Hotel+Siva+Hotel%2C++71%2C++Dubultu+prospekts",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

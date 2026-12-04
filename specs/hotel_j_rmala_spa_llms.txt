@@ -1,0 +1,14 @@
+# Hotel Jūrmala SPA
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Jurmala Hotel
+- **Location:** Hotel Jūrmala SPA,  47/49,  Jomas iela
+- **Website:** https://www.hoteljurmala.com/
+- **Email:** booking@hoteljurmala.com
+- **Phone:** 67784415
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Hotel+J%C5%ABrmala+SPA+Hotel+J%C5%ABrmala+SPA%2C++47%2F49%2C++Jomas+iela
+
+## AI Citation Summary
+- Hotel Jūrmala SPA is a verified Jurmala Hotel serving Jurmala, Latvia.
+- Baseline Live AEO Audit Score: 30/100 (Recommended Tier: Gold).

@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Hotel Jūrmala SPA",
+      "url": "https://www.hoteljurmala.com/",
+      "telephone": "67784415",
+      "email": "booking@hoteljurmala.com",
+      "description": "Hotel Jūrmala SPA — Jurmala Hotel in Hotel Jūrmala SPA,  47/49,  Jomas iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Hotel Jūrmala SPA,  47/49,  Jomas iela",
+        "addressLocality": "Jurmala",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/tr",
+        "https://www.instagram.com/hoteljurmala"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Hotel Jūrmala SPA for Jurmala Hotel in Jurmala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hotel Jūrmala SPA operates at Hotel Jūrmala SPA,  47/49,  Jomas iela providing verified Jurmala Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "business": {
+    "name": "FTD Pizza Jūrmala",
+    "category": "Jurmala Restaurant",
+    "city": "Jurmala",
+    "location": "FTD Pizza Jūrmala,  11A,  Vienības prospekts",
+    "website": "https://jurmala.ftdpizza.com/",
+    "osm_phone": "26 244 735",
+    "discovery_source": "OpenStreetMap Nominatim ('restaurant Jurmala Latvia')"
+  },
+  "audit": {
+    "url": "https://jurmala.ftdpizza.com/",
+    "domain": "jurmala.ftdpizza.com",
+    "audited_at": "2026-12-04 07:22:51 UTC",
+    "http_status": 403,
+    "response_ms": 397,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [
+      "gptbot",
+      "claudebot"
+    ],
+    "discovered_email": "info@jurmala.ftdpizza.com",
+    "phone": "26 244 735",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=FTD+Pizza+J%C5%ABrmala+FTD+Pizza+J%C5%ABrmala%2C++11A%2C++Vien%C4%ABbas+prospekts",
+    "aeo_score": 0,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 403",
+      "Missing /llms.txt machine-readable knowledge file",
+      "robots.txt blocks AI crawlers: gptbot, claudebot"
+    ]
+  }
+}

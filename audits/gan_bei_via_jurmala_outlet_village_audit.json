@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Gan bei - Via Jurmala Outlet Village",
+    "category": "Jurmala Restaurant",
+    "city": "Jurmala",
+    "location": "Gan bei - Via Jurmala Outlet Village,  12 k-9,  Jaunā iela",
+    "website": "https://ganbei.lv/",
+    "osm_phone": "+371 28 440 111",
+    "discovery_source": "OpenStreetMap Nominatim ('restaurant Jurmala Latvia')"
+  },
+  "audit": {
+    "url": "https://ganbei.lv/",
+    "domain": "ganbei.lv",
+    "audited_at": "2026-12-04 07:22:46 UTC",
+    "http_status": 200,
+    "response_ms": 1218,
+    "title": "Ēdienu piegāde Rīgā",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "operatori@lage.lv",
+    "phone": "+371 28 440 111",
+    "fb_acc": "https://www.facebook.com/GanbeiLV",
+    "insta_acc": "https://www.instagram.com/ganbei_lv",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Gan+bei+-+Via+Jurmala+Outlet+Village+Gan+bei+-+Via+Jurmala+Outlet+Village%2C++12+k-9%2C++Jaun%C4%81+iela",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ]
+  }
+}

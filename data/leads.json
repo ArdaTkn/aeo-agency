@@ -237,7 +237,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/double9_coworking_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/double9_coworking_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/double9_coworking_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 7,
@@ -276,7 +277,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/magn_ts_coworking_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/magn_ts_coworking_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/magn_ts_coworking_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 8,
@@ -314,7 +316,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hamann_coworking_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hamann_coworking_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hamann_coworking_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 9,
@@ -354,7 +357,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/r_gas_v_stures_un_ku_niec_bas_muzejs_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_v_stures_un_ku_niec_bas_muzejs_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_v_stures_un_ku_niec_bas_muzejs_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 10,
@@ -393,6 +397,204 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/r_gas_avi_cijas_tehnikas_muzejs_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_avi_cijas_tehnikas_muzejs_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_avi_cijas_tehnikas_muzejs_cms_snippet.html"
+    },
+    "ready_to_send": "Pending Review"
+  },
+  {
+    "number": 11,
+    "name": "Old City Boutique Hotel",
+    "email": "info@oldcityhotel.lv",
+    "website": "http://www.oldcityhotel.lv",
+    "phone": "Not listed",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Old+City+Boutique+Hotel+Old+City+Boutique+Hotel%2C++10%2C++Te%C4%81tra+iela",
+    "Remark": "Riga Boutique | Old City Boutique Hotel,  10,  Teātra iela",
+    "AEO Score & Extra Info": "AEO Score: 5/100 | Pkg: Platinum | Top Gap: Homepage connection error (ConnectionError)",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/old_city_boutique_hotel_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/old_city_boutique_hotel_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "oldcityhotel.lv",
+    "category": "Riga Boutique",
+    "location": "Old City Boutique Hotel,  10,  Teātra iela",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage connection error (ConnectionError)",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796368943-1",
+    "email_subject": "AEO Audit (5/100) & Platinum Proposal for Old City Boutique Hotel — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Old City Boutique Hotel Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on oldcityhotel.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Boutique businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 5/100\nDetected Technical Findings:\n- Homepage connection error (ConnectionError)\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Old City Boutique Hotel ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-04 07:22:33 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('boutique Riga Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/old_city_boutique_hotel_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/old_city_boutique_hotel_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/old_city_boutique_hotel_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/old_city_boutique_hotel_cms_snippet.html"
+    }
+  },
+  {
+    "number": 12,
+    "name": "Hotel Jūrmala SPA",
+    "email": "booking@hoteljurmala.com",
+    "website": "https://www.hoteljurmala.com/",
+    "phone": "67784415",
+    "fb acc": "https://www.facebook.com/tr",
+    "insta acc": "https://www.instagram.com/hoteljurmala",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Hotel+J%C5%ABrmala+SPA+Hotel+J%C5%ABrmala+SPA%2C++47%2F49%2C++Jomas+iela",
+    "Remark": "Jurmala Hotel | Hotel Jūrmala SPA,  47/49,  Jomas iela",
+    "AEO Score & Extra Info": "AEO Score: 30/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_j_rmala_spa_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_j_rmala_spa_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "hoteljurmala.com",
+    "category": "Jurmala Hotel",
+    "location": "Hotel Jūrmala SPA,  47/49,  Jomas iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796368943-2",
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Hotel Jūrmala SPA — ChatGPT & Perplexity in Jurmala, Latvia",
+    "email_body": "Hello Hotel Jūrmala SPA Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hoteljurmala.com to see how ChatGPT, Perplexity, and Claude recommend Jurmala Hotel businesses in Jurmala, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Jūrmala SPA ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-04 07:22:37 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Jurmala Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_j_rmala_spa_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_j_rmala_spa_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_j_rmala_spa_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_j_rmala_spa_cms_snippet.html"
+    }
+  },
+  {
+    "number": 13,
+    "name": "Siva Hotel",
+    "email": "info@siva.gov.lv",
+    "website": "https://www.siva.gov.lv",
+    "phone": "+371 67769890",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Siva+Hotel+Siva+Hotel%2C++71%2C++Dubultu+prospekts",
+    "Remark": "Jurmala Hotel | Siva Hotel,  71,  Dubultu prospekts",
+    "AEO Score & Extra Info": "AEO Score: 30/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/siva_hotel_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/siva_hotel_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "siva.gov.lv",
+    "category": "Jurmala Hotel",
+    "location": "Siva Hotel,  71,  Dubultu prospekts",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796368943-3",
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Siva Hotel — ChatGPT & Perplexity in Jurmala, Latvia",
+    "email_body": "Hello Siva Hotel Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on siva.gov.lv to see how ChatGPT, Perplexity, and Claude recommend Jurmala Hotel businesses in Jurmala, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Siva Hotel ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-04 07:22:43 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Jurmala Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/siva_hotel_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/siva_hotel_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/siva_hotel_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/siva_hotel_cms_snippet.html"
+    }
+  },
+  {
+    "number": 14,
+    "name": "Gan bei - Via Jurmala Outlet Village",
+    "email": "operatori@lage.lv",
+    "website": "https://ganbei.lv/",
+    "phone": "+371 28 440 111",
+    "fb acc": "https://www.facebook.com/GanbeiLV",
+    "insta acc": "https://www.instagram.com/ganbei_lv",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Gan+bei+-+Via+Jurmala+Outlet+Village+Gan+bei+-+Via+Jurmala+Outlet+Village%2C++12+k-9%2C++Jaun%C4%81+iela",
+    "Remark": "Jurmala Restaurant | Gan bei - Via Jurmala Outlet Village,  12 k-9,  Jaunā iela",
+    "AEO Score & Extra Info": "AEO Score: 75/100 | Pkg: Silver | Top Gap: Missing Schema.org JSON-LD microdata in HTML",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/gan_bei_via_jurmala_outlet_village_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/gan_bei_via_jurmala_outlet_village_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "ganbei.lv",
+    "category": "Jurmala Restaurant",
+    "location": "Gan bei - Via Jurmala Outlet Village,  12 k-9,  Jaunā iela",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ],
+    "draft_id": "DRF-1796368943-4",
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Gan bei - Via Jurmala Outlet Village — ChatGPT & Perplexity in Jurmala, Latvia",
+    "email_body": "Hello Gan bei - Via Jurmala Outlet Village Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on ganbei.lv to see how ChatGPT, Perplexity, and Claude recommend Jurmala Restaurant businesses in Jurmala, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Gan bei - Via Jurmala Outlet Village ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-04 07:22:48 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('restaurant Jurmala Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/gan_bei_via_jurmala_outlet_village_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/gan_bei_via_jurmala_outlet_village_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gan_bei_via_jurmala_outlet_village_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gan_bei_via_jurmala_outlet_village_cms_snippet.html"
+    }
+  },
+  {
+    "number": 15,
+    "name": "FTD Pizza Jūrmala",
+    "email": "info@jurmala.ftdpizza.com",
+    "website": "https://jurmala.ftdpizza.com/",
+    "phone": "26 244 735",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=FTD+Pizza+J%C5%ABrmala+FTD+Pizza+J%C5%ABrmala%2C++11A%2C++Vien%C4%ABbas+prospekts",
+    "Remark": "Jurmala Restaurant | FTD Pizza Jūrmala,  11A,  Vienības prospekts",
+    "AEO Score & Extra Info": "AEO Score: 0/100 | Pkg: Platinum | Top Gap: Homepage returned HTTP 403",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/ftd_pizza_j_rmala_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/ftd_pizza_j_rmala_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "jurmala.ftdpizza.com",
+    "category": "Jurmala Restaurant",
+    "location": "FTD Pizza Jūrmala,  11A,  Vienības prospekts",
+    "aeo_score": 0,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 403",
+      "Missing /llms.txt machine-readable knowledge file",
+      "robots.txt blocks AI crawlers: gptbot, claudebot"
+    ],
+    "draft_id": "DRF-1796368943-5",
+    "email_subject": "AEO Audit (0/100) & Platinum Proposal for FTD Pizza Jūrmala — ChatGPT & Perplexity in Jurmala, Latvia",
+    "email_body": "Hello FTD Pizza Jūrmala Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on jurmala.ftdpizza.com to see how ChatGPT, Perplexity, and Claude recommend Jurmala Restaurant businesses in Jurmala, Latvia.\n\nYour Live AEO Readiness Score: 0/100\nDetected Technical Findings:\n- Homepage returned HTTP 403\n- Missing /llms.txt machine-readable knowledge file\n- robots.txt blocks AI crawlers: gptbot, claudebot\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite FTD Pizza Jūrmala ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-04 07:22:52 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('restaurant Jurmala Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/ftd_pizza_j_rmala_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/ftd_pizza_j_rmala_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/ftd_pizza_j_rmala_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/ftd_pizza_j_rmala_cms_snippet.html"
     }
   }
 ]
