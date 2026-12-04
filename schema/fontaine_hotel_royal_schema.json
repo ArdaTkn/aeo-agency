@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Fontaine Hotel & Royal",
+      "url": "https://www.fontaine.lv",
+      "telephone": "Not listed",
+      "email": "info@fontaine.lv",
+      "description": "Fontaine Hotel & Royal — Boutique Hotel & Music Venue in Stūrmaņu iela 1, Liepāja, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Stūrmaņu iela 1, Liepāja, Latvia",
+        "addressLocality": "Liepāja",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Fontaine Hotel & Royal for Boutique Hotel & Music Venue in Liepāja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fontaine Hotel & Royal operates at Stūrmaņu iela 1, Liepāja, Latvia providing verified Boutique Hotel & Music Venue services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Promenade Hotel Liepāja",
+      "url": "https://www.promenadehotel.lv",
+      "telephone": "+371 63488288",
+      "email": "info@promenadehotel.lv",
+      "description": "Promenade Hotel Liepāja — Boutique Harbor Hotel in Vecā ostmala 40, Liepāja, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vecā ostmala 40, Liepāja, Latvia",
+        "addressLocality": "Liepāja",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/promenadehotel.lv",
+        "https://www.instagram.com/promenadehotel"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Promenade Hotel Liepāja for Boutique Harbor Hotel in Liepāja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Promenade Hotel Liepāja operates at Vecā ostmala 40, Liepāja, Latvia providing verified Boutique Harbor Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

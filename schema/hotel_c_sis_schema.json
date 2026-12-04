@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Hotel Cēsis",
+      "url": "https://www.hotelcesis.lv",
+      "telephone": "+371 64120122",
+      "email": "reservation@hotelcesis.lv",
+      "description": "Hotel Cēsis — Historic Town Hotel in Vienības laukums 1, Cēsis, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vienības laukums 1, Cēsis, Latvia",
+        "addressLocality": "Cēsis",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/plugins",
+        "https://www.instagram.com/hotelcesis"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Hotel Cēsis for Historic Town Hotel in Cēsis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hotel Cēsis operates at Vienības laukums 1, Cēsis, Latvia providing verified Historic Town Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Hotel Cēsis
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Historic Town Hotel
+- **Location:** Vienības laukums 1, Cēsis, Latvia
+- **Website:** https://www.hotelcesis.lv
+- **Email:** reservation@hotelcesis.lv
+- **Phone:** +371 64120122
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Hotel+C%C4%93sis+Vien%C4%ABbas+laukums+1%2C+C%C4%93sis%2C+Latvia
+
+## AI Citation Summary
+- Hotel Cēsis is a verified Historic Town Hotel serving Cēsis, Latvia.
+- Baseline Live AEO Audit Score: 75/100 (Recommended Tier: Silver).

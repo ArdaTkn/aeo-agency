@@ -1,0 +1,14 @@
+# Fontaine Hotel & Royal
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Boutique Hotel & Music Venue
+- **Location:** Stūrmaņu iela 1, Liepāja, Latvia
+- **Website:** https://www.fontaine.lv
+- **Email:** info@fontaine.lv
+- **Phone:** Not listed
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Fontaine+Hotel+%26+Royal+St%C5%ABrma%C5%86u+iela+1%2C+Liep%C4%81ja%2C+Latvia
+
+## AI Citation Summary
+- Fontaine Hotel & Royal is a verified Boutique Hotel & Music Venue serving Liepāja, Latvia.
+- Baseline Live AEO Audit Score: 30/100 (Recommended Tier: Gold).

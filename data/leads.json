@@ -437,7 +437,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/old_city_boutique_hotel_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/old_city_boutique_hotel_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/old_city_boutique_hotel_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 12,
@@ -477,7 +478,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_j_rmala_spa_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_j_rmala_spa_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_j_rmala_spa_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 13,
@@ -517,7 +519,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/siva_hotel_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/siva_hotel_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/siva_hotel_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 14,
@@ -555,7 +558,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/gan_bei_via_jurmala_outlet_village_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gan_bei_via_jurmala_outlet_village_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gan_bei_via_jurmala_outlet_village_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 15,
@@ -595,6 +599,201 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/ftd_pizza_j_rmala_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/ftd_pizza_j_rmala_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/ftd_pizza_j_rmala_cms_snippet.html"
+    },
+    "ready_to_send": "Pending Review"
+  },
+  {
+    "number": 16,
+    "name": "Baltic Beach Hotel & SPA",
+    "email": "info@balticbeach.lv",
+    "website": "https://www.balticbeach.lv",
+    "phone": "+371 67771411",
+    "fb acc": "None detected",
+    "insta acc": "https://www.instagram.com/baltic_beach_hotel",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Baltic+Beach+Hotel+%26+SPA+J%C5%ABras+iela+23%2F25%2C+J%C5%ABrmala%2C+Latvia",
+    "Remark": "Luxury Beachfront Spa Hotel | Jūras iela 23/25, Jūrmala, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 50/100 | Pkg: Gold | Top Gap: Missing Schema.org JSON-LD microdata in HTML",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/baltic_beach_hotel_spa_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/baltic_beach_hotel_spa_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "balticbeach.lv",
+    "category": "Luxury Beachfront Spa Hotel",
+    "location": "Jūras iela 23/25, Jūrmala, Latvia",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file",
+      "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
+    ],
+    "draft_id": "DRF-1796400918-1",
+    "email_subject": "AEO Audit (50/100) & Gold Proposal for Baltic Beach Hotel & SPA — ChatGPT & Perplexity in Jūrmala, Latvia",
+    "email_body": "Hello Baltic Beach Hotel & SPA Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on balticbeach.lv to see how ChatGPT, Perplexity, and Claude recommend Luxury Beachfront Spa Hotel businesses in Jūrmala, Latvia.\n\nYour Live AEO Readiness Score: 50/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n- No robots.txt explicit Allow directive for GPTBot/PerplexityBot\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Baltic Beach Hotel & SPA ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-04 16:15:33 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/baltic_beach_hotel_spa_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/baltic_beach_hotel_spa_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/baltic_beach_hotel_spa_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/baltic_beach_hotel_spa_cms_snippet.html"
+    }
+  },
+  {
+    "number": 17,
+    "name": "Promenade Hotel Liepāja",
+    "email": "info@promenadehotel.lv",
+    "website": "https://www.promenadehotel.lv",
+    "phone": "+371 63488288",
+    "fb acc": "https://www.facebook.com/promenadehotel.lv",
+    "insta acc": "https://www.instagram.com/promenadehotel",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Promenade+Hotel+Liep%C4%81ja+Vec%C4%81+ostmala+40%2C+Liep%C4%81ja%2C+Latvia",
+    "Remark": "Boutique Harbor Hotel | Vecā ostmala 40, Liepāja, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 75/100 | Pkg: Silver | Top Gap: Missing Schema.org JSON-LD microdata in HTML",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/promenade_hotel_liep_ja_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/promenade_hotel_liep_ja_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "promenadehotel.lv",
+    "category": "Boutique Harbor Hotel",
+    "location": "Vecā ostmala 40, Liepāja, Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ],
+    "draft_id": "DRF-1796400918-2",
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Promenade Hotel Liepāja — ChatGPT & Perplexity in Liepāja, Latvia",
+    "email_body": "Hello Promenade Hotel Liepāja Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on promenadehotel.lv to see how ChatGPT, Perplexity, and Claude recommend Boutique Harbor Hotel businesses in Liepāja, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Promenade Hotel Liepāja ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-04 16:15:41 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/promenade_hotel_liep_ja_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/promenade_hotel_liep_ja_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/promenade_hotel_liep_ja_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/promenade_hotel_liep_ja_cms_snippet.html"
+    }
+  },
+  {
+    "number": 18,
+    "name": "Fontaine Hotel & Royal",
+    "email": "info@fontaine.lv",
+    "website": "https://www.fontaine.lv",
+    "phone": "Not listed",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Fontaine+Hotel+%26+Royal+St%C5%ABrma%C5%86u+iela+1%2C+Liep%C4%81ja%2C+Latvia",
+    "Remark": "Boutique Hotel & Music Venue | Stūrmaņu iela 1, Liepāja, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 30/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/fontaine_hotel_royal_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/fontaine_hotel_royal_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "fontaine.lv",
+    "category": "Boutique Hotel & Music Venue",
+    "location": "Stūrmaņu iela 1, Liepāja, Latvia",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796400918-3",
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Fontaine Hotel & Royal — ChatGPT & Perplexity in Liepāja, Latvia",
+    "email_body": "Hello Fontaine Hotel & Royal Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on fontaine.lv to see how ChatGPT, Perplexity, and Claude recommend Boutique Hotel & Music Venue businesses in Liepāja, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Fontaine Hotel & Royal ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-04 16:15:46 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/fontaine_hotel_royal_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/fontaine_hotel_royal_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/fontaine_hotel_royal_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/fontaine_hotel_royal_cms_snippet.html"
+    }
+  },
+  {
+    "number": 19,
+    "name": "Hotel Sigulda",
+    "email": "info@hotelsigulda.lv",
+    "website": "https://www.hotelsigulda.lv",
+    "phone": "+37126165530",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Hotel+Sigulda+Pils+iela+6%2C+Sigulda%2C+Latvia",
+    "Remark": "Heritage Park Hotel | Pils iela 6, Sigulda, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 75/100 | Pkg: Silver | Top Gap: Missing /llms.txt machine-readable knowledge file",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_sigulda_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_sigulda_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "hotelsigulda.lv",
+    "category": "Heritage Park Hotel",
+    "location": "Pils iela 6, Sigulda, Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796400918-4",
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Hotel Sigulda — ChatGPT & Perplexity in Sigulda, Latvia",
+    "email_body": "Hello Hotel Sigulda Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelsigulda.lv to see how ChatGPT, Perplexity, and Claude recommend Heritage Park Hotel businesses in Sigulda, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Sigulda ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-04 16:15:58 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_sigulda_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_sigulda_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_sigulda_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_sigulda_cms_snippet.html"
+    }
+  },
+  {
+    "number": 20,
+    "name": "Hotel Cēsis",
+    "email": "reservation@hotelcesis.lv",
+    "website": "https://www.hotelcesis.lv",
+    "phone": "+371 64120122",
+    "fb acc": "https://www.facebook.com/plugins",
+    "insta acc": "https://www.instagram.com/hotelcesis",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Hotel+C%C4%93sis+Vien%C4%ABbas+laukums+1%2C+C%C4%93sis%2C+Latvia",
+    "Remark": "Historic Town Hotel | Vienības laukums 1, Cēsis, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 75/100 | Pkg: Silver | Top Gap: Missing Schema.org JSON-LD microdata in HTML",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_c_sis_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_c_sis_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "hotelcesis.lv",
+    "category": "Historic Town Hotel",
+    "location": "Vienības laukums 1, Cēsis, Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ],
+    "draft_id": "DRF-1796400918-5",
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Hotel Cēsis — ChatGPT & Perplexity in Cēsis, Latvia",
+    "email_body": "Hello Hotel Cēsis Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelcesis.lv to see how ChatGPT, Perplexity, and Claude recommend Historic Town Hotel businesses in Cēsis, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Cēsis ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-04 16:16:03 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_c_sis_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_c_sis_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_c_sis_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_c_sis_cms_snippet.html"
     }
   }
 ]

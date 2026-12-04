@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Hotel Sigulda",
+    "category": "Heritage Park Hotel",
+    "city": "Sigulda",
+    "location": "Pils iela 6, Sigulda, Latvia",
+    "website": "https://www.hotelsigulda.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.hotelsigulda.lv",
+    "domain": "hotelsigulda.lv",
+    "audited_at": "2026-12-04 16:15:49 UTC",
+    "http_status": 200,
+    "response_ms": 4037,
+    "title": "Hotel Sigulda | Viesnīca un SPA Siguldas centrā",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@hotelsigulda.lv",
+    "phone": "+37126165530",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Hotel+Sigulda+Pils+iela+6%2C+Sigulda%2C+Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

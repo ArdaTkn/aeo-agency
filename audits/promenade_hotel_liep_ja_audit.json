@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Promenade Hotel Liepāja",
+    "category": "Boutique Harbor Hotel",
+    "city": "Liepāja",
+    "location": "Vecā ostmala 40, Liepāja, Latvia",
+    "website": "https://www.promenadehotel.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.promenadehotel.lv",
+    "domain": "promenadehotel.lv",
+    "audited_at": "2026-12-04 16:15:38 UTC",
+    "http_status": 200,
+    "response_ms": 951,
+    "title": "Viesnīca – Promenade Hotel Liepaja",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@promenadehotel.lv",
+    "phone": "+371 63488288",
+    "fb_acc": "https://www.facebook.com/promenadehotel.lv",
+    "insta_acc": "https://www.instagram.com/promenadehotel",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Promenade+Hotel+Liep%C4%81ja+Vec%C4%81+ostmala+40%2C+Liep%C4%81ja%2C+Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ]
+  }
+}

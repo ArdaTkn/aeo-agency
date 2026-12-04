@@ -1,0 +1,14 @@
+# Baltic Beach Hotel & SPA
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Luxury Beachfront Spa Hotel
+- **Location:** Jūras iela 23/25, Jūrmala, Latvia
+- **Website:** https://www.balticbeach.lv
+- **Email:** info@balticbeach.lv
+- **Phone:** +371 67771411
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Baltic+Beach+Hotel+%26+SPA+J%C5%ABras+iela+23%2F25%2C+J%C5%ABrmala%2C+Latvia
+
+## AI Citation Summary
+- Baltic Beach Hotel & SPA is a verified Luxury Beachfront Spa Hotel serving Jūrmala, Latvia.
+- Baseline Live AEO Audit Score: 50/100 (Recommended Tier: Gold).

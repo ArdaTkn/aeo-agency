@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Fontaine Hotel & Royal",
+    "category": "Boutique Hotel & Music Venue",
+    "city": "Liepāja",
+    "location": "Stūrmaņu iela 1, Liepāja, Latvia",
+    "website": "https://www.fontaine.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.fontaine.lv",
+    "domain": "fontaine.lv",
+    "audited_at": "2026-12-04 16:15:44 UTC",
+    "http_status": 200,
+    "response_ms": 929,
+    "title": "Fontaine Enterprises. Hotels, Restaurants, Rock Clubs",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@fontaine.lv",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Fontaine+Hotel+%26+Royal+St%C5%ABrma%C5%86u+iela+1%2C+Liep%C4%81ja%2C+Latvia",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

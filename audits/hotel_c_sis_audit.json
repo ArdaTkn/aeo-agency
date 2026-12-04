@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Hotel Cēsis",
+    "category": "Historic Town Hotel",
+    "city": "Cēsis",
+    "location": "Vienības laukums 1, Cēsis, Latvia",
+    "website": "https://www.hotelcesis.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.hotelcesis.lv",
+    "domain": "hotelcesis.lv",
+    "audited_at": "2026-12-04 16:16:02 UTC",
+    "http_status": 200,
+    "response_ms": 749,
+    "title": "HOTEL CĒSIS | Viesnīca Cēsīs | Cēsu pilsētas centrā",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "reservation@hotelcesis.lv",
+    "phone": "+371 64120122",
+    "fb_acc": "https://www.facebook.com/plugins",
+    "insta_acc": "https://www.instagram.com/hotelcesis",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Hotel+C%C4%93sis+Vien%C4%ABbas+laukums+1%2C+C%C4%93sis%2C+Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ]
+  }
+}

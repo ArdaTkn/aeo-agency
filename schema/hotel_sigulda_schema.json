@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Hotel Sigulda",
+      "url": "https://www.hotelsigulda.lv",
+      "telephone": "+37126165530",
+      "email": "info@hotelsigulda.lv",
+      "description": "Hotel Sigulda — Heritage Park Hotel in Pils iela 6, Sigulda, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Pils iela 6, Sigulda, Latvia",
+        "addressLocality": "Sigulda",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Hotel Sigulda for Heritage Park Hotel in Sigulda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hotel Sigulda operates at Pils iela 6, Sigulda, Latvia providing verified Heritage Park Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}
