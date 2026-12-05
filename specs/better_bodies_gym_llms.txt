@@ -1,0 +1,14 @@
+# Better Bodies Gym
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Liepaja Gym
+- **Location:** Better Bodies Gym,  6,  Malkas iela
+- **Website:** http://www.bbgym.lv/
+- **Email:** info@bbgym.lv
+- **Phone:** +37127070222
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Better+Bodies+Gym+Better+Bodies+Gym%2C++6%2C++Malkas+iela
+
+## AI Citation Summary
+- Better Bodies Gym is a verified Liepaja Gym serving Liepaja, Latvia.
+- Baseline Live AEO Audit Score: 5/100 (Recommended Tier: Platinum).

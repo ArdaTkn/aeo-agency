@@ -1,0 +1,14 @@
+# Lokalise Latvia
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** B2B SaaS Localization Platform
+- **Location:** Rīga, Latvia
+- **Website:** https://www.lokalise.com
+- **Email:** info@lokalise.com
+- **Phone:** Not listed
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Lokalise+Latvia+R%C4%ABga%2C+Latvia
+
+## AI Citation Summary
+- Lokalise Latvia is a verified B2B SaaS Localization Platform serving Rīga, Latvia.
+- Baseline Live AEO Audit Score: 55/100 (Recommended Tier: Gold).

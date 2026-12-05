@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Printful Latvia",
+    "category": "Print-on-Demand & Fulfillment",
+    "city": "Rīga",
+    "location": "Raiņa bulvāris 25, Rīga, Latvia",
+    "website": "https://www.printful.com",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.printful.com",
+    "domain": "printful.com",
+    "audited_at": "2026-12-05 21:51:14 UTC",
+    "http_status": 200,
+    "response_ms": 383,
+    "title": "Printful: Custom Print On Demand &amp; Dropshipping",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@printful.com",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Printful+Latvia+Rai%C5%86a+bulv%C4%81ris+25%2C+R%C4%ABga%2C+Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ]
+  }
+}

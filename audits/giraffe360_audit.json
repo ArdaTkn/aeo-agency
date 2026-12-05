@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Giraffe360",
+    "category": "PropTech Camera & SaaS",
+    "city": "Rīga",
+    "location": "Rīga, Latvia",
+    "website": "https://www.giraffe360.com",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.giraffe360.com",
+    "domain": "giraffe360.com",
+    "audited_at": "2026-12-05 21:51:18 UTC",
+    "http_status": 200,
+    "response_ms": 309,
+    "title": "Home | Giraffe360",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@giraffe360.com",
+    "phone": "Not listed",
+    "fb_acc": "https://www.facebook.com/THISISGIRAFFE360",
+    "insta_acc": "https://www.instagram.com/giraffe360",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Giraffe360+R%C4%ABga%2C+Latvia",
+    "aeo_score": 100,
+    "recommended_package": "Silver",
+    "defects": [
+      "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
+    ]
+  }
+}

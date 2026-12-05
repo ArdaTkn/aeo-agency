@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Lokalise Latvia",
+      "url": "https://www.lokalise.com",
+      "telephone": "Not listed",
+      "email": "info@lokalise.com",
+      "description": "Lokalise Latvia — B2B SaaS Localization Platform in Rīga, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rīga, Latvia",
+        "addressLocality": "Rīga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Lokalise Latvia for B2B SaaS Localization Platform in Rīga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lokalise Latvia operates at Rīga, Latvia providing verified B2B SaaS Localization Platform services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

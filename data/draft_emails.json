@@ -1193,5 +1193,173 @@
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_bergs_suites_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_bergs_suites_cms_snippet.html"
     }
+  },
+  {
+    "draft_id": "DRF-1796507422-1",
+    "lead_number": 36,
+    "created_at": "2026-12-05 21:51:05 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Better Bodies Gym",
+    "category": "Liepaja Gym",
+    "location": "Better Bodies Gym,  6,  Malkas iela",
+    "website": "http://www.bbgym.lv/",
+    "domain": "bbgym.lv",
+    "discovery_source": "OpenStreetMap Nominatim ('gym Liepaja Latvia')",
+    "recipient_email": "info@bbgym.lv",
+    "phone": "+37127070222",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
+    "http_status": null,
+    "response_ms": null,
+    "defects": [
+      "Homepage connection error (ConnectionError)",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (5/100) & Platinum Proposal for Better Bodies Gym — ChatGPT & Perplexity in Liepaja, Latvia",
+    "email_body": "Hello Better Bodies Gym Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on bbgym.lv to see how ChatGPT, Perplexity, and Claude recommend Liepaja Gym businesses in Liepaja, Latvia.\n\nYour Live AEO Readiness Score: 5/100\nDetected Technical Findings:\n- Homepage connection error (ConnectionError)\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Better Bodies Gym ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/better_bodies_gym_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/better_bodies_gym_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/better_bodies_gym_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/better_bodies_gym_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/better_bodies_gym_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/better_bodies_gym_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796507422-2",
+    "lead_number": 37,
+    "created_at": "2026-12-05 21:51:09 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Gym Lāčplēsis",
+    "category": "Liepaja Gym",
+    "location": "Gym Lāčplēsis,  23A,  Brīvības iela",
+    "website": "https://www.gymlacplesis.lv/",
+    "domain": "gymlacplesis.lv",
+    "discovery_source": "OpenStreetMap Nominatim ('gym Liepaja Latvia')",
+    "recipient_email": "info@gymlacplesis.lv",
+    "phone": "+371 634 201 50",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 500,
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (50/100) & Gold Proposal for Gym Lāčplēsis — ChatGPT & Perplexity in Liepaja, Latvia",
+    "email_body": "Hello Gym Lāčplēsis Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on gymlacplesis.lv to see how ChatGPT, Perplexity, and Claude recommend Liepaja Gym businesses in Liepaja, Latvia.\n\nYour Live AEO Readiness Score: 50/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Gym Lāčplēsis ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/gym_l_pl_sis_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/gym_l_pl_sis_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/gym_l_pl_sis_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/gym_l_pl_sis_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gym_l_pl_sis_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gym_l_pl_sis_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796507422-3",
+    "lead_number": 38,
+    "created_at": "2026-12-05 21:51:13 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Lokalise Latvia",
+    "category": "B2B SaaS Localization Platform",
+    "location": "Rīga, Latvia",
+    "website": "https://www.lokalise.com",
+    "domain": "lokalise.com",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "recipient_email": "info@lokalise.com",
+    "phone": "Not listed",
+    "aeo_score": 55,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 418,
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ],
+    "email_subject": "AEO Audit (55/100) & Gold Proposal for Lokalise Latvia — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello Lokalise Latvia Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lokalise.com to see how ChatGPT, Perplexity, and Claude recommend B2B SaaS Localization Platform businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 55/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Lokalise Latvia ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lokalise_latvia_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/lokalise_latvia_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lokalise_latvia_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/lokalise_latvia_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/lokalise_latvia_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/lokalise_latvia_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796507422-4",
+    "lead_number": 39,
+    "created_at": "2026-12-05 21:51:16 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Printful Latvia",
+    "category": "Print-on-Demand & Fulfillment",
+    "location": "Raiņa bulvāris 25, Rīga, Latvia",
+    "website": "https://www.printful.com",
+    "domain": "printful.com",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "recipient_email": "info@printful.com",
+    "phone": "Not listed",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "http_status": 200,
+    "response_ms": 383,
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ],
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Printful Latvia — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello Printful Latvia Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on printful.com to see how ChatGPT, Perplexity, and Claude recommend Print-on-Demand & Fulfillment businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Printful Latvia ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/printful_latvia_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/printful_latvia_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/printful_latvia_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/printful_latvia_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/printful_latvia_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/printful_latvia_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796507422-5",
+    "lead_number": 40,
+    "created_at": "2026-12-05 21:51:18 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Giraffe360",
+    "category": "PropTech Camera & SaaS",
+    "location": "Rīga, Latvia",
+    "website": "https://www.giraffe360.com",
+    "domain": "giraffe360.com",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "recipient_email": "info@giraffe360.com",
+    "phone": "Not listed",
+    "aeo_score": 100,
+    "recommended_package": "Silver",
+    "http_status": 200,
+    "response_ms": 309,
+    "defects": [
+      "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
+    ],
+    "email_subject": "AEO Audit (100/100) & Silver Proposal for Giraffe360 — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello Giraffe360 Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on giraffe360.com to see how ChatGPT, Perplexity, and Claude recommend PropTech Camera & SaaS businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 100/100\nDetected Technical Findings:\n- Needs enhanced FAQPage schema & third-party Reddit citation consensus\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Giraffe360 ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/giraffe360_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/giraffe360_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/giraffe360_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/giraffe360_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/giraffe360_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/giraffe360_cms_snippet.html"
+    }
   }
 ]

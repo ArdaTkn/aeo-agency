@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Better Bodies Gym",
+      "url": "http://www.bbgym.lv/",
+      "telephone": "+37127070222",
+      "email": "info@bbgym.lv",
+      "description": "Better Bodies Gym — Liepaja Gym in Better Bodies Gym,  6,  Malkas iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Better Bodies Gym,  6,  Malkas iela",
+        "addressLocality": "Liepaja",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Better Bodies Gym for Liepaja Gym in Liepaja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Better Bodies Gym operates at Better Bodies Gym,  6,  Malkas iela providing verified Liepaja Gym services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Gym Lāčplēsis",
+      "url": "https://www.gymlacplesis.lv/",
+      "telephone": "+371 634 201 50",
+      "email": "info@gymlacplesis.lv",
+      "description": "Gym Lāčplēsis — Liepaja Gym in Gym Lāčplēsis,  23A,  Brīvības iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gym Lāčplēsis,  23A,  Brīvības iela",
+        "addressLocality": "Liepaja",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Gym Lāčplēsis for Liepaja Gym in Liepaja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gym Lāčplēsis operates at Gym Lāčplēsis,  23A,  Brīvības iela providing verified Liepaja Gym services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

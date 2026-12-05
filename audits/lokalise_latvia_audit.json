@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Lokalise Latvia",
+    "category": "B2B SaaS Localization Platform",
+    "city": "Rīga",
+    "location": "Rīga, Latvia",
+    "website": "https://www.lokalise.com",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.lokalise.com",
+    "domain": "lokalise.com",
+    "audited_at": "2026-12-05 21:51:11 UTC",
+    "http_status": 200,
+    "response_ms": 418,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@lokalise.com",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Lokalise+Latvia+R%C4%ABga%2C+Latvia",
+    "aeo_score": 55,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ]
+  }
+}

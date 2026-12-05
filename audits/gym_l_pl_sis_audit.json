@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Gym Lāčplēsis",
+    "category": "Liepaja Gym",
+    "city": "Liepaja",
+    "location": "Gym Lāčplēsis,  23A,  Brīvības iela",
+    "website": "https://www.gymlacplesis.lv/",
+    "osm_phone": "+371 634 201 50",
+    "discovery_source": "OpenStreetMap Nominatim ('gym Liepaja Latvia')"
+  },
+  "audit": {
+    "url": "https://www.gymlacplesis.lv/",
+    "domain": "gymlacplesis.lv",
+    "audited_at": "2026-12-05 21:51:08 UTC",
+    "http_status": 200,
+    "response_ms": 500,
+    "title": "gyms, Gym Lacplesis, fitnesa klubs Liepājā, gym liepāja, sporta klubi liepājā",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@gymlacplesis.lv",
+    "phone": "+371 634 201 50",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Gym+L%C4%81%C4%8Dpl%C4%93sis+Gym+L%C4%81%C4%8Dpl%C4%93sis%2C++23A%2C++Br%C4%ABv%C4%ABbas+iela",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}
