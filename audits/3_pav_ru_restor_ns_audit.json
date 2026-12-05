@@ -1,0 +1,39 @@
+{
+  "business": {
+    "name": "3 Pavāru Restorāns",
+    "category": "Contemporary Latvian Cuisine",
+    "city": "Rīga",
+    "location": "Torņa iela 4, Rīga, Latvia",
+    "website": "https://www.3pavari.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.3pavari.lv",
+    "domain": "3pavari.lv",
+    "audited_at": "2026-12-05 13:59:30 UTC",
+    "http_status": 200,
+    "response_ms": 1238,
+    "title": "www.3pavari.lv - 3 pavāru restorāns &quot;Tam labam būs augt&quot;",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 404,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@3pavari.lv",
+    "phone": "+371 20370537",
+    "fb_acc": "https://www.facebook.com/3pavarurestorans",
+    "insta_acc": "https://www.instagram.com/3pavari",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=3+Pav%C4%81ru+Restor%C4%81ns+Tor%C5%86a+iela+4%2C+R%C4%ABga%2C+Latvia",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file",
+      "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
+    ]
+  }
+}

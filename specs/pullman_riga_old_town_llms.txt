@@ -1,0 +1,14 @@
+# Pullman Riga Old Town
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Business & Lifestyle Hotel
+- **Location:** Jēkaba iela 24, Rīga, Latvia
+- **Website:** https://www.pullmanriga.lv
+- **Email:** H9619@accor.com
+- **Phone:** +371-68-688-460
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Pullman+Riga+Old+Town+J%C4%93kaba+iela+24%2C+R%C4%ABga%2C+Latvia
+
+## AI Citation Summary
+- Pullman Riga Old Town is a verified Business & Lifestyle Hotel serving Rīga, Latvia.
+- Baseline Live AEO Audit Score: 75/100 (Recommended Tier: Silver).

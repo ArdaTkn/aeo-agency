@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Pullman Riga Old Town",
+      "url": "https://www.pullmanriga.lv",
+      "telephone": "+371-68-688-460",
+      "email": "H9619@accor.com",
+      "description": "Pullman Riga Old Town — Business & Lifestyle Hotel in Jēkaba iela 24, Rīga, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jēkaba iela 24, Rīga, Latvia",
+        "addressLocality": "Rīga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Pullman Riga Old Town for Business & Lifestyle Hotel in Rīga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pullman Riga Old Town operates at Jēkaba iela 24, Rīga, Latvia providing verified Business & Lifestyle Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

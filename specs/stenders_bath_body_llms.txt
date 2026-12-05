@@ -1,0 +1,14 @@
+# STENDERS Bath & Body
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Natural Cosmetics Retail
+- **Location:** Mūkusalas iela 63, Rīga, Latvia
+- **Website:** https://www.stenders-cosmetics.com
+- **Email:** info@stenders-cosmetics.com
+- **Phone:** Not listed
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=STENDERS+Bath+%26+Body+M%C5%ABkusalas+iela+63%2C+R%C4%ABga%2C+Latvia
+
+## AI Citation Summary
+- STENDERS Bath & Body is a verified Natural Cosmetics Retail serving Rīga, Latvia.
+- Baseline Live AEO Audit Score: 30/100 (Recommended Tier: Gold).

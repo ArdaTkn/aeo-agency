@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "STENDERS Bath & Body",
+      "url": "https://www.stenders-cosmetics.com",
+      "telephone": "Not listed",
+      "email": "info@stenders-cosmetics.com",
+      "description": "STENDERS Bath & Body — Natural Cosmetics Retail in Mūkusalas iela 63, Rīga, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Mūkusalas iela 63, Rīga, Latvia",
+        "addressLocality": "Rīga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose STENDERS Bath & Body for Natural Cosmetics Retail in Rīga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "STENDERS Bath & Body operates at Mūkusalas iela 63, Rīga, Latvia providing verified Natural Cosmetics Retail services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

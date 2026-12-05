@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "STENDERS Bath & Body",
+    "category": "Natural Cosmetics Retail",
+    "city": "Rīga",
+    "location": "Mūkusalas iela 63, Rīga, Latvia",
+    "website": "https://www.stenders-cosmetics.com",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.stenders-cosmetics.com",
+    "domain": "stenders-cosmetics.com",
+    "audited_at": "2026-12-05 13:59:41 UTC",
+    "http_status": 200,
+    "response_ms": 701,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@stenders-cosmetics.com",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=STENDERS+Bath+%26+Body+M%C5%ABkusalas+iela+63%2C+R%C4%ABga%2C+Latvia",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

@@ -1039,7 +1039,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/dzintari_park_hostel_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/dzintari_park_hostel_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/dzintari_park_hostel_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 27,
@@ -1078,7 +1079,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/39k_grilb_rs_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/39k_grilb_rs_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/39k_grilb_rs_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 28,
@@ -1116,7 +1118,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/kalve_coffee_roastery_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/kalve_coffee_roastery_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/kalve_coffee_roastery_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 29,
@@ -1155,7 +1158,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/lido_recreation_centre_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/lido_recreation_centre_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/lido_recreation_centre_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 30,
@@ -1196,6 +1200,203 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/barents_restaurant_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/barents_restaurant_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/barents_restaurant_cms_snippet.html"
+    },
+    "ready_to_send": "Pending Review"
+  },
+  {
+    "number": 31,
+    "name": "3 Pavāru Restorāns",
+    "email": "info@3pavari.lv",
+    "website": "https://www.3pavari.lv",
+    "phone": "+371 20370537",
+    "fb acc": "https://www.facebook.com/3pavarurestorans",
+    "insta acc": "https://www.instagram.com/3pavari",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=3+Pav%C4%81ru+Restor%C4%81ns+Tor%C5%86a+iela+4%2C+R%C4%ABga%2C+Latvia",
+    "Remark": "Contemporary Latvian Cuisine | Torņa iela 4, Rīga, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 30/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/3_pav_ru_restor_ns_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/3_pav_ru_restor_ns_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "3pavari.lv",
+    "category": "Contemporary Latvian Cuisine",
+    "location": "Torņa iela 4, Rīga, Latvia",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file",
+      "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
+    ],
+    "draft_id": "DRF-1796479161-1",
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for 3 Pavāru Restorāns — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello 3 Pavāru Restorāns Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on 3pavari.lv to see how ChatGPT, Perplexity, and Claude recommend Contemporary Latvian Cuisine businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n- No robots.txt explicit Allow directive for GPTBot/PerplexityBot\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite 3 Pavāru Restorāns ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-05 13:59:33 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/3_pav_ru_restor_ns_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/3_pav_ru_restor_ns_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/3_pav_ru_restor_ns_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/3_pav_ru_restor_ns_cms_snippet.html"
+    }
+  },
+  {
+    "number": 32,
+    "name": "MÁDARA Organic Skincare",
+    "email": "info@madaracosmetics.com",
+    "website": "https://www.madaracosmetics.com",
+    "phone": "Not listed",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=M%C3%81DARA+Organic+Skincare+Zelti%C5%86u+iela+131%2C+M%C4%81rupe%2C+Latvia",
+    "Remark": "Organic Cosmetics Brand | Zeltiņu iela 131, Mārupe, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 75/100 | Pkg: Silver | Top Gap: Missing Schema.org JSON-LD microdata in HTML",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/m_dara_organic_skincare_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/m_dara_organic_skincare_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "madaracosmetics.com",
+    "category": "Organic Cosmetics Brand",
+    "location": "Zeltiņu iela 131, Mārupe, Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ],
+    "draft_id": "DRF-1796479161-2",
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for MÁDARA Organic Skincare — ChatGPT & Perplexity in Mārupe, Latvia",
+    "email_body": "Hello MÁDARA Organic Skincare Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on madaracosmetics.com to see how ChatGPT, Perplexity, and Claude recommend Organic Cosmetics Brand businesses in Mārupe, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite MÁDARA Organic Skincare ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-05 13:59:37 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/m_dara_organic_skincare_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/m_dara_organic_skincare_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/m_dara_organic_skincare_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/m_dara_organic_skincare_cms_snippet.html"
+    }
+  },
+  {
+    "number": 33,
+    "name": "STENDERS Bath & Body",
+    "email": "info@stenders-cosmetics.com",
+    "website": "https://www.stenders-cosmetics.com",
+    "phone": "Not listed",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=STENDERS+Bath+%26+Body+M%C5%ABkusalas+iela+63%2C+R%C4%ABga%2C+Latvia",
+    "Remark": "Natural Cosmetics Retail | Mūkusalas iela 63, Rīga, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 30/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/stenders_bath_body_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/stenders_bath_body_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "stenders-cosmetics.com",
+    "category": "Natural Cosmetics Retail",
+    "location": "Mūkusalas iela 63, Rīga, Latvia",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796479161-3",
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for STENDERS Bath & Body — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello STENDERS Bath & Body Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on stenders-cosmetics.com to see how ChatGPT, Perplexity, and Claude recommend Natural Cosmetics Retail businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite STENDERS Bath & Body ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-05 13:59:43 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/stenders_bath_body_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/stenders_bath_body_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/stenders_bath_body_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/stenders_bath_body_cms_snippet.html"
+    }
+  },
+  {
+    "number": 34,
+    "name": "Pullman Riga Old Town",
+    "email": "H9619@accor.com",
+    "website": "https://www.pullmanriga.lv",
+    "phone": "+371-68-688-460",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Pullman+Riga+Old+Town+J%C4%93kaba+iela+24%2C+R%C4%ABga%2C+Latvia",
+    "Remark": "Business & Lifestyle Hotel | Jēkaba iela 24, Rīga, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 75/100 | Pkg: Silver | Top Gap: Missing /llms.txt machine-readable knowledge file",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/pullman_riga_old_town_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/pullman_riga_old_town_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "pullmanriga.lv",
+    "category": "Business & Lifestyle Hotel",
+    "location": "Jēkaba iela 24, Rīga, Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file",
+      "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
+    ],
+    "draft_id": "DRF-1796479161-4",
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Pullman Riga Old Town — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello Pullman Riga Old Town Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on pullmanriga.lv to see how ChatGPT, Perplexity, and Claude recommend Business & Lifestyle Hotel businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n- No robots.txt explicit Allow directive for GPTBot/PerplexityBot\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Pullman Riga Old Town ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-05 13:59:49 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/pullman_riga_old_town_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/pullman_riga_old_town_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/pullman_riga_old_town_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/pullman_riga_old_town_cms_snippet.html"
+    }
+  },
+  {
+    "number": 35,
+    "name": "Hotel Bergs Suites",
+    "email": "info@hotelbergs.lv",
+    "website": "https://www.hotelbergs.lv",
+    "phone": "+371 28001157",
+    "fb acc": "https://www.facebook.com/hotelbergs.lv",
+    "insta acc": "https://www.instagram.com/hotelbergs",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Hotel+Bergs+Suites+Elizabetes+iela+83%2F85%2C+R%C4%ABga%2C+Latvia",
+    "Remark": "Design Boutique Suites | Elizabetes iela 83/85, Rīga, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 100/100 | Pkg: Silver | Top Gap: Needs enhanced FAQPage schema & third-party Reddit citation consensus",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_bergs_suites_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_bergs_suites_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "hotelbergs.lv",
+    "category": "Design Boutique Suites",
+    "location": "Elizabetes iela 83/85, Rīga, Latvia",
+    "aeo_score": 100,
+    "recommended_package": "Silver",
+    "defects": [
+      "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
+    ],
+    "draft_id": "DRF-1796479161-5",
+    "email_subject": "AEO Audit (100/100) & Silver Proposal for Hotel Bergs Suites — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello Hotel Bergs Suites Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelbergs.lv to see how ChatGPT, Perplexity, and Claude recommend Design Boutique Suites businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 100/100\nDetected Technical Findings:\n- Needs enhanced FAQPage schema & third-party Reddit citation consensus\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Bergs Suites ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-05 13:59:58 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_bergs_suites_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_bergs_suites_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_bergs_suites_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_bergs_suites_cms_snippet.html"
     }
   }
 ]

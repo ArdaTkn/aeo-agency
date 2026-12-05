@@ -1,0 +1,14 @@
+# MÁDARA Organic Skincare
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Organic Cosmetics Brand
+- **Location:** Zeltiņu iela 131, Mārupe, Latvia
+- **Website:** https://www.madaracosmetics.com
+- **Email:** info@madaracosmetics.com
+- **Phone:** Not listed
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=M%C3%81DARA+Organic+Skincare+Zelti%C5%86u+iela+131%2C+M%C4%81rupe%2C+Latvia
+
+## AI Citation Summary
+- MÁDARA Organic Skincare is a verified Organic Cosmetics Brand serving Mārupe, Latvia.
+- Baseline Live AEO Audit Score: 75/100 (Recommended Tier: Silver).

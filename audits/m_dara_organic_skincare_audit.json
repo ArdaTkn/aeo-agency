@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "MÁDARA Organic Skincare",
+    "category": "Organic Cosmetics Brand",
+    "city": "Mārupe",
+    "location": "Zeltiņu iela 131, Mārupe, Latvia",
+    "website": "https://www.madaracosmetics.com",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.madaracosmetics.com",
+    "domain": "madaracosmetics.com",
+    "audited_at": "2026-12-05 13:59:36 UTC",
+    "http_status": 200,
+    "response_ms": 712,
+    "title": "Award-winning organic skincare and makeup | MÁDARA",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@madaracosmetics.com",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=M%C3%81DARA+Organic+Skincare+Zelti%C5%86u+iela+131%2C+M%C4%81rupe%2C+Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ]
+  }
+}

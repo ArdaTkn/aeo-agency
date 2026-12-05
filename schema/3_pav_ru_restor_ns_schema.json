@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "3 Pavāru Restorāns",
+      "url": "https://www.3pavari.lv",
+      "telephone": "+371 20370537",
+      "email": "info@3pavari.lv",
+      "description": "3 Pavāru Restorāns — Contemporary Latvian Cuisine in Torņa iela 4, Rīga, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Torņa iela 4, Rīga, Latvia",
+        "addressLocality": "Rīga",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/3pavarurestorans",
+        "https://www.instagram.com/3pavari"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose 3 Pavāru Restorāns for Contemporary Latvian Cuisine in Rīga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "3 Pavāru Restorāns operates at Torņa iela 4, Rīga, Latvia providing verified Contemporary Latvian Cuisine services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

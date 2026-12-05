@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Hotel Bergs Suites",
+    "category": "Design Boutique Suites",
+    "city": "Rīga",
+    "location": "Elizabetes iela 83/85, Rīga, Latvia",
+    "website": "https://www.hotelbergs.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.hotelbergs.lv",
+    "domain": "hotelbergs.lv",
+    "audited_at": "2026-12-05 13:59:52 UTC",
+    "http_status": 200,
+    "response_ms": 3233,
+    "title": "Four-star hotel in Riga center | Hotel Bergs",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@hotelbergs.lv",
+    "phone": "+371 28001157",
+    "fb_acc": "https://www.facebook.com/hotelbergs.lv",
+    "insta_acc": "https://www.instagram.com/hotelbergs",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Hotel+Bergs+Suites+Elizabetes+iela+83%2F85%2C+R%C4%ABga%2C+Latvia",
+    "aeo_score": 100,
+    "recommended_package": "Silver",
+    "defects": [
+      "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
+    ]
+  }
+}

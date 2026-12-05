@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Pullman Riga Old Town",
+    "category": "Business & Lifestyle Hotel",
+    "city": "Rīga",
+    "location": "Jēkaba iela 24, Rīga, Latvia",
+    "website": "https://www.pullmanriga.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.pullmanriga.lv",
+    "domain": "pullmanriga.lv",
+    "audited_at": "2026-12-05 13:59:45 UTC",
+    "http_status": 200,
+    "response_ms": 1230,
+    "title": "Hotel in Riga - Pullman Riga Old Town Hotel - ALL - ALL",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": false,
+    "robots_status": 404,
+    "robots_blocks_ai": [],
+    "discovered_email": "H9619@accor.com",
+    "phone": "+371-68-688-460",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Pullman+Riga+Old+Town+J%C4%93kaba+iela+24%2C+R%C4%ABga%2C+Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file",
+      "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
+    ]
+  }
+}
