@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "39k Grilbārs",
+      "url": "https://39k.lv/",
+      "telephone": "+37129777114",
+      "email": "info@39k.lv",
+      "description": "39k Grilbārs — Jurmala Bar in 39k Grilbārs,  22A,  Meža prospekts.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "39k Grilbārs,  22A,  Meža prospekts",
+        "addressLocality": "Jurmala",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/Grilbars",
+        "https://www.instagram.com/grilbars39k"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose 39k Grilbārs for Jurmala Bar in Jurmala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "39k Grilbārs operates at 39k Grilbārs,  22A,  Meža prospekts providing verified Jurmala Bar services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

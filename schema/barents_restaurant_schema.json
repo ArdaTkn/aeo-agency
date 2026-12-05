@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Barents Restaurant",
+      "url": "https://www.barents.lv",
+      "telephone": "Not listed",
+      "email": "info@barents.lv",
+      "description": "Barents Restaurant — Fine Dining & Seafood in Smilšu iela 3, Rīga, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Smilšu iela 3, Rīga, Latvia",
+        "addressLocality": "Rīga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Barents Restaurant for Fine Dining & Seafood in Rīga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Barents Restaurant operates at Smilšu iela 3, Rīga, Latvia providing verified Fine Dining & Seafood services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

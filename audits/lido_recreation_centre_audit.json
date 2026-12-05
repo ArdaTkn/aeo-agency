@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "LIDO Recreation Centre",
+    "category": "Latvian Traditional Dining",
+    "city": "Rīga",
+    "location": "Krasta iela 76, Rīga, Latvia",
+    "website": "https://www.lido.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.lido.lv",
+    "domain": "lido.lv",
+    "audited_at": "2026-12-05 04:37:46 UTC",
+    "http_status": 200,
+    "response_ms": 1379,
+    "title": "LIDO",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@lido.lv",
+    "phone": "Not listed",
+    "fb_acc": "https://www.facebook.com/lido.lv",
+    "insta_acc": "https://www.instagram.com/lidolv",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=LIDO+Recreation+Centre+Krasta+iela+76%2C+R%C4%ABga%2C+Latvia",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

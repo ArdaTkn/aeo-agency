@@ -383,5 +383,82 @@
     "department": "Management",
     "action": "Cycle #5 synced (25/1000 Latvia leads, 25 proposals pending Boss review).",
     "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
+  },
+  {
+    "timestamp": "2026-12-05 04:37:37 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #26/1000: Dzintari Park Hostel (Score 5/100, Platinum tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/dzintari_park_hostel_audit.json"
+  },
+  {
+    "timestamp": "2026-12-05 04:37:37 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Platinum proposal for Dzintari Park Hostel.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/dzintari_park_hostel_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-05 04:37:43 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #27/1000: 39k Grilbārs (Score 50/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/39k_grilb_rs_audit.json"
+  },
+  {
+    "timestamp": "2026-12-05 04:37:43 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for 39k Grilbārs.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/39k_grilb_rs_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-05 04:37:46 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #28/1000: Kalve Coffee Roastery (Score 75/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/kalve_coffee_roastery_audit.json"
+  },
+  {
+    "timestamp": "2026-12-05 04:37:46 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for Kalve Coffee Roastery.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/kalve_coffee_roastery_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-05 04:37:52 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #29/1000: LIDO Recreation Centre (Score 50/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lido_recreation_centre_audit.json"
+  },
+  {
+    "timestamp": "2026-12-05 04:37:52 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for LIDO Recreation Centre.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/lido_recreation_centre_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-05 04:37:59 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #30/1000: Barents Restaurant (Score 30/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/barents_restaurant_audit.json"
+  },
+  {
+    "timestamp": "2026-12-05 04:37:59 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Barents Restaurant.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/barents_restaurant_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-05 04:38:03 UTC",
+    "agent": "Sarah Jenkins (PM)",
+    "department": "Management",
+    "action": "Cycle #6 synced (30/1000 Latvia leads, 30 proposals pending Boss review).",
+    "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
   }
 ]

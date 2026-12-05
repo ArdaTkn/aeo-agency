@@ -1,0 +1,16 @@
+# AI-Crawler robots.txt Patch for 39k Grilbārs (39k.lv)
+# Produced by Alex Rivera (Agent 7: AEO Schema & Technical Producer)
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://39k.lv/sitemap.xml

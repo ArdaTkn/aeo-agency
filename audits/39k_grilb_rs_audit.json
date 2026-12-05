@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "39k Grilbārs",
+    "category": "Jurmala Bar",
+    "city": "Jurmala",
+    "location": "39k Grilbārs,  22A,  Meža prospekts",
+    "website": "https://39k.lv/",
+    "osm_phone": "",
+    "discovery_source": "OpenStreetMap Nominatim ('bar Jurmala Latvia')"
+  },
+  "audit": {
+    "url": "https://39k.lv/",
+    "domain": "39k.lv",
+    "audited_at": "2026-12-05 04:37:37 UTC",
+    "http_status": 200,
+    "response_ms": 923,
+    "title": "Mājīgs restorāns Jūrmalā ar izcilu virtuvi | Grilbārs \"39k\"",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@39k.lv",
+    "phone": "+37129777114",
+    "fb_acc": "https://www.facebook.com/Grilbars",
+    "insta_acc": "https://www.instagram.com/grilbars39k",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=39k+Grilb%C4%81rs+39k+Grilb%C4%81rs%2C++22A%2C++Me%C5%BEa+prospekts",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

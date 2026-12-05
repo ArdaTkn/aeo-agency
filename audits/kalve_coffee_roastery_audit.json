@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Kalve Coffee Roastery",
+    "category": "Specialty Coffee Roaster",
+    "city": "Rīga",
+    "location": "Stabu iela 38, Rīga, Latvia",
+    "website": "https://www.kalvecoffee.com",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.kalvecoffee.com",
+    "domain": "kalvecoffee.com",
+    "audited_at": "2026-12-05 04:37:43 UTC",
+    "http_status": 200,
+    "response_ms": 357,
+    "title": "KALVE Specialty Coffee Roasters",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@kalvecoffee.com",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "https://x.com/KalveCoffee",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Kalve+Coffee+Roastery+Stabu+iela+38%2C+R%C4%ABga%2C+Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ]
+  }
+}

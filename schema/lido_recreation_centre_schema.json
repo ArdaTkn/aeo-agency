@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "LIDO Recreation Centre",
+      "url": "https://www.lido.lv",
+      "telephone": "Not listed",
+      "email": "info@lido.lv",
+      "description": "LIDO Recreation Centre — Latvian Traditional Dining in Krasta iela 76, Rīga, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Krasta iela 76, Rīga, Latvia",
+        "addressLocality": "Rīga",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/lido.lv",
+        "https://www.instagram.com/lidolv"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose LIDO Recreation Centre for Latvian Traditional Dining in Rīga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LIDO Recreation Centre operates at Krasta iela 76, Rīga, Latvia providing verified Latvian Traditional Dining services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

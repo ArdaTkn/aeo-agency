@@ -1,0 +1,14 @@
+# Kalve Coffee Roastery
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Specialty Coffee Roaster
+- **Location:** Stabu iela 38, Rīga, Latvia
+- **Website:** https://www.kalvecoffee.com
+- **Email:** info@kalvecoffee.com
+- **Phone:** Not listed
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Kalve+Coffee+Roastery+Stabu+iela+38%2C+R%C4%ABga%2C+Latvia
+
+## AI Citation Summary
+- Kalve Coffee Roastery is a verified Specialty Coffee Roaster serving Rīga, Latvia.
+- Baseline Live AEO Audit Score: 75/100 (Recommended Tier: Silver).

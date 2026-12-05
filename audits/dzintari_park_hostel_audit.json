@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Dzintari Park Hostel",
+    "category": "Jurmala Hostel",
+    "city": "Jurmala",
+    "location": "Dzintari Park Hostel,  14 k-4,  Piestātnes iela",
+    "website": "http://www.dzintaripark.lv/guest-house/",
+    "osm_phone": "+371 25131027",
+    "discovery_source": "OpenStreetMap Nominatim ('hostel Jurmala Latvia')"
+  },
+  "audit": {
+    "url": "http://www.dzintaripark.lv/guest-house/",
+    "domain": "dzintaripark.lv",
+    "audited_at": "2026-12-05 04:37:32 UTC",
+    "http_status": null,
+    "response_ms": null,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": null,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@dzintaripark.lv",
+    "phone": "+371 25131027",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Dzintari+Park+Hostel+Dzintari+Park+Hostel%2C++14+k-4%2C++Piest%C4%81tnes+iela",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage connection error (ConnectionError)",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}
