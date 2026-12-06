@@ -6,14 +6,14 @@
     "location": "Dzirnavu iela 2, Valmiermuiža, Latvia",
     "website": "https://www.valmiermuiza.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.valmiermuiza.lv",
     "domain": "valmiermuiza.lv",
-    "audited_at": "2026-12-04 23:26:11 UTC",
+    "audited_at": "2026-12-06 11:32:20 UTC",
     "http_status": 200,
-    "response_ms": 630,
+    "response_ms": 976,
     "title": "Valmiermuižas alus",
     "has_meta_description": false,
     "has_json_ld": false,

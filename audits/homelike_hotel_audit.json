@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "HomeLike Hotel",
+    "category": "Daugavpils Hotel",
+    "city": "Daugavpils",
+    "location": "HomeLike Hotel,  66,  Mihoelsa iela",
+    "website": "https://www.homelikehotel.lv/",
+    "osm_phone": "+371 65 824 000",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Daugavpils Latvia')"
+  },
+  "audit": {
+    "url": "https://www.homelikehotel.lv/",
+    "domain": "homelikehotel.lv",
+    "audited_at": "2026-12-06 11:31:47 UTC",
+    "http_status": 200,
+    "response_ms": 1806,
+    "title": "Homelike hotel, Luxury Hotel",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@homelikehotel.lv",
+    "phone": "+371 65 824 000",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=HomeLike+Hotel+HomeLike+Hotel%2C++66%2C++Mihoelsa+iela",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

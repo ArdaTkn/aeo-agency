@@ -6,14 +6,14 @@
     "location": "Rīgas iela 15, Cēsis, Latvia",
     "website": "https://www.vanadzinamaja.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.vanadzinamaja.lv",
     "domain": "vanadzinamaja.lv",
-    "audited_at": "2026-12-04 23:25:53 UTC",
+    "audited_at": "2026-12-06 11:31:59 UTC",
     "http_status": 200,
-    "response_ms": 6744,
+    "response_ms": 8362,
     "title": "Vanadziņa Restorāns &amp; Viesnīca Cēsīs",
     "has_meta_description": true,
     "has_json_ld": true,

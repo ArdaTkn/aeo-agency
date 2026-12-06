@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Hotel Teika D",
+    "category": "Daugavpils Hotel",
+    "city": "Daugavpils",
+    "location": "Hotel Teika D,  4,  Varšavas iela",
+    "website": "http://www.hotelteika.lv/",
+    "osm_phone": "+371 65 457 547",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Daugavpils Latvia')"
+  },
+  "audit": {
+    "url": "http://www.hotelteika.lv/",
+    "domain": "hotelteika.lv",
+    "audited_at": "2026-12-06 11:31:43 UTC",
+    "http_status": null,
+    "response_ms": null,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": null,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@hotelteika.lv",
+    "phone": "+371 65 457 547",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Hotel+Teika+D+Hotel+Teika+D%2C++4%2C++Var%C5%A1avas+iela",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage connection error (ConnectionError)",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}
