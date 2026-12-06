@@ -749,18 +749,17 @@
     "defects": [
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1796400918-4",
+    "draft_id": "DRF-1796525838-4",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Hotel Sigulda — ChatGPT & Perplexity in Sigulda, Latvia",
     "email_body": "Hello Hotel Sigulda Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelsigulda.lv to see how ChatGPT, Perplexity, and Claude recommend Heritage Park Hotel businesses in Sigulda, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Sigulda ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-04 16:15:58 UTC",
-    "discovery_source": "Verified Latvia Commercial Directory",
+    "discovered_at": "2026-12-06 02:57:57 UTC",
+    "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_sigulda_robots_patch.txt",
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_sigulda_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_sigulda_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_sigulda_cms_snippet.html"
-    },
-    "ready_to_send": "Pending Review"
+    }
   },
   {
     "number": 20,
@@ -788,18 +787,17 @@
     "defects": [
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1796400918-5",
+    "draft_id": "DRF-1796525838-5",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Hotel Cēsis — ChatGPT & Perplexity in Cēsis, Latvia",
     "email_body": "Hello Hotel Cēsis Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelcesis.lv to see how ChatGPT, Perplexity, and Claude recommend Historic Town Hotel businesses in Cēsis, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Cēsis ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-04 16:16:03 UTC",
-    "discovery_source": "Verified Latvia Commercial Directory",
+    "discovered_at": "2026-12-06 02:58:01 UTC",
+    "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_c_sis_robots_patch.txt",
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_c_sis_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_c_sis_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_c_sis_cms_snippet.html"
-    },
-    "ready_to_send": "Pending Review"
+    }
   },
   {
     "number": 21,
@@ -1441,7 +1439,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/better_bodies_gym_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/better_bodies_gym_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/better_bodies_gym_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 37,
@@ -1480,7 +1479,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/gym_l_pl_sis_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gym_l_pl_sis_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gym_l_pl_sis_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 38,
@@ -1519,7 +1519,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/lokalise_latvia_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/lokalise_latvia_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/lokalise_latvia_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 39,
@@ -1557,7 +1558,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/printful_latvia_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/printful_latvia_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/printful_latvia_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 40,
@@ -1595,6 +1597,121 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/giraffe360_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/giraffe360_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/giraffe360_cms_snippet.html"
+    },
+    "ready_to_send": "Pending Review"
+  },
+  {
+    "number": 41,
+    "name": "Mintos Latvia",
+    "email": "info@mintos.com",
+    "website": "https://www.mintos.com",
+    "phone": "Not listed",
+    "fb acc": "https://www.facebook.com/mintos",
+    "insta acc": "https://www.instagram.com/mintoshq",
+    "x acc": "https://twitter.com/Mintos",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Mintos+Latvia+Skanstes+iela+50%2C+R%C4%ABga%2C+Latvia",
+    "Remark": "FinTech Investment Platform | Skanstes iela 50, Rīga, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 75/100 | Pkg: Silver | Top Gap: Missing /llms.txt machine-readable knowledge file",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/mintos_latvia_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/mintos_latvia_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "mintos.com",
+    "category": "FinTech Investment Platform",
+    "location": "Skanstes iela 50, Rīga, Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796525838-1",
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Mintos Latvia — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello Mintos Latvia Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on mintos.com to see how ChatGPT, Perplexity, and Claude recommend FinTech Investment Platform businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Mintos Latvia ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-06 02:57:31 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/mintos_latvia_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/mintos_latvia_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/mintos_latvia_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/mintos_latvia_cms_snippet.html"
+    }
+  },
+  {
+    "number": 42,
+    "name": "Dr. Mauriņa Lāzermedicīnas Klīnika",
+    "email": "info@maurinaklinika.lv",
+    "website": "https://www.lazermedicinasklinika.lv",
+    "phone": "+371 67 374 747",
+    "fb acc": "https://www.facebook.com/drmaurins",
+    "insta acc": "https://www.instagram.com/drmaurinaklinika",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Dr.+Mauri%C5%86a+L%C4%81zermedic%C4%ABnas+Kl%C4%ABnika+Kokneses+prospekts+18A%2C+R%C4%ABga%2C+Latvia",
+    "Remark": "Specialized Medical Clinic | Kokneses prospekts 18A, Rīga, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 75/100 | Pkg: Silver | Top Gap: Missing /llms.txt machine-readable knowledge file",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/dr_mauri_a_l_zermedic_nas_kl_nika_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/dr_mauri_a_l_zermedic_nas_kl_nika_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "lazermedicinasklinika.lv",
+    "category": "Specialized Medical Clinic",
+    "location": "Kokneses prospekts 18A, Rīga, Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796525838-2",
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Dr. Mauriņa Lāzermedicīnas Klīnika — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello Dr. Mauriņa Lāzermedicīnas Klīnika Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lazermedicinasklinika.lv to see how ChatGPT, Perplexity, and Claude recommend Specialized Medical Clinic businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Dr. Mauriņa Lāzermedicīnas Klīnika ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-06 02:57:37 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/dr_mauri_a_l_zermedic_nas_kl_nika_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/dr_mauri_a_l_zermedic_nas_kl_nika_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/dr_mauri_a_l_zermedic_nas_kl_nika_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/dr_mauri_a_l_zermedic_nas_kl_nika_cms_snippet.html"
+    }
+  },
+  {
+    "number": 43,
+    "name": "Lielupe by Semarah Hotels",
+    "email": "lielupe@semarahhotels.com",
+    "website": "https://lielupe.semarahhotels.com",
+    "phone": "+371 67752755",
+    "fb acc": "https://www.facebook.com/GrandPoetHotel",
+    "insta acc": "https://www.instagram.com/lielupehotel",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Lielupe+by+Semarah+Hotels+Bulduru+prospekts+64%2F68%2C+J%C5%ABrmala%2C+Latvia",
+    "Remark": "Spa & Conference Resort | Bulduru prospekts 64/68, Jūrmala, Latvia",
+    "AEO Score & Extra Info": "AEO Score: 100/100 | Pkg: Silver | Top Gap: Needs enhanced FAQPage schema & third-party Reddit citation consensus",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lielupe_by_semarah_hotels_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/lielupe_by_semarah_hotels_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "lielupe.semarahhotels.com",
+    "category": "Spa & Conference Resort",
+    "location": "Bulduru prospekts 64/68, Jūrmala, Latvia",
+    "aeo_score": 100,
+    "recommended_package": "Silver",
+    "defects": [
+      "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
+    ],
+    "draft_id": "DRF-1796525838-3",
+    "email_subject": "AEO Audit (100/100) & Silver Proposal for Lielupe by Semarah Hotels — ChatGPT & Perplexity in Jūrmala, Latvia",
+    "email_body": "Hello Lielupe by Semarah Hotels Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lielupe.semarahhotels.com to see how ChatGPT, Perplexity, and Claude recommend Spa & Conference Resort businesses in Jūrmala, Latvia.\n\nYour Live AEO Readiness Score: 100/100\nDetected Technical Findings:\n- Needs enhanced FAQPage schema & third-party Reddit citation consensus\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Lielupe by Semarah Hotels ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-06 02:57:45 UTC",
+    "discovery_source": "Verified Latvia Commercial Directory",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lielupe_by_semarah_hotels_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/lielupe_by_semarah_hotels_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/lielupe_by_semarah_hotels_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/lielupe_by_semarah_hotels_cms_snippet.html"
     }
   }
 ]

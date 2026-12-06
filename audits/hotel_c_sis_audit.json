@@ -6,14 +6,14 @@
     "location": "Vienības laukums 1, Cēsis, Latvia",
     "website": "https://www.hotelcesis.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.hotelcesis.lv",
     "domain": "hotelcesis.lv",
-    "audited_at": "2026-12-04 16:16:02 UTC",
+    "audited_at": "2026-12-06 02:57:59 UTC",
     "http_status": 200,
-    "response_ms": 749,
+    "response_ms": 790,
     "title": "HOTEL CĒSIS | Viesnīca Cēsīs | Cēsu pilsētas centrā",
     "has_meta_description": true,
     "has_json_ld": false,

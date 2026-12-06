@@ -6,14 +6,14 @@
     "location": "Pils iela 6, Sigulda, Latvia",
     "website": "https://www.hotelsigulda.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.hotelsigulda.lv",
     "domain": "hotelsigulda.lv",
-    "audited_at": "2026-12-04 16:15:49 UTC",
+    "audited_at": "2026-12-06 02:57:47 UTC",
     "http_status": 200,
-    "response_ms": 4037,
+    "response_ms": 4020,
     "title": "Hotel Sigulda | Viesnīca un SPA Siguldas centrā",
     "has_meta_description": true,
     "has_json_ld": true,

@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Mintos Latvia",
+    "category": "FinTech Investment Platform",
+    "city": "Rīga",
+    "location": "Skanstes iela 50, Rīga, Latvia",
+    "website": "https://www.mintos.com",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.mintos.com",
+    "domain": "mintos.com",
+    "audited_at": "2026-12-06 02:57:30 UTC",
+    "http_status": 200,
+    "response_ms": 555,
+    "title": "Mintos | Invest in Loans, Bonds, ETFs, Real Estate &amp; More",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@mintos.com",
+    "phone": "Not listed",
+    "fb_acc": "https://www.facebook.com/mintos",
+    "insta_acc": "https://www.instagram.com/mintoshq",
+    "x_acc": "https://twitter.com/Mintos",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Mintos+Latvia+Skanstes+iela+50%2C+R%C4%ABga%2C+Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

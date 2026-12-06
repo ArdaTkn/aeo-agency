@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Dr. Mauriņa Lāzermedicīnas Klīnika",
+      "url": "https://www.lazermedicinasklinika.lv",
+      "telephone": "+371 67 374 747",
+      "email": "info@maurinaklinika.lv",
+      "description": "Dr. Mauriņa Lāzermedicīnas Klīnika — Specialized Medical Clinic in Kokneses prospekts 18A, Rīga, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kokneses prospekts 18A, Rīga, Latvia",
+        "addressLocality": "Rīga",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/drmaurins",
+        "https://www.instagram.com/drmaurinaklinika"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Dr. Mauriņa Lāzermedicīnas Klīnika for Specialized Medical Clinic in Rīga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dr. Mauriņa Lāzermedicīnas Klīnika operates at Kokneses prospekts 18A, Rīga, Latvia providing verified Specialized Medical Clinic services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

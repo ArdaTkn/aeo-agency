@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Lielupe by Semarah Hotels",
+      "url": "https://lielupe.semarahhotels.com",
+      "telephone": "+371 67752755",
+      "email": "lielupe@semarahhotels.com",
+      "description": "Lielupe by Semarah Hotels — Spa & Conference Resort in Bulduru prospekts 64/68, Jūrmala, Latvia.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bulduru prospekts 64/68, Jūrmala, Latvia",
+        "addressLocality": "Jūrmala",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/GrandPoetHotel",
+        "https://www.instagram.com/lielupehotel"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Lielupe by Semarah Hotels for Spa & Conference Resort in Jūrmala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lielupe by Semarah Hotels operates at Bulduru prospekts 64/68, Jūrmala, Latvia providing verified Spa & Conference Resort services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

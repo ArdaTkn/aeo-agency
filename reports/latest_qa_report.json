@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 21:51:23 UTC",
-  "cycle_number": 8,
+  "updated_at": "2026-12-06 02:58:05 UTC",
+  "cycle_number": 9,
   "schema_validation_passed": true,
-  "total_leads_audited": 40,
+  "total_leads_audited": 43,
   "lead_target": 1000,
-  "average_aeo_score": 46.4,
-  "drafts_pending_boss": 40,
+  "average_aeo_score": 49.0,
+  "drafts_pending_boss": 45,
   "drafts_approved_sent": 0,
   "drafts_rejected": 0,
   "enrolled_clients": 1

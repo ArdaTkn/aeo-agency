@@ -614,5 +614,82 @@
     "department": "Management",
     "action": "Cycle #8 synced (40/1000 Latvia leads, 40 proposals pending Boss review).",
     "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
+  },
+  {
+    "timestamp": "2026-12-06 02:57:34 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #41/1000: Mintos Latvia (Score 75/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/mintos_latvia_audit.json"
+  },
+  {
+    "timestamp": "2026-12-06 02:57:34 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for Mintos Latvia.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/mintos_latvia_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-06 02:57:40 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #42/1000: Dr. Mauriņa Lāzermedicīnas Klīnika (Score 75/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/dr_mauri_a_l_zermedic_nas_kl_nika_audit.json"
+  },
+  {
+    "timestamp": "2026-12-06 02:57:40 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for Dr. Mauriņa Lāzermedicīnas Klīnika.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/dr_mauri_a_l_zermedic_nas_kl_nika_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-06 02:57:47 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #43/1000: Lielupe by Semarah Hotels (Score 100/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lielupe_by_semarah_hotels_audit.json"
+  },
+  {
+    "timestamp": "2026-12-06 02:57:47 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for Lielupe by Semarah Hotels.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/lielupe_by_semarah_hotels_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-06 02:57:59 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #19/1000: Hotel Sigulda (Score 75/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_sigulda_audit.json"
+  },
+  {
+    "timestamp": "2026-12-06 02:57:59 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for Hotel Sigulda.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_sigulda_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-06 02:58:04 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #20/1000: Hotel Cēsis (Score 75/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_c_sis_audit.json"
+  },
+  {
+    "timestamp": "2026-12-06 02:58:04 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for Hotel Cēsis.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_c_sis_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-06 02:58:08 UTC",
+    "agent": "Sarah Jenkins (PM)",
+    "department": "Management",
+    "action": "Cycle #9 synced (43/1000 Latvia leads, 45 proposals pending Boss review).",
+    "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
   }
 ]

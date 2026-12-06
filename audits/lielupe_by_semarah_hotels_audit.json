@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Lielupe by Semarah Hotels",
+    "category": "Spa & Conference Resort",
+    "city": "Jūrmala",
+    "location": "Bulduru prospekts 64/68, Jūrmala, Latvia",
+    "website": "https://lielupe.semarahhotels.com",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://lielupe.semarahhotels.com",
+    "domain": "lielupe.semarahhotels.com",
+    "audited_at": "2026-12-06 02:57:40 UTC",
+    "http_status": 200,
+    "response_ms": 102,
+    "title": "Viesnīca LIELUPE by Semarah hotels - SPA atpūta Jūrmalā",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "lielupe@semarahhotels.com",
+    "phone": "+371 67752755",
+    "fb_acc": "https://www.facebook.com/GrandPoetHotel",
+    "insta_acc": "https://www.instagram.com/lielupehotel",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Lielupe+by+Semarah+Hotels+Bulduru+prospekts+64%2F68%2C+J%C5%ABrmala%2C+Latvia",
+    "aeo_score": 100,
+    "recommended_package": "Silver",
+    "defects": [
+      "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
+    ]
+  }
+}

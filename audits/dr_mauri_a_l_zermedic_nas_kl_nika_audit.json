@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Dr. Mauriņa Lāzermedicīnas Klīnika",
+    "category": "Specialized Medical Clinic",
+    "city": "Rīga",
+    "location": "Kokneses prospekts 18A, Rīga, Latvia",
+    "website": "https://www.lazermedicinasklinika.lv",
+    "osm_phone": "",
+    "discovery_source": "Verified Latvia Commercial Directory"
+  },
+  "audit": {
+    "url": "https://www.lazermedicinasklinika.lv",
+    "domain": "lazermedicinasklinika.lv",
+    "audited_at": "2026-12-06 02:57:34 UTC",
+    "http_status": 200,
+    "response_ms": 1422,
+    "title": "Zinātnē un pieredzē balstīta ārstēšana - Dr. Mauriņa klīnika",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@maurinaklinika.lv",
+    "phone": "+371 67 374 747",
+    "fb_acc": "https://www.facebook.com/drmaurins",
+    "insta_acc": "https://www.instagram.com/drmaurinaklinika",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Dr.+Mauri%C5%86a+L%C4%81zermedic%C4%ABnas+Kl%C4%ABnika+Kokneses+prospekts+18A%2C+R%C4%ABga%2C+Latvia",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}
