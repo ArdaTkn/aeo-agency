@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.vanadzinamaja.lv",
     "domain": "vanadzinamaja.lv",
-    "audited_at": "2026-12-06 11:31:59 UTC",
+    "audited_at": "2026-12-06 19:51:33 UTC",
     "http_status": 200,
-    "response_ms": 8362,
+    "response_ms": 7704,
     "title": "Vanadziņa Restorāns &amp; Viesnīca Cēsīs",
     "has_meta_description": true,
     "has_json_ld": true,

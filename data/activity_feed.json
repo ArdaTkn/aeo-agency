@@ -768,5 +768,82 @@
     "department": "Management",
     "action": "Cycle #10 synced (45/1000 Latvia leads, 50 proposals pending Boss review).",
     "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
+  },
+  {
+    "timestamp": "2026-12-06 19:51:09 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #46/1000: Daugavpils Bērnu veselības centrs (Score 50/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_b_rnu_vesel_bas_centrs_audit.json"
+  },
+  {
+    "timestamp": "2026-12-06 19:51:09 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Daugavpils Bērnu veselības centrs.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/daugavpils_b_rnu_vesel_bas_centrs_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-06 19:51:18 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #47/1000: Daugavpils zobārstniecības poliklīnika (Score 55/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_zob_rstniec_bas_polikl_nika_audit.json"
+  },
+  {
+    "timestamp": "2026-12-06 19:51:18 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Daugavpils zobārstniecības poliklīnika.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/daugavpils_zob_rstniec_bas_polikl_nika_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-06 19:51:33 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #48/1000: Dinaburg SPA (Score 10/100, Platinum tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/dinaburg_spa_audit.json"
+  },
+  {
+    "timestamp": "2026-12-06 19:51:33 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Platinum proposal for Dinaburg SPA.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/dinaburg_spa_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-06 19:51:52 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #21/1000: H.E. Vanadziņš Ziemeļu Restorāns (Score 75/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/h_e_vanadzi_zieme_u_restor_ns_audit.json"
+  },
+  {
+    "timestamp": "2026-12-06 19:51:52 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for H.E. Vanadziņš Ziemeļu Restorāns.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/h_e_vanadzi_zieme_u_restor_ns_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-06 19:51:57 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #22/1000: Valmiermuiža Beer Embassy (Score 55/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/valmiermui_a_beer_embassy_audit.json"
+  },
+  {
+    "timestamp": "2026-12-06 19:51:57 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Valmiermuiža Beer Embassy.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/valmiermui_a_beer_embassy_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-06 19:52:01 UTC",
+    "agent": "Sarah Jenkins (PM)",
+    "department": "Management",
+    "action": "Cycle #11 synced (48/1000 Latvia leads, 55 proposals pending Boss review).",
+    "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
   }
 ]

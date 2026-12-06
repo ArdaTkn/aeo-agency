@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Dinaburg SPA",
+    "category": "Daugavpils Spa",
+    "city": "Daugavpils",
+    "location": "Dinaburg SPA,  39,  Dobeles iela",
+    "website": "http://www.goodstayhotels.com/viesnicas/dinaburg-hotel/",
+    "osm_phone": "+371 65453009",
+    "discovery_source": "OpenStreetMap Nominatim ('spa Daugavpils Latvia')"
+  },
+  "audit": {
+    "url": "http://www.goodstayhotels.com/viesnicas/dinaburg-hotel/",
+    "domain": "goodstayhotels.com",
+    "audited_at": "2026-12-06 19:51:18 UTC",
+    "http_status": 404,
+    "response_ms": 7384,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@goodstayhotels.com",
+    "phone": "+371 65453009",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Dinaburg+SPA+Dinaburg+SPA%2C++39%2C++Dobeles+iela",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 404",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

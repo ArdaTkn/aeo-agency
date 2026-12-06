@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Daugavpils zobārstniecības poliklīnika",
+      "url": "https://www.zobi.daugavpils.lv/",
+      "telephone": "65425425",
+      "email": "zobi-zobi@inboz.lv",
+      "description": "Daugavpils zobārstniecības poliklīnika — Daugavpils Dentist in Daugavpils zobārstniecības poliklīnika,  12,  Lāčplēša iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Daugavpils zobārstniecības poliklīnika,  12,  Lāčplēša iela",
+        "addressLocality": "Daugavpils",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Daugavpils zobārstniecības poliklīnika for Daugavpils Dentist in Daugavpils?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Daugavpils zobārstniecības poliklīnika operates at Daugavpils zobārstniecības poliklīnika,  12,  Lāčplēša iela providing verified Daugavpils Dentist services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.valmiermuiza.lv",
     "domain": "valmiermuiza.lv",
-    "audited_at": "2026-12-06 11:32:20 UTC",
+    "audited_at": "2026-12-06 19:51:52 UTC",
     "http_status": 200,
-    "response_ms": 976,
+    "response_ms": 704,
     "title": "Valmiermuižas alus",
     "has_meta_description": false,
     "has_json_ld": false,

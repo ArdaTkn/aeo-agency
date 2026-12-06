@@ -798,7 +798,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_c_sis_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_c_sis_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_c_sis_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 21,
@@ -826,10 +827,10 @@
     "defects": [
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1796556693-4",
+    "draft_id": "DRF-1796586646-4",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for H.E. Vanadziņš Ziemeļu Restorāns — ChatGPT & Perplexity in Cēsis, Latvia",
     "email_body": "Hello H.E. Vanadziņš Ziemeļu Restorāns Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on vanadzinamaja.lv to see how ChatGPT, Perplexity, and Claude recommend Nordic Latvian Restaurant businesses in Cēsis, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite H.E. Vanadziņš Ziemeļu Restorāns ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-06 11:32:17 UTC",
+    "discovered_at": "2026-12-06 19:51:50 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/h_e_vanadzi_zieme_u_restor_ns_robots_patch.txt",
@@ -865,10 +866,10 @@
       "Missing or incomplete <title> / meta description for AI answers",
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1796556693-5",
+    "draft_id": "DRF-1796586646-5",
     "email_subject": "AEO Audit (55/100) & Gold Proposal for Valmiermuiža Beer Embassy — ChatGPT & Perplexity in Valmiera, Latvia",
     "email_body": "Hello Valmiermuiža Beer Embassy Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on valmiermuiza.lv to see how ChatGPT, Perplexity, and Claude recommend Craft Brewery & Gastro Pub businesses in Valmiera, Latvia.\n\nYour Live AEO Readiness Score: 55/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Valmiermuiža Beer Embassy ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-06 11:32:22 UTC",
+    "discovered_at": "2026-12-06 19:51:55 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/valmiermui_a_beer_embassy_robots_patch.txt",
@@ -1753,7 +1754,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_teika_d_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_teika_d_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_teika_d_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 45,
@@ -1792,6 +1794,124 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/homelike_hotel_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/homelike_hotel_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/homelike_hotel_cms_snippet.html"
+    },
+    "ready_to_send": "Pending Review"
+  },
+  {
+    "number": 46,
+    "name": "Daugavpils Bērnu veselības centrs",
+    "email": "knab@knab.gov.lv",
+    "website": "https://dbvc.lv/",
+    "phone": "+371 65422153",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Daugavpils+B%C4%93rnu+vesel%C4%ABbas+centrs+Daugavpils+B%C4%93rnu+vesel%C4%ABbas+centrs%2C++19%2C++18.+novembra+iela",
+    "Remark": "Daugavpils Clinic | Daugavpils Bērnu veselības centrs,  19,  18. novembra iela",
+    "AEO Score & Extra Info": "AEO Score: 50/100 | Pkg: Gold | Top Gap: Missing Schema.org JSON-LD microdata in HTML",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_b_rnu_vesel_bas_centrs_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/daugavpils_b_rnu_vesel_bas_centrs_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "dbvc.lv",
+    "category": "Daugavpils Clinic",
+    "location": "Daugavpils Bērnu veselības centrs,  19,  18. novembra iela",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796586646-1",
+    "email_subject": "AEO Audit (50/100) & Gold Proposal for Daugavpils Bērnu veselības centrs — ChatGPT & Perplexity in Daugavpils, Latvia",
+    "email_body": "Hello Daugavpils Bērnu veselības centrs Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on dbvc.lv to see how ChatGPT, Perplexity, and Claude recommend Daugavpils Clinic businesses in Daugavpils, Latvia.\n\nYour Live AEO Readiness Score: 50/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Daugavpils Bērnu veselības centrs ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-06 19:51:06 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('clinic Daugavpils Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_b_rnu_vesel_bas_centrs_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/daugavpils_b_rnu_vesel_bas_centrs_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_b_rnu_vesel_bas_centrs_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_b_rnu_vesel_bas_centrs_cms_snippet.html"
+    }
+  },
+  {
+    "number": 47,
+    "name": "Daugavpils zobārstniecības poliklīnika",
+    "email": "zobi-zobi@inboz.lv",
+    "website": "https://www.zobi.daugavpils.lv/",
+    "phone": "65425425",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Daugavpils+zob%C4%81rstniec%C4%ABbas+polikl%C4%ABnika+Daugavpils+zob%C4%81rstniec%C4%ABbas+polikl%C4%ABnika%2C++12%2C++L%C4%81%C4%8Dpl%C4%93%C5%A1a+iela",
+    "Remark": "Daugavpils Dentist | Daugavpils zobārstniecības poliklīnika,  12,  Lāčplēša iela",
+    "AEO Score & Extra Info": "AEO Score: 55/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_zob_rstniec_bas_polikl_nika_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/daugavpils_zob_rstniec_bas_polikl_nika_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "zobi.daugavpils.lv",
+    "category": "Daugavpils Dentist",
+    "location": "Daugavpils zobārstniecības poliklīnika,  12,  Lāčplēša iela",
+    "aeo_score": 55,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796586646-2",
+    "email_subject": "AEO Audit (55/100) & Gold Proposal for Daugavpils zobārstniecības poliklīnika — ChatGPT & Perplexity in Daugavpils, Latvia",
+    "email_body": "Hello Daugavpils zobārstniecības poliklīnika Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on zobi.daugavpils.lv to see how ChatGPT, Perplexity, and Claude recommend Daugavpils Dentist businesses in Daugavpils, Latvia.\n\nYour Live AEO Readiness Score: 55/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Daugavpils zobārstniecības poliklīnika ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-06 19:51:16 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('dentist Daugavpils Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_zob_rstniec_bas_polikl_nika_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/daugavpils_zob_rstniec_bas_polikl_nika_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_zob_rstniec_bas_polikl_nika_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_zob_rstniec_bas_polikl_nika_cms_snippet.html"
+    }
+  },
+  {
+    "number": 48,
+    "name": "Dinaburg SPA",
+    "email": "info@goodstayhotels.com",
+    "website": "http://www.goodstayhotels.com/viesnicas/dinaburg-hotel/",
+    "phone": "+371 65453009",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Dinaburg+SPA+Dinaburg+SPA%2C++39%2C++Dobeles+iela",
+    "Remark": "Daugavpils Spa | Dinaburg SPA,  39,  Dobeles iela",
+    "AEO Score & Extra Info": "AEO Score: 10/100 | Pkg: Platinum | Top Gap: Homepage returned HTTP 404",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/dinaburg_spa_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/dinaburg_spa_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "goodstayhotels.com",
+    "category": "Daugavpils Spa",
+    "location": "Dinaburg SPA,  39,  Dobeles iela",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 404",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796586646-3",
+    "email_subject": "AEO Audit (10/100) & Platinum Proposal for Dinaburg SPA — ChatGPT & Perplexity in Daugavpils, Latvia",
+    "email_body": "Hello Dinaburg SPA Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on goodstayhotels.com to see how ChatGPT, Perplexity, and Claude recommend Daugavpils Spa businesses in Daugavpils, Latvia.\n\nYour Live AEO Readiness Score: 10/100\nDetected Technical Findings:\n- Homepage returned HTTP 404\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Dinaburg SPA ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-06 19:51:31 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('spa Daugavpils Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/dinaburg_spa_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/dinaburg_spa_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/dinaburg_spa_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/dinaburg_spa_cms_snippet.html"
     }
   }
 ]

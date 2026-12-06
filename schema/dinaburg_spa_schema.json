@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Dinaburg SPA",
+      "url": "http://www.goodstayhotels.com/viesnicas/dinaburg-hotel/",
+      "telephone": "+371 65453009",
+      "email": "info@goodstayhotels.com",
+      "description": "Dinaburg SPA — Daugavpils Spa in Dinaburg SPA,  39,  Dobeles iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Dinaburg SPA,  39,  Dobeles iela",
+        "addressLocality": "Daugavpils",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Dinaburg SPA for Daugavpils Spa in Daugavpils?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dinaburg SPA operates at Dinaburg SPA,  39,  Dobeles iela providing verified Daugavpils Spa services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

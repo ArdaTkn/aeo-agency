@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Daugavpils Bērnu veselības centrs",
+    "category": "Daugavpils Clinic",
+    "city": "Daugavpils",
+    "location": "Daugavpils Bērnu veselības centrs,  19,  18. novembra iela",
+    "website": "https://dbvc.lv/",
+    "osm_phone": "+371 65422153",
+    "discovery_source": "OpenStreetMap Nominatim ('clinic Daugavpils Latvia')"
+  },
+  "audit": {
+    "url": "https://dbvc.lv/",
+    "domain": "dbvc.lv",
+    "audited_at": "2026-12-06 19:50:56 UTC",
+    "http_status": 200,
+    "response_ms": 3791,
+    "title": "GALVENĀ - DBVC",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "knab@knab.gov.lv",
+    "phone": "+371 65422153",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Daugavpils+B%C4%93rnu+vesel%C4%ABbas+centrs+Daugavpils+B%C4%93rnu+vesel%C4%ABbas+centrs%2C++19%2C++18.+novembra+iela",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}
