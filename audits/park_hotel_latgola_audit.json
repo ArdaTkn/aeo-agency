@@ -6,14 +6,14 @@
     "location": "Ģimnāzijas iela 46, Daugavpils, Latvia",
     "website": "https://www.hotellatgola.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.hotellatgola.lv",
     "domain": "hotellatgola.lv",
-    "audited_at": "2026-12-04 23:26:25 UTC",
+    "audited_at": "2026-12-07 01:44:26 UTC",
     "http_status": 200,
-    "response_ms": 2953,
+    "response_ms": 2979,
     "title": "Park Hotel Latgola",
     "has_meta_description": false,
     "has_json_ld": false,

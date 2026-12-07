@@ -6,12 +6,12 @@
     "location": "Virkas iela 27, Kuldīga, Latvia",
     "website": "https://www.hotelvirka.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.hotelvirka.lv",
     "domain": "hotelvirka.lv",
-    "audited_at": "2026-12-04 23:26:21 UTC",
+    "audited_at": "2026-12-07 01:44:22 UTC",
     "http_status": null,
     "response_ms": null,
     "title": "",

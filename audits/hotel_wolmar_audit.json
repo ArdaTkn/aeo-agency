@@ -6,14 +6,14 @@
     "location": "Tērbatas iela 16A, Valmiera, Latvia",
     "website": "https://www.wolmar.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.wolmar.lv",
     "domain": "wolmar.lv",
-    "audited_at": "2026-12-04 23:26:15 UTC",
+    "audited_at": "2026-12-07 01:44:17 UTC",
     "http_status": 403,
-    "response_ms": 1417,
+    "response_ms": 1577,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,
