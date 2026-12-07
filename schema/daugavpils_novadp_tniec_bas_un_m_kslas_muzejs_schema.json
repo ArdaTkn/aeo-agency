@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Daugavpils Novadpētniecības un Mākslas muzejs",
+      "url": "https://www.dnmm.lv/",
+      "telephone": "Not listed",
+      "email": "info@dnmm.lv",
+      "description": "Daugavpils Novadpētniecības un Mākslas muzejs — Daugavpils Museum in Daugavpils Novadpētniecības un Mākslas muzejs,  8,  Rīgas iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Daugavpils Novadpētniecības un Mākslas muzejs,  8,  Rīgas iela",
+        "addressLocality": "Daugavpils",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Daugavpils Novadpētniecības un Mākslas muzejs for Daugavpils Museum in Daugavpils?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Daugavpils Novadpētniecības un Mākslas muzejs operates at Daugavpils Novadpētniecības un Mākslas muzejs,  8,  Rīgas iela providing verified Daugavpils Museum services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Rotko muzejs",
+      "url": "https://www.rothkomuseum.com/",
+      "telephone": "+371 65430250",
+      "email": "info@rothkomuseum.com",
+      "description": "Rotko muzejs — Daugavpils Museum in Rotko muzejs,  3,  Mihaila iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rotko muzejs,  3,  Mihaila iela",
+        "addressLocality": "Daugavpils",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Rotko muzejs for Daugavpils Museum in Daugavpils?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotko muzejs operates at Rotko muzejs,  3,  Mihaila iela providing verified Daugavpils Museum services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

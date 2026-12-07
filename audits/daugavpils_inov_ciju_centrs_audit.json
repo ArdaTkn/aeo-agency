@@ -1,0 +1,41 @@
+{
+  "business": {
+    "name": "Daugavpils inovāciju centrs",
+    "category": "Daugavpils Museum",
+    "city": "Daugavpils",
+    "location": "Daugavpils inovāciju centrs,  30,  Vienības iela",
+    "website": "https://dic.daugavpils.lv/",
+    "osm_phone": "+371 29411895",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Daugavpils Latvia')"
+  },
+  "audit": {
+    "url": "https://dic.daugavpils.lv/",
+    "domain": "dic.daugavpils.lv",
+    "audited_at": "2026-12-07 10:57:32 UTC",
+    "http_status": 200,
+    "response_ms": 249,
+    "title": "Sākums - Daugavpils Inovāciju Centrs",
+    "has_meta_description": false,
+    "has_json_ld": true,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [
+      "gptbot",
+      "claudebot"
+    ],
+    "discovered_email": "info@dic.daugavpils.lv",
+    "phone": "+371 29411895",
+    "fb_acc": "https://www.facebook.com/daugavpilsinnovationcenter",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Daugavpils+inov%C4%81ciju+centrs+Daugavpils+inov%C4%81ciju+centrs%2C++30%2C++Vien%C4%ABbas+iela",
+    "aeo_score": 45,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing /llms.txt machine-readable knowledge file",
+      "robots.txt blocks AI crawlers: gptbot, claudebot"
+    ]
+  }
+}

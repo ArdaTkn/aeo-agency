@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Daugavpils skrošu rūpnīca",
+    "category": "Daugavpils Museum",
+    "city": "Daugavpils",
+    "location": "Daugavpils skrošu rūpnīca,  28,  Varšavas iela",
+    "website": "https://www.dsr.lv/",
+    "osm_phone": "",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Daugavpils Latvia')"
+  },
+  "audit": {
+    "url": "https://www.dsr.lv/",
+    "domain": "dsr.lv",
+    "audited_at": "2026-12-07 10:57:36 UTC",
+    "http_status": 200,
+    "response_ms": 900,
+    "title": "Daugavpils skroÅ¡u rÅ«pnÄ«ca",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@dsr.lv",
+    "phone": "Not listed",
+    "fb_acc": "https://www.facebook.com/daugavpilsskrosurupnica",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Daugavpils+skro%C5%A1u+r%C5%ABpn%C4%ABca+Daugavpils+skro%C5%A1u+r%C5%ABpn%C4%ABca%2C++28%2C++Var%C5%A1avas+iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

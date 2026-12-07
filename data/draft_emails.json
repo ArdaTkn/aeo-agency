@@ -2034,5 +2034,178 @@
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/kalve_coffee_roastery_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/kalve_coffee_roastery_cms_snippet.html"
     }
+  },
+  {
+    "draft_id": "DRF-1796641028-1",
+    "lead_number": 49,
+    "created_at": "2026-12-07 10:57:20 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Rotko muzejs",
+    "category": "Daugavpils Museum",
+    "location": "Rotko muzejs,  3,  Mihaila iela",
+    "website": "https://www.rothkomuseum.com/",
+    "domain": "rothkomuseum.com",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Daugavpils Latvia')",
+    "recipient_email": "info@rothkomuseum.com",
+    "phone": "+371 65430250",
+    "aeo_score": 55,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 645,
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (55/100) & Gold Proposal for Rotko muzejs — ChatGPT & Perplexity in Daugavpils, Latvia",
+    "email_body": "Hello Rotko muzejs Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on rothkomuseum.com to see how ChatGPT, Perplexity, and Claude recommend Daugavpils Museum businesses in Daugavpils, Latvia.\n\nYour Live AEO Readiness Score: 55/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Rotko muzejs ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/rotko_muzejs_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/rotko_muzejs_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/rotko_muzejs_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/rotko_muzejs_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/rotko_muzejs_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/rotko_muzejs_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796641028-2",
+    "lead_number": 50,
+    "created_at": "2026-12-07 10:57:24 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Daugavpils Novadpētniecības un Mākslas muzejs",
+    "category": "Daugavpils Museum",
+    "location": "Daugavpils Novadpētniecības un Mākslas muzejs,  8,  Rīgas iela",
+    "website": "https://www.dnmm.lv/",
+    "domain": "dnmm.lv",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Daugavpils Latvia')",
+    "recipient_email": "info@dnmm.lv",
+    "phone": "Not listed",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
+    "http_status": null,
+    "response_ms": null,
+    "defects": [
+      "Homepage connection error (ConnectionError)",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (5/100) & Platinum Proposal for Daugavpils Novadpētniecības un Mākslas muzejs — ChatGPT & Perplexity in Daugavpils, Latvia",
+    "email_body": "Hello Daugavpils Novadpētniecības un Mākslas muzejs Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on dnmm.lv to see how ChatGPT, Perplexity, and Claude recommend Daugavpils Museum businesses in Daugavpils, Latvia.\n\nYour Live AEO Readiness Score: 5/100\nDetected Technical Findings:\n- Homepage connection error (ConnectionError)\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Daugavpils Novadpētniecības un Mākslas muzejs ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_novadp_tniec_bas_un_m_kslas_muzejs_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/daugavpils_novadp_tniec_bas_un_m_kslas_muzejs_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_novadp_tniec_bas_un_m_kslas_muzejs_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/daugavpils_novadp_tniec_bas_un_m_kslas_muzejs_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_novadp_tniec_bas_un_m_kslas_muzejs_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_novadp_tniec_bas_un_m_kslas_muzejs_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796641028-3",
+    "lead_number": 51,
+    "created_at": "2026-12-07 10:57:30 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Šmakovkas muzejs",
+    "category": "Daugavpils Museum",
+    "location": "Šmakovkas muzejs,  22A,  Rīgas iela",
+    "website": "https://www.smakovka.lv/",
+    "domain": "smakovka.lv",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Daugavpils Latvia')",
+    "recipient_email": "info@smakovka.lv",
+    "phone": "+37125666201",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 1564,
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Šmakovkas muzejs — ChatGPT & Perplexity in Daugavpils, Latvia",
+    "email_body": "Hello Šmakovkas muzejs Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on smakovka.lv to see how ChatGPT, Perplexity, and Claude recommend Daugavpils Museum businesses in Daugavpils, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Šmakovkas muzejs ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/makovkas_muzejs_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/makovkas_muzejs_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/makovkas_muzejs_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/makovkas_muzejs_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/makovkas_muzejs_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/makovkas_muzejs_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796641028-4",
+    "lead_number": 52,
+    "created_at": "2026-12-07 10:57:33 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Daugavpils inovāciju centrs",
+    "category": "Daugavpils Museum",
+    "location": "Daugavpils inovāciju centrs,  30,  Vienības iela",
+    "website": "https://dic.daugavpils.lv/",
+    "domain": "dic.daugavpils.lv",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Daugavpils Latvia')",
+    "recipient_email": "info@dic.daugavpils.lv",
+    "phone": "+371 29411895",
+    "aeo_score": 45,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 249,
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing /llms.txt machine-readable knowledge file",
+      "robots.txt blocks AI crawlers: gptbot, claudebot"
+    ],
+    "email_subject": "AEO Audit (45/100) & Gold Proposal for Daugavpils inovāciju centrs — ChatGPT & Perplexity in Daugavpils, Latvia",
+    "email_body": "Hello Daugavpils inovāciju centrs Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on dic.daugavpils.lv to see how ChatGPT, Perplexity, and Claude recommend Daugavpils Museum businesses in Daugavpils, Latvia.\n\nYour Live AEO Readiness Score: 45/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing /llms.txt machine-readable knowledge file\n- robots.txt blocks AI crawlers: gptbot, claudebot\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Daugavpils inovāciju centrs ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_inov_ciju_centrs_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/daugavpils_inov_ciju_centrs_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_inov_ciju_centrs_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/daugavpils_inov_ciju_centrs_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_inov_ciju_centrs_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_inov_ciju_centrs_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796641028-5",
+    "lead_number": 53,
+    "created_at": "2026-12-07 10:57:44 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Daugavpils skrošu rūpnīca",
+    "category": "Daugavpils Museum",
+    "location": "Daugavpils skrošu rūpnīca,  28,  Varšavas iela",
+    "website": "https://www.dsr.lv/",
+    "domain": "dsr.lv",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Daugavpils Latvia')",
+    "recipient_email": "info@dsr.lv",
+    "phone": "Not listed",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 900,
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Daugavpils skrošu rūpnīca — ChatGPT & Perplexity in Daugavpils, Latvia",
+    "email_body": "Hello Daugavpils skrošu rūpnīca Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on dsr.lv to see how ChatGPT, Perplexity, and Claude recommend Daugavpils Museum businesses in Daugavpils, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Daugavpils skrošu rūpnīca ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_skro_u_r_pn_ca_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/daugavpils_skro_u_r_pn_ca_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/daugavpils_skro_u_r_pn_ca_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/daugavpils_skro_u_r_pn_ca_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_skro_u_r_pn_ca_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_skro_u_r_pn_ca_cms_snippet.html"
+    }
   }
 ]

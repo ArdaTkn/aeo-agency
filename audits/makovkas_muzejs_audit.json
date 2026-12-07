@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Šmakovkas muzejs",
+    "category": "Daugavpils Museum",
+    "city": "Daugavpils",
+    "location": "Šmakovkas muzejs,  22A,  Rīgas iela",
+    "website": "https://www.smakovka.lv/",
+    "osm_phone": "+37125666201",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Daugavpils Latvia')"
+  },
+  "audit": {
+    "url": "https://www.smakovka.lv/",
+    "domain": "smakovka.lv",
+    "audited_at": "2026-12-07 10:57:27 UTC",
+    "http_status": 200,
+    "response_ms": 1564,
+    "title": "Sākumlapa - Šmakovka",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@smakovka.lv",
+    "phone": "+37125666201",
+    "fb_acc": "https://www.facebook.com/SmakovkasMuzejs",
+    "insta_acc": "https://www.instagram.com/smakovkas_muzejs",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=%C5%A0makovkas+muzejs+%C5%A0makovkas+muzejs%2C++22A%2C++R%C4%ABgas+iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Daugavpils inovāciju centrs",
+      "url": "https://dic.daugavpils.lv/",
+      "telephone": "+371 29411895",
+      "email": "info@dic.daugavpils.lv",
+      "description": "Daugavpils inovāciju centrs — Daugavpils Museum in Daugavpils inovāciju centrs,  30,  Vienības iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Daugavpils inovāciju centrs,  30,  Vienības iela",
+        "addressLocality": "Daugavpils",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/daugavpilsinnovationcenter"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Daugavpils inovāciju centrs for Daugavpils Museum in Daugavpils?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Daugavpils inovāciju centrs operates at Daugavpils inovāciju centrs,  30,  Vienības iela providing verified Daugavpils Museum services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# AI-Crawler robots.txt Patch for Daugavpils Novadpētniecības un Mākslas muzejs (dnmm.lv)
+# Produced by Alex Rivera (Agent 7: AEO Schema & Technical Producer)
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://www.dnmm.lv/sitemap.xml

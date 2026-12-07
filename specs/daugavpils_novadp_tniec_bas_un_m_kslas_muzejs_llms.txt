@@ -1,0 +1,14 @@
+# Daugavpils Novadpētniecības un Mākslas muzejs
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Daugavpils Museum
+- **Location:** Daugavpils Novadpētniecības un Mākslas muzejs,  8,  Rīgas iela
+- **Website:** https://www.dnmm.lv/
+- **Email:** info@dnmm.lv
+- **Phone:** Not listed
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Daugavpils+Novadp%C4%93tniec%C4%ABbas+un+M%C4%81kslas+muzejs+Daugavpils+Novadp%C4%93tniec%C4%ABbas+un+M%C4%81kslas+muzejs%2C++8%2C++R%C4%ABgas+iela
+
+## AI Citation Summary
+- Daugavpils Novadpētniecības un Mākslas muzejs is a verified Daugavpils Museum serving Daugavpils, Latvia.
+- Baseline Live AEO Audit Score: 5/100 (Recommended Tier: Platinum).

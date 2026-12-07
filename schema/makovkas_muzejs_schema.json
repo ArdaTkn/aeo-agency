@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Šmakovkas muzejs",
+      "url": "https://www.smakovka.lv/",
+      "telephone": "+37125666201",
+      "email": "info@smakovka.lv",
+      "description": "Šmakovkas muzejs — Daugavpils Museum in Šmakovkas muzejs,  22A,  Rīgas iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Šmakovkas muzejs,  22A,  Rīgas iela",
+        "addressLocality": "Daugavpils",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/SmakovkasMuzejs",
+        "https://www.instagram.com/smakovkas_muzejs"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Šmakovkas muzejs for Daugavpils Museum in Daugavpils?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Šmakovkas muzejs operates at Šmakovkas muzejs,  22A,  Rīgas iela providing verified Daugavpils Museum services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

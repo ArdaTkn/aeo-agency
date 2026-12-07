@@ -1,0 +1,14 @@
+# Rotko muzejs
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Daugavpils Museum
+- **Location:** Rotko muzejs,  3,  Mihaila iela
+- **Website:** https://www.rothkomuseum.com/
+- **Email:** info@rothkomuseum.com
+- **Phone:** +371 65430250
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Rotko+muzejs+Rotko+muzejs%2C++3%2C++Mihaila+iela
+
+## AI Citation Summary
+- Rotko muzejs is a verified Daugavpils Museum serving Daugavpils, Latvia.
+- Baseline Live AEO Audit Score: 55/100 (Recommended Tier: Gold).
