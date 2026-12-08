@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.hotellatgola.lv  
-**Audit Date:** 2026-12-07 01:44:26 UTC  
+**Audit Date:** 2026-12-08 00:23:06 UTC  
 **Live AEO Readiness Score:** **30 / 100**  
 **Recommended Package:** **Gold AEO Plan (€2490/month)**
 

@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.kalvecoffee.com",
     "domain": "kalvecoffee.com",
-    "audited_at": "2026-12-07 01:44:35 UTC",
+    "audited_at": "2026-12-08 00:23:18 UTC",
     "http_status": 200,
-    "response_ms": 522,
+    "response_ms": 739,
     "title": "KALVE Specialty Coffee Roasters",
     "has_meta_description": true,
     "has_json_ld": false,

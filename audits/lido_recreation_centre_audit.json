@@ -6,14 +6,14 @@
     "location": "Krasta iela 76, Rīga, Latvia",
     "website": "https://www.lido.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.lido.lv",
     "domain": "lido.lv",
-    "audited_at": "2026-12-05 04:37:46 UTC",
+    "audited_at": "2026-12-08 00:23:22 UTC",
     "http_status": 200,
-    "response_ms": 1379,
+    "response_ms": 1087,
     "title": "LIDO",
     "has_meta_description": true,
     "has_json_ld": false,

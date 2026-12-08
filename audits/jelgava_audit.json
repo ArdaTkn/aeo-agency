@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Jelgava",
+    "category": "Jelgava Hotel",
+    "city": "Jelgava",
+    "location": "Jelgava,  6,  Lielā iela",
+    "website": "https://www.hoteljelgava.lv/",
+    "osm_phone": "+371 63026193",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Jelgava Latvia')"
+  },
+  "audit": {
+    "url": "https://www.hoteljelgava.lv/",
+    "domain": "hoteljelgava.lv",
+    "audited_at": "2026-12-08 00:22:56 UTC",
+    "http_status": 200,
+    "response_ms": 955,
+    "title": "Viesnīca “Jelgava” &#8211; Hotel",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@hoteljelgava.lv",
+    "phone": "+371 63026193",
+    "fb_acc": "https://www.facebook.com/hoteljelgava.lv",
+    "insta_acc": "https://www.instagram.com/hoteljelgava",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Jelgava+Jelgava%2C++6%2C++Liel%C4%81+iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

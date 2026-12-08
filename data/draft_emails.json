@@ -2207,5 +2207,176 @@
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_skro_u_r_pn_ca_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/daugavpils_skro_u_r_pn_ca_cms_snippet.html"
     }
+  },
+  {
+    "draft_id": "DRF-1796689366-1",
+    "lead_number": 54,
+    "created_at": "2026-12-08 00:22:58 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Jelgava",
+    "category": "Jelgava Hotel",
+    "location": "Jelgava,  6,  Lielā iela",
+    "website": "https://www.hoteljelgava.lv/",
+    "domain": "hoteljelgava.lv",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Jelgava Latvia')",
+    "recipient_email": "info@hoteljelgava.lv",
+    "phone": "+371 63026193",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 955,
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Jelgava — ChatGPT & Perplexity in Jelgava, Latvia",
+    "email_body": "Hello Jelgava Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hoteljelgava.lv to see how ChatGPT, Perplexity, and Claude recommend Jelgava Hotel businesses in Jelgava, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Jelgava ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/jelgava_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/jelgava_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/jelgava_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/jelgava_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/jelgava_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/jelgava_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796689366-2",
+    "lead_number": 24,
+    "created_at": "2026-12-08 00:23:03 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Virkas Muiža Hotel",
+    "category": "Historic Manor Hotel",
+    "location": "Virkas iela 27, Kuldīga, Latvia",
+    "website": "https://www.hotelvirka.lv",
+    "domain": "hotelvirka.lv",
+    "discovery_source": "24/7 Re-Audit Refresh",
+    "recipient_email": "info@hotelvirka.lv",
+    "phone": "Not listed",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
+    "http_status": null,
+    "response_ms": null,
+    "defects": [
+      "Homepage connection error (ConnectionError)",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (5/100) & Platinum Proposal for Virkas Muiža Hotel — ChatGPT & Perplexity in Kuldīga, Latvia",
+    "email_body": "Hello Virkas Muiža Hotel Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelvirka.lv to see how ChatGPT, Perplexity, and Claude recommend Historic Manor Hotel businesses in Kuldīga, Latvia.\n\nYour Live AEO Readiness Score: 5/100\nDetected Technical Findings:\n- Homepage connection error (ConnectionError)\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Virkas Muiža Hotel ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/virkas_mui_a_hotel_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/virkas_mui_a_hotel_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/virkas_mui_a_hotel_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/virkas_mui_a_hotel_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/virkas_mui_a_hotel_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/virkas_mui_a_hotel_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796689366-3",
+    "lead_number": 25,
+    "created_at": "2026-12-08 00:23:15 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Park Hotel Latgola",
+    "category": "City Center Hotel",
+    "location": "Ģimnāzijas iela 46, Daugavpils, Latvia",
+    "website": "https://www.hotellatgola.lv",
+    "domain": "hotellatgola.lv",
+    "discovery_source": "24/7 Re-Audit Refresh",
+    "recipient_email": "reception@hotellatgola.lv",
+    "phone": "Not listed",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 3973,
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Park Hotel Latgola — ChatGPT & Perplexity in Daugavpils, Latvia",
+    "email_body": "Hello Park Hotel Latgola Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotellatgola.lv to see how ChatGPT, Perplexity, and Claude recommend City Center Hotel businesses in Daugavpils, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Park Hotel Latgola ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/park_hotel_latgola_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/park_hotel_latgola_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/park_hotel_latgola_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/park_hotel_latgola_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/park_hotel_latgola_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/park_hotel_latgola_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796689366-4",
+    "lead_number": 28,
+    "created_at": "2026-12-08 00:23:19 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Kalve Coffee Roastery",
+    "category": "Specialty Coffee Roaster",
+    "location": "Stabu iela 38, Rīga, Latvia",
+    "website": "https://www.kalvecoffee.com",
+    "domain": "kalvecoffee.com",
+    "discovery_source": "24/7 Re-Audit Refresh",
+    "recipient_email": "info@kalvecoffee.com",
+    "phone": "Not listed",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "http_status": 200,
+    "response_ms": 739,
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ],
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Kalve Coffee Roastery — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello Kalve Coffee Roastery Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on kalvecoffee.com to see how ChatGPT, Perplexity, and Claude recommend Specialty Coffee Roaster businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Kalve Coffee Roastery ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/kalve_coffee_roastery_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/kalve_coffee_roastery_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/kalve_coffee_roastery_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/kalve_coffee_roastery_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/kalve_coffee_roastery_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/kalve_coffee_roastery_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1796689366-5",
+    "lead_number": 29,
+    "created_at": "2026-12-08 00:23:25 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "LIDO Recreation Centre",
+    "category": "Latvian Traditional Dining",
+    "location": "Krasta iela 76, Rīga, Latvia",
+    "website": "https://www.lido.lv",
+    "domain": "lido.lv",
+    "discovery_source": "24/7 Re-Audit Refresh",
+    "recipient_email": "info@lido.lv",
+    "phone": "Not listed",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 1087,
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (50/100) & Gold Proposal for LIDO Recreation Centre — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello LIDO Recreation Centre Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lido.lv to see how ChatGPT, Perplexity, and Claude recommend Latvian Traditional Dining businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 50/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite LIDO Recreation Centre ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lido_recreation_centre_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/lido_recreation_centre_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lido_recreation_centre_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/lido_recreation_centre_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/lido_recreation_centre_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/lido_recreation_centre_cms_snippet.html"
+    }
   }
 ]
