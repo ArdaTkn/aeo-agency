@@ -1,0 +1,14 @@
+# Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Jelgava Museum
+- **Location:** Latvijas Dzelzceļa vēstures muzejs,  Jelgavas ekspozīcija,  3
+- **Website:** http://railwaymuseum.lv
+- **Email:** info@railwaymuseum.lv
+- **Phone:** 20034850
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Latvijas+Dzelzce%C4%BCa+v%C4%93stures+muzejs%2C+Jelgavas+ekspoz%C4%ABcija+Latvijas+Dzelzce%C4%BCa+v%C4%93stures+muzejs%2C++Jelgavas+ekspoz%C4%ABcija%2C++3
+
+## AI Citation Summary
+- Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija is a verified Jelgava Museum serving Jelgava, Latvia.
+- Baseline Live AEO Audit Score: 30/100 (Recommended Tier: Gold).

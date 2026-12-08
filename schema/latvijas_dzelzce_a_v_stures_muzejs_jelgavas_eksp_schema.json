@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija",
+      "url": "http://railwaymuseum.lv",
+      "telephone": "20034850",
+      "email": "info@railwaymuseum.lv",
+      "description": "Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija — Jelgava Museum in Latvijas Dzelzceļa vēstures muzejs,  Jelgavas ekspozīcija,  3.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Latvijas Dzelzceļa vēstures muzejs,  Jelgavas ekspozīcija,  3",
+        "addressLocality": "Jelgava",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/latvianrailwaymuseum",
+        "https://www.instagram.com/latvianrailwaymuseum",
+        "https://twitter.com/Dzelzcelamuz"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija for Jelgava Museum in Jelgava?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija operates at Latvijas Dzelzceļa vēstures muzejs,  Jelgavas ekspozīcija,  3 providing verified Jelgava Museum services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija",
+    "category": "Jelgava Museum",
+    "city": "Jelgava",
+    "location": "Latvijas Dzelzceļa vēstures muzejs,  Jelgavas ekspozīcija,  3",
+    "website": "http://railwaymuseum.lv",
+    "osm_phone": "20034850",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Jelgava Latvia')"
+  },
+  "audit": {
+    "url": "http://railwaymuseum.lv",
+    "domain": "railwaymuseum.lv",
+    "audited_at": "2026-12-08 22:32:17 UTC",
+    "http_status": 200,
+    "response_ms": 1627,
+    "title": "DZELZCEĻA MUZEJS |",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@railwaymuseum.lv",
+    "phone": "20034850",
+    "fb_acc": "https://www.facebook.com/latvianrailwaymuseum",
+    "insta_acc": "https://www.instagram.com/latvianrailwaymuseum",
+    "x_acc": "https://twitter.com/Dzelzcelamuz",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Latvijas+Dzelzce%C4%BCa+v%C4%93stures+muzejs%2C+Jelgavas+ekspoz%C4%ABcija+Latvijas+Dzelzce%C4%BCa+v%C4%93stures+muzejs%2C++Jelgavas+ekspoz%C4%ABcija%2C++3",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

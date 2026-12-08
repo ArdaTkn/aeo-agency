@@ -1,19 +1,19 @@
 {
   "status": "RUNNING_24X7",
-  "cycle_count": 15,
-  "last_heartbeat_utc": "2026-12-08 11:08:13 UTC",
-  "next_scheduled_run_utc": "2026-12-08 11:38:11 UTC",
+  "cycle_count": 16,
+  "last_heartbeat_utc": "2026-12-08 22:32:46 UTC",
+  "next_scheduled_run_utc": "2026-12-08 23:02:44 UTC",
   "schedule_cron": "*/30 * * * * (GitHub Actions 24/7 — 5 leads/cycle)",
   "last_email_date": "2026-12-08",
   "metrics": {
-    "total_leads_audited": 54,
+    "total_leads_audited": 56,
     "lead_target": 1000,
-    "pending_approvals": 75,
+    "pending_approvals": 80,
     "approved_dispatched": 0,
     "rejected_drafts": 0,
-    "average_aeo_score": 45.7,
+    "average_aeo_score": 45.5,
     "enrolled_clients": 1,
-    "dev_artifacts_built": 216
+    "dev_artifacts_built": 224
   },
   "agents": {
     "Agent 1": {
@@ -22,9 +22,9 @@
       "subteam": "Sales Team",
       "role": "AEO Lead Generator (1,000 Target)",
       "status": "Active (24/7)",
-      "doing": "Scanning all of Latvia (54/1000 leads)",
-      "done": "Audited 3 Pavāru Restorāns (30/100) & filled 17-col CRM",
-      "last_active": "2026-12-08 11:08:13 UTC"
+      "doing": "Scanning all of Latvia (56/1000 leads)",
+      "done": "Audited Barents Restaurant (30/100) & filled 17-col CRM",
+      "last_active": "2026-12-08 22:32:46 UTC"
     },
     "Agent 2": {
       "name": "Maya Lindqvist",
@@ -32,9 +32,9 @@
       "subteam": "Sales Team",
       "role": "AEO Lead Closer (Proposals & Onboarding)",
       "status": "Active (24/7)",
-      "doing": "Tracking 75 ready-to-send proposals",
+      "doing": "Tracking 80 ready-to-send proposals",
       "done": "Sent 0 approved proposals & onboarding links",
-      "last_active": "2026-12-08 11:08:13 UTC"
+      "last_active": "2026-12-08 22:32:46 UTC"
     },
     "Agent 3": {
       "name": "Elena Rostova",
@@ -44,7 +44,7 @@
       "status": "Active (24/7)",
       "doing": "Managing 1 enrolled client portal(s)",
       "done": "Processed 1 client asset/suggestion request(s)",
-      "last_active": "2026-12-08 11:08:13 UTC"
+      "last_active": "2026-12-08 22:32:46 UTC"
     },
     "Agent 4": {
       "name": "Marcus Vance",
@@ -54,7 +54,7 @@
       "status": "Active (24/7)",
       "doing": "Evaluating Silver -> Gold -> Platinum upgrade paths",
       "done": "Packaged 3-tier AEO retainer upgrade matrix",
-      "last_active": "2026-12-08 11:08:13 UTC"
+      "last_active": "2026-12-08 22:32:46 UTC"
     },
     "Agent 5": {
       "name": "David Chen",
@@ -63,8 +63,8 @@
       "role": "AEO Visibility & Content Strategist",
       "status": "Active (24/7)",
       "doing": "Mapping ChatGPT & Perplexity citation gaps",
-      "done": "Completed competitor AEO strategy for 3 Pavāru Restorāns",
-      "last_active": "2026-12-08 11:08:13 UTC"
+      "done": "Completed competitor AEO strategy for Barents Restaurant",
+      "last_active": "2026-12-08 22:32:46 UTC"
     },
     "Agent 6": {
       "name": "Chloe Martin",
@@ -73,8 +73,8 @@
       "role": "Creative Director & AEO Copywriter",
       "status": "Active (24/7)",
       "doing": "Drafting high-citation FAQ & /llms.txt copy",
-      "done": "Wrote /llms.txt & outreach proposal for 3 Pavāru Restorāns",
-      "last_active": "2026-12-08 11:08:13 UTC"
+      "done": "Wrote /llms.txt & outreach proposal for Barents Restaurant",
+      "last_active": "2026-12-08 22:32:46 UTC"
     },
     "Agent 7": {
       "name": "Alex Rivera",
@@ -84,7 +84,7 @@
       "status": "Active (24/7)",
       "doing": "Generating Schema.org JSON-LD & visual audit cards",
       "done": "Delivered JSON-LD, robots.txt patch & CMS snippet",
-      "last_active": "2026-12-08 11:08:13 UTC"
+      "last_active": "2026-12-08 22:32:46 UTC"
     },
     "Agent 8": {
       "name": "Sarah Jenkins",
@@ -93,8 +93,8 @@
       "role": "Project Manager (Chief of Staff)",
       "status": "Active (24/7)",
       "doing": "Auditing all 7 agents & 24/7 ledger sync",
-      "done": "Completed Cycle #15 & executive brief",
-      "last_active": "2026-12-08 11:08:13 UTC"
+      "done": "Completed Cycle #16 & executive brief",
+      "last_active": "2026-12-08 22:32:46 UTC"
     }
   }
 }

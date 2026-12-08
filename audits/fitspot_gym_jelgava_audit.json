@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "FitSpot Gym Jelgava",
+    "category": "Jelgava Gym",
+    "city": "Jelgava",
+    "location": "FitSpot Gym Jelgava,  40A,  Krišjāņa Barona iela",
+    "website": "https://www.fitspotgym.lv/",
+    "osm_phone": "+37167630992",
+    "discovery_source": "OpenStreetMap Nominatim ('gym Jelgava Latvia')"
+  },
+  "audit": {
+    "url": "https://www.fitspotgym.lv/",
+    "domain": "fitspotgym.lv",
+    "audited_at": "2026-12-08 22:32:11 UTC",
+    "http_status": 200,
+    "response_ms": 1823,
+    "title": "Galvenā - Fit Spot Grupa",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@fitspotgym.lv",
+    "phone": "+37167630992",
+    "fb_acc": "https://www.facebook.com/FitSpotgymLV",
+    "insta_acc": "https://www.instagram.com/fitspot_gymlv",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=FitSpot+Gym+Jelgava+FitSpot+Gym+Jelgava%2C++40A%2C++Kri%C5%A1j%C4%81%C5%86a+Barona+iela",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

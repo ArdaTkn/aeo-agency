@@ -999,7 +999,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/park_hotel_latgola_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/park_hotel_latgola_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/park_hotel_latgola_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 26,
@@ -1107,10 +1108,10 @@
     "defects": [
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1796728051-2",
+    "draft_id": "DRF-1796769121-3",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Kalve Coffee Roastery — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Kalve Coffee Roastery Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on kalvecoffee.com to see how ChatGPT, Perplexity, and Claude recommend Specialty Coffee Roaster businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Kalve Coffee Roastery ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-08 11:07:50 UTC",
+    "discovered_at": "2026-12-08 22:32:27 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/kalve_coffee_roastery_robots_patch.txt",
@@ -1146,10 +1147,10 @@
       "Missing Schema.org JSON-LD microdata in HTML",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1796728051-3",
+    "draft_id": "DRF-1796769121-4",
     "email_subject": "AEO Audit (50/100) & Gold Proposal for LIDO Recreation Centre — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello LIDO Recreation Centre Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lido.lv to see how ChatGPT, Perplexity, and Claude recommend Latvian Traditional Dining businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 50/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite LIDO Recreation Centre ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-08 11:07:55 UTC",
+    "discovered_at": "2026-12-08 22:32:33 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lido_recreation_centre_robots_patch.txt",
@@ -1187,10 +1188,10 @@
       "Missing /llms.txt machine-readable knowledge file",
       "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
     ],
-    "draft_id": "DRF-1796728051-4",
+    "draft_id": "DRF-1796769121-5",
     "email_subject": "AEO Audit (30/100) & Gold Proposal for Barents Restaurant — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Barents Restaurant Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on barents.lv to see how ChatGPT, Perplexity, and Claude recommend Fine Dining & Seafood businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n- No robots.txt explicit Allow directive for GPTBot/PerplexityBot\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Barents Restaurant ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-08 11:08:00 UTC",
+    "discovered_at": "2026-12-08 22:32:39 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/barents_restaurant_robots_patch.txt",
@@ -1238,7 +1239,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/3_pav_ru_restor_ns_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/3_pav_ru_restor_ns_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/3_pav_ru_restor_ns_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 32,
@@ -2157,5 +2159,84 @@
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/jelgava_cms_snippet.html"
     },
     "ready_to_send": "Pending Review"
+  },
+  {
+    "number": 55,
+    "name": "FitSpot Gym Jelgava",
+    "email": "info@fitspotgym.lv",
+    "website": "https://www.fitspotgym.lv/",
+    "phone": "+37167630992",
+    "fb acc": "https://www.facebook.com/FitSpotgymLV",
+    "insta acc": "https://www.instagram.com/fitspot_gymlv",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=FitSpot+Gym+Jelgava+FitSpot+Gym+Jelgava%2C++40A%2C++Kri%C5%A1j%C4%81%C5%86a+Barona+iela",
+    "Remark": "Jelgava Gym | FitSpot Gym Jelgava,  40A,  Krišjāņa Barona iela",
+    "AEO Score & Extra Info": "AEO Score: 50/100 | Pkg: Gold | Top Gap: Missing Schema.org JSON-LD microdata in HTML",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/fitspot_gym_jelgava_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/fitspot_gym_jelgava_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "fitspotgym.lv",
+    "category": "Jelgava Gym",
+    "location": "FitSpot Gym Jelgava,  40A,  Krišjāņa Barona iela",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796769121-1",
+    "email_subject": "AEO Audit (50/100) & Gold Proposal for FitSpot Gym Jelgava — ChatGPT & Perplexity in Jelgava, Latvia",
+    "email_body": "Hello FitSpot Gym Jelgava Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on fitspotgym.lv to see how ChatGPT, Perplexity, and Claude recommend Jelgava Gym businesses in Jelgava, Latvia.\n\nYour Live AEO Readiness Score: 50/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite FitSpot Gym Jelgava ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-08 22:32:14 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('gym Jelgava Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/fitspot_gym_jelgava_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/fitspot_gym_jelgava_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/fitspot_gym_jelgava_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/fitspot_gym_jelgava_cms_snippet.html"
+    }
+  },
+  {
+    "number": 56,
+    "name": "Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija",
+    "email": "info@railwaymuseum.lv",
+    "website": "http://railwaymuseum.lv",
+    "phone": "20034850",
+    "fb acc": "https://www.facebook.com/latvianrailwaymuseum",
+    "insta acc": "https://www.instagram.com/latvianrailwaymuseum",
+    "x acc": "https://twitter.com/Dzelzcelamuz",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Latvijas+Dzelzce%C4%BCa+v%C4%93stures+muzejs%2C+Jelgavas+ekspoz%C4%ABcija+Latvijas+Dzelzce%C4%BCa+v%C4%93stures+muzejs%2C++Jelgavas+ekspoz%C4%ABcija%2C++3",
+    "Remark": "Jelgava Museum | Latvijas Dzelzceļa vēstures muzejs,  Jelgavas ekspozīcija,  3",
+    "AEO Score & Extra Info": "AEO Score: 30/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/latvijas_dzelzce_a_v_stures_muzejs_jelgavas_eksp_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/latvijas_dzelzce_a_v_stures_muzejs_jelgavas_eksp_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "railwaymuseum.lv",
+    "category": "Jelgava Museum",
+    "location": "Latvijas Dzelzceļa vēstures muzejs,  Jelgavas ekspozīcija,  3",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1796769121-2",
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija — ChatGPT & Perplexity in Jelgava, Latvia",
+    "email_body": "Hello Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on railwaymuseum.lv to see how ChatGPT, Perplexity, and Claude recommend Jelgava Museum businesses in Jelgava, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-08 22:32:22 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Jelgava Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/latvijas_dzelzce_a_v_stures_muzejs_jelgavas_eksp_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/latvijas_dzelzce_a_v_stures_muzejs_jelgavas_eksp_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/latvijas_dzelzce_a_v_stures_muzejs_jelgavas_eksp_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/latvijas_dzelzce_a_v_stures_muzejs_jelgavas_eksp_cms_snippet.html"
+    }
   }
 ]
