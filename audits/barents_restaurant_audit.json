@@ -6,14 +6,14 @@
     "location": "Smilšu iela 3, Rīga, Latvia",
     "website": "https://www.barents.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.barents.lv",
     "domain": "barents.lv",
-    "audited_at": "2026-12-05 04:37:52 UTC",
+    "audited_at": "2026-12-08 11:07:58 UTC",
     "http_status": 200,
-    "response_ms": 1044,
+    "response_ms": 756,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,

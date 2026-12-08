@@ -6,14 +6,14 @@
     "location": "Torņa iela 4, Rīga, Latvia",
     "website": "https://www.3pavari.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.3pavari.lv",
     "domain": "3pavari.lv",
-    "audited_at": "2026-12-05 13:59:30 UTC",
+    "audited_at": "2026-12-08 11:08:03 UTC",
     "http_status": 200,
-    "response_ms": 1238,
+    "response_ms": 1106,
     "title": "www.3pavari.lv - 3 pavāru restorāns &quot;Tam labam būs augt&quot;",
     "has_meta_description": false,
     "has_json_ld": false,
