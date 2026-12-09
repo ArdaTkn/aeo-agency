@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.madaracosmetics.com  
-**Audit Date:** 2026-12-05 13:59:36 UTC  
+**Audit Date:** 2026-12-09 07:28:02 UTC  
 **Live AEO Readiness Score:** **75 / 100**  
 **Recommended Package:** **Silver AEO Plan (€1290/month)**
 

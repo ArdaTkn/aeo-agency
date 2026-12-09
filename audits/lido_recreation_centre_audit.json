@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.lido.lv",
     "domain": "lido.lv",
-    "audited_at": "2026-12-08 22:32:30 UTC",
+    "audited_at": "2026-12-09 07:27:45 UTC",
     "http_status": 200,
-    "response_ms": 1245,
+    "response_ms": 1071,
     "title": "LIDO",
     "has_meta_description": true,
     "has_json_ld": false,

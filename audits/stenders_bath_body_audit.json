@@ -6,14 +6,14 @@
     "location": "Mūkusalas iela 63, Rīga, Latvia",
     "website": "https://www.stenders-cosmetics.com",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.stenders-cosmetics.com",
     "domain": "stenders-cosmetics.com",
-    "audited_at": "2026-12-05 13:59:41 UTC",
+    "audited_at": "2026-12-09 07:28:06 UTC",
     "http_status": 200,
-    "response_ms": 701,
+    "response_ms": 633,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,
