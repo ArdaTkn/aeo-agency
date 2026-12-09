@@ -6,14 +6,14 @@
     "location": "Jēkaba iela 24, Rīga, Latvia",
     "website": "https://www.pullmanriga.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.pullmanriga.lv",
     "domain": "pullmanriga.lv",
-    "audited_at": "2026-12-05 13:59:45 UTC",
+    "audited_at": "2026-12-09 22:42:37 UTC",
     "http_status": 200,
-    "response_ms": 1230,
+    "response_ms": 1359,
     "title": "Hotel in Riga - Pullman Riga Old Town Hotel - ALL - ALL",
     "has_meta_description": true,
     "has_json_ld": true,
