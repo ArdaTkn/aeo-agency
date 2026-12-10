@@ -6,14 +6,14 @@
     "location": "Elizabetes iela 83/85, Rīga, Latvia",
     "website": "https://www.hotelbergs.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.hotelbergs.lv",
     "domain": "hotelbergs.lv",
-    "audited_at": "2026-12-05 13:59:52 UTC",
+    "audited_at": "2026-12-10 11:02:54 UTC",
     "http_status": 200,
-    "response_ms": 3233,
+    "response_ms": 2452,
     "title": "Four-star hotel in Riga center | Hotel Bergs",
     "has_meta_description": true,
     "has_json_ld": true,

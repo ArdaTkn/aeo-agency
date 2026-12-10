@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.3pavari.lv",
     "domain": "3pavari.lv",
-    "audited_at": "2026-12-09 22:42:23 UTC",
+    "audited_at": "2026-12-10 11:02:31 UTC",
     "http_status": 200,
-    "response_ms": 601,
+    "response_ms": 922,
     "title": "www.3pavari.lv - 3 pavāru restorāns &quot;Tam labam būs augt&quot;",
     "has_meta_description": false,
     "has_json_ld": false,
