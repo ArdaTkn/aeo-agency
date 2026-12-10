@@ -5,8 +5,9 @@
   "agency_type": "Answer Engine Optimization (AEO)",
   "operation_mode": "24/7 Autonomous Cloud Execution + Dual-Portal (Admin Boss + Client Dashboard)",
   "lead_crm_schema": "Book1.xlsx (17 columns, 1,000-lead target)",
+  "team_members": ["Arda Tekin", "Aybars Altınyay", "Ilkin Ege Kesen"],
   "installed_at": "2026-10-29T10:00:00Z",
-  "updated_at": "2026-12-03T12:25:00Z",
+  "updated_at": "2026-12-10T10:21:00Z",
   "installed_employees": [
     {
       "id": "emp_01",
@@ -15,7 +16,7 @@
       "department": "Sales Team",
       "role": "AEO Lead Generator (Target: 1,000 Leads)",
       "status": "active_24x7",
-      "capabilities": ["nominatim_riga_discovery", "social_and_contact_scraping", "live_http_aeo_audit", "book1_17col_crm"]
+      "capabilities": ["nominatim_latvia_discovery_216_queries", "social_and_contact_scraping", "live_http_aeo_audit", "book1_17col_crm"]
     },
     {
       "id": "emp_02",
@@ -87,6 +88,7 @@
       "enabled": true,
       "workflow_file": ".github/workflows/autonomous_agency_24x7.yml",
       "cron": "*/30 * * * *",
+      "leads_per_cycle": 5,
       "entrypoint": "autonomous_daemon.py"
     },
     "google_sheet_ledger": {

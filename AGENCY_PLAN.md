@@ -1,11 +1,13 @@
 # Step 2: Comprehensive Agency Plan (8-Employee AEO Agency + Dual Portal)
 
+**Team Members:** Arda Tekin · Aybars Altınyay · Ilkin Ege Kesen
+
 ---
 
 ## 1. Agency Overview & Dual-Portal Operating Model
 * **Agency Name:** AEO Vanguard Agency
 * **Agency Type:** Answer Engine Optimization (AEO)
-* **24/7 Cloud Execution:** `autonomous_daemon.py` runs autonomously every 30 minutes via GitHub Actions (`*/30 * * * *`), discovering Riga businesses, extracting contact/social CRM signals into the 17-column `Book1.xlsx` schema, running live HTTP AEO audits, and routing proposals for Boss approval.
+* **24/7 Cloud Execution:** `autonomous_daemon.py` runs autonomously every 30 minutes via GitHub Actions (`*/30 * * * *`, 5 new leads per cycle across 12 Latvian cities × 18 categories = 216 queries), discovering businesses across all of Latvia, extracting contact/social CRM signals into the 17-column `Book1.xlsx` schema, running live HTTP AEO audits, and routing proposals for Boss approval.
 * **Dual-Portal Dashboard:**
   * **Admin / Boss Portal:** Live 8-agent Doing/Done tracker, 1,000-Lead 17-column CRM (`Book1.xlsx` + `.xlsx` export), Proposals Queue (`View / Edit / Send`), Client Requests monitor, and AI Advisor chat.
   * **Client Portal:** Welcome & Profile Setup, Enrolled Package (`Silver` / `Gold` / `Platinum`), Live AEO Deliverables Dashboard (JSON-LD schemas, `/llms.txt` & FAQ content, AI citations, Share of Model %), and Raw Graphic / Text Suggestion Uploader.
@@ -15,8 +17,8 @@
 ## 2. Detailed 8-Employee Specifications (Sales 2 · Dev/Client/Strategy/Creative 5 · PM 1)
 
 ### Agent 1: Jordan Hayes — Sales: AEO Lead Generator (Target: 1,000 Leads)
-* **Responsibilities:** Discovers Riga businesses via OpenStreetMap Nominatim & commercial directories, extracts email/phone/FB/IG/X/Reddit/Google Maps, performs live HTTP AEO audits (`JSON-LD`, `/llms.txt`, `robots.txt`), scores 0–100, and fills the 17-column `Book1.xlsx` CRM.
-* **Inputs:** Rotating Riga queries, live website HTML, existing `data/leads.json`.
+* **Responsibilities:** Discovers businesses across all of Latvia (12 cities × 18 categories) via OpenStreetMap Nominatim & verified commercial directories, extracts email/phone/FB/IG/X/Reddit/Google Maps, performs live HTTP AEO audits (`JSON-LD`, `/llms.txt`, `robots.txt`), scores 0–100, and fills the 17-column `Book1.xlsx` CRM.
+* **Inputs:** Rotating 216-query Latvia matrix, live website HTML, existing `data/leads.json`.
 * **Outputs:** 17-column CRM entries, `audits/<slug>_audit.json`, draft queue items (`Pending Review`).
 * **Tools:** OpenStreetMap Nominatim API, Python `requests`, Regex/HTML extractors, Google Sheets.
 * **KPIs:** Progress toward 1,000 leads, live audit accuracy, contact/social extraction coverage.

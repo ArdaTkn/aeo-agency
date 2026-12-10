@@ -5,11 +5,13 @@ An autonomous **Answer Engine Optimization (AEO)** agency featuring a **Museweb-
 ---
 
 ## 🔗 Live Links & Dual-Portal Credentials
+* **Team Members:** Arda Tekin · Aybars Altınyay · Ilkin Ege Kesen
 * **Live Hosted Platform:** [aeo-agency-6uqkgtbaouezkakkartyzy.streamlit.app](https://aeo-agency-6uqkgtbaouezkakkartyzy.streamlit.app)
   * **👑 Admin / Boss Portal:** `boss` / `aeo2026` *(or Lecturer: `lecturer` / `gradeA`)*
   * **🏢 Client Portal:** `client` / `client2026` *(or `neiburgs` / `gold2026`)*
 * **Live Google Sheet Ledger:** [AEO Agency Ledger](https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing)
 * **24/7 Cron Workflow:** [`.github/workflows/autonomous_agency_24x7.yml`](.github/workflows/autonomous_agency_24x7.yml)
+* **Executive Blueprint:** [`AEO_AGENCY_BLUEPRINT.md`](AEO_AGENCY_BLUEPRINT.md)
 * **Detailed 8-Role Plan & Diagram:** [`AGENCY_PLAN.md`](AGENCY_PLAN.md)
 * **Step 0 Approved Proposal:** [`STEP0_AGENCY_PROPOSAL.md`](STEP0_AGENCY_PROPOSAL.md)
 
@@ -19,7 +21,7 @@ An autonomous **Answer Engine Optimization (AEO)** agency featuring a **Museweb-
 
 | Agent | Name | Department | Role & Responsibility |
 |---|---|---|---|
-| **Agent 1** | **Jordan Hayes** | Sales Team | **AEO Lead Generator (1,000 Target):** 24/7 Riga discovery, extracts email/phone/FB/IG/X/Reddit/Google Maps, live HTTP AEO audit & 17-column CRM. |
+| **Agent 1** | **Jordan Hayes** | Sales Team | **AEO Lead Generator (1,000 Target):** 24/7 discovery across all of Latvia (12 cities × 18 categories = 216 queries, 5 leads/cycle), extracts email/phone/FB/IG/X/Reddit/Google Maps, live HTTP AEO audit & 17-column CRM. |
 | **Agent 2** | **Maya Lindqvist** | Sales Team | **AEO Lead Closer:** Prepares Silver/Gold/Platinum proposals (`View / Edit / Send`), tracks `response` & `onboarding`. |
 | **Agent 3** | **Elena Rostova** | Client & Growth | **Account Manager / Account Director:** Client Portal bridge; manages onboarding profiles, expectations & uploaded raw assets/suggestions. |
 | **Agent 4** | **Marcus Vance** | Client & Growth | **Business Development Manager:** Manages Silver ➔ Gold ➔ Platinum upgrades and account expansion. |
@@ -51,6 +53,6 @@ git clone https://github.com/ArdaTkn/aeo-agency.git
 cd aeo-agency
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python3 autonomous_daemon.py --leads 1
+python3 autonomous_daemon.py --leads 5
 streamlit run app.py
 ```
