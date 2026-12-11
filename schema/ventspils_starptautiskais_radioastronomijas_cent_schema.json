@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Ventspils Starptautiskais Radioastronomijas Centrs",
+      "url": "https://en.venta.lv/virac",
+      "telephone": "+37129230818",
+      "email": "virac@venta.lv",
+      "description": "Ventspils Starptautiskais Radioastronomijas Centrs — Ventspils Museum in Ventspils Starptautiskais Radioastronomijas Centrs,  Radara ceļš,  Ances pagasts.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Ventspils Starptautiskais Radioastronomijas Centrs,  Radara ceļš,  Ances pagasts",
+        "addressLocality": "Ventspils",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Ventspils Starptautiskais Radioastronomijas Centrs for Ventspils Museum in Ventspils?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ventspils Starptautiskais Radioastronomijas Centrs operates at Ventspils Starptautiskais Radioastronomijas Centrs,  Radara ceļš,  Ances pagasts providing verified Ventspils Museum services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}
