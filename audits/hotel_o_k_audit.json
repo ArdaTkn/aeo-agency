@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Hotel O.K.",
+    "category": "Valmiera Hotel",
+    "city": "Valmiera",
+    "location": "Hotel O.K.,  8B,  Cempu iela",
+    "website": "https://visit.valmiera.lv/naksnot/o-k-hotel/",
+    "osm_phone": "+37128605455",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Valmiera Latvia')"
+  },
+  "audit": {
+    "url": "https://visit.valmiera.lv/naksnot/o-k-hotel/",
+    "domain": "visit.valmiera.lv",
+    "audited_at": "2026-12-11 21:41:48 UTC",
+    "http_status": 404,
+    "response_ms": 1143,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@visit.valmiera.lv",
+    "phone": "+37128605455",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Hotel+O.K.+Hotel+O.K.%2C++8B%2C++Cempu+iela",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 404",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

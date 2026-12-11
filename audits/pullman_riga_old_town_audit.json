@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.pullmanriga.lv",
     "domain": "pullmanriga.lv",
-    "audited_at": "2026-12-11 04:35:25 UTC",
+    "audited_at": "2026-12-11 21:41:58 UTC",
     "http_status": 200,
-    "response_ms": 1117,
+    "response_ms": 919,
     "title": "Hotel in Riga - Pullman Riga Old Town Hotel - ALL - ALL",
     "has_meta_description": true,
     "has_json_ld": true,

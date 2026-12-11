@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Hotel O.K.",
+      "url": "https://visit.valmiera.lv/naksnot/o-k-hotel/",
+      "telephone": "+37128605455",
+      "email": "info@visit.valmiera.lv",
+      "description": "Hotel O.K. — Valmiera Hotel in Hotel O.K.,  8B,  Cempu iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Hotel O.K.,  8B,  Cempu iela",
+        "addressLocality": "Valmiera",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Hotel O.K. for Valmiera Hotel in Valmiera?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hotel O.K. operates at Hotel O.K.,  8B,  Cempu iela providing verified Valmiera Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

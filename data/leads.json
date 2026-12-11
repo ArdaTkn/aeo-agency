@@ -1281,7 +1281,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/m_dara_organic_skincare_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/m_dara_organic_skincare_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/m_dara_organic_skincare_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 33,
@@ -1311,10 +1312,10 @@
       "Missing Schema.org JSON-LD microdata in HTML",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1796963697-3",
+    "draft_id": "DRF-1797025290-4",
     "email_subject": "AEO Audit (30/100) & Gold Proposal for STENDERS Bath & Body — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello STENDERS Bath & Body Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on stenders-cosmetics.com to see how ChatGPT, Perplexity, and Claude recommend Natural Cosmetics Retail businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite STENDERS Bath & Body ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-11 04:35:22 UTC",
+    "discovered_at": "2026-12-11 21:41:55 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/stenders_bath_body_robots_patch.txt",
@@ -1350,10 +1351,10 @@
       "Missing /llms.txt machine-readable knowledge file",
       "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
     ],
-    "draft_id": "DRF-1796963697-4",
+    "draft_id": "DRF-1797025290-5",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Pullman Riga Old Town — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Pullman Riga Old Town Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on pullmanriga.lv to see how ChatGPT, Perplexity, and Claude recommend Business & Lifestyle Hotel businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n- No robots.txt explicit Allow directive for GPTBot/PerplexityBot\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Pullman Riga Old Town ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-11 04:35:28 UTC",
+    "discovered_at": "2026-12-11 21:42:00 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/pullman_riga_old_town_robots_patch.txt",
@@ -1398,7 +1399,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_bergs_suites_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_bergs_suites_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_bergs_suites_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 36,
@@ -2277,6 +2279,126 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/ventspils_starptautiskais_radioastronomijas_cent_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/ventspils_starptautiskais_radioastronomijas_cent_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/ventspils_starptautiskais_radioastronomijas_cent_cms_snippet.html"
+    },
+    "ready_to_send": "Pending Review"
+  },
+  {
+    "number": 58,
+    "name": "Sports Hotel",
+    "email": "info@sportshotel.lv",
+    "website": "https://sportshotel.lv/",
+    "phone": "+371 25464433",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Sports+Hotel+Sports+Hotel%2C++15%2C++Vaidavas+iela",
+    "Remark": "Valmiera Hotel | Sports Hotel,  15,  Vaidavas iela",
+    "AEO Score & Extra Info": "AEO Score: 30/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/sports_hotel_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/sports_hotel_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "sportshotel.lv",
+    "category": "Valmiera Hotel",
+    "location": "Sports Hotel,  15,  Vaidavas iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1797025290-1",
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Sports Hotel — ChatGPT & Perplexity in Valmiera, Latvia",
+    "email_body": "Hello Sports Hotel Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on sportshotel.lv to see how ChatGPT, Perplexity, and Claude recommend Valmiera Hotel businesses in Valmiera, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Sports Hotel ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-11 21:41:41 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Valmiera Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/sports_hotel_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/sports_hotel_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/sports_hotel_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/sports_hotel_cms_snippet.html"
+    }
+  },
+  {
+    "number": 59,
+    "name": "Stadium Hotel",
+    "email": "info@janadalinastadions.lv",
+    "website": "https://janadalinastadions.lv",
+    "phone": "+37129905878",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Stadium+Hotel+Stadium+Hotel%2C++2%2C++J%C4%81%C5%86a+Dali%C5%86a+iela",
+    "Remark": "Valmiera Hotel | Stadium Hotel,  2,  Jāņa Daliņa iela",
+    "AEO Score & Extra Info": "AEO Score: 30/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/stadium_hotel_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/stadium_hotel_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "janadalinastadions.lv",
+    "category": "Valmiera Hotel",
+    "location": "Stadium Hotel,  2,  Jāņa Daliņa iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1797025290-2",
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Stadium Hotel — ChatGPT & Perplexity in Valmiera, Latvia",
+    "email_body": "Hello Stadium Hotel Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on janadalinastadions.lv to see how ChatGPT, Perplexity, and Claude recommend Valmiera Hotel businesses in Valmiera, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Stadium Hotel ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-11 21:41:45 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Valmiera Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/stadium_hotel_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/stadium_hotel_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/stadium_hotel_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/stadium_hotel_cms_snippet.html"
+    }
+  },
+  {
+    "number": 60,
+    "name": "Hotel O.K.",
+    "email": "info@visit.valmiera.lv",
+    "website": "https://visit.valmiera.lv/naksnot/o-k-hotel/",
+    "phone": "+37128605455",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Hotel+O.K.+Hotel+O.K.%2C++8B%2C++Cempu+iela",
+    "Remark": "Valmiera Hotel | Hotel O.K.,  8B,  Cempu iela",
+    "AEO Score & Extra Info": "AEO Score: 10/100 | Pkg: Platinum | Top Gap: Homepage returned HTTP 404",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_o_k_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_o_k_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "visit.valmiera.lv",
+    "category": "Valmiera Hotel",
+    "location": "Hotel O.K.,  8B,  Cempu iela",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 404",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1797025290-3",
+    "email_subject": "AEO Audit (10/100) & Platinum Proposal for Hotel O.K. — ChatGPT & Perplexity in Valmiera, Latvia",
+    "email_body": "Hello Hotel O.K. Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on visit.valmiera.lv to see how ChatGPT, Perplexity, and Claude recommend Valmiera Hotel businesses in Valmiera, Latvia.\n\nYour Live AEO Readiness Score: 10/100\nDetected Technical Findings:\n- Homepage returned HTTP 404\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel O.K. ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-11 21:41:51 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Valmiera Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_o_k_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_o_k_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_o_k_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_o_k_cms_snippet.html"
     }
   }
 ]

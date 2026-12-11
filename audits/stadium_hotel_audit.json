@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Stadium Hotel",
+    "category": "Valmiera Hotel",
+    "city": "Valmiera",
+    "location": "Stadium Hotel,  2,  Jāņa Daliņa iela",
+    "website": "https://janadalinastadions.lv",
+    "osm_phone": "+37129905878",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Valmiera Latvia')"
+  },
+  "audit": {
+    "url": "https://janadalinastadions.lv",
+    "domain": "janadalinastadions.lv",
+    "audited_at": "2026-12-11 21:41:44 UTC",
+    "http_status": 200,
+    "response_ms": 547,
+    "title": "One moment, please...",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@janadalinastadions.lv",
+    "phone": "+37129905878",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Stadium+Hotel+Stadium+Hotel%2C++2%2C++J%C4%81%C5%86a+Dali%C5%86a+iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

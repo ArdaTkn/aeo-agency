@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Sports Hotel",
+    "category": "Valmiera Hotel",
+    "city": "Valmiera",
+    "location": "Sports Hotel,  15,  Vaidavas iela",
+    "website": "https://sportshotel.lv/",
+    "osm_phone": "+371 25464433",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Valmiera Latvia')"
+  },
+  "audit": {
+    "url": "https://sportshotel.lv/",
+    "domain": "sportshotel.lv",
+    "audited_at": "2026-12-11 21:41:40 UTC",
+    "http_status": 200,
+    "response_ms": 479,
+    "title": "One moment, please...",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@sportshotel.lv",
+    "phone": "+371 25464433",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Sports+Hotel+Sports+Hotel%2C++15%2C++Vaidavas+iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Sports Hotel",
+      "url": "https://sportshotel.lv/",
+      "telephone": "+371 25464433",
+      "email": "info@sportshotel.lv",
+      "description": "Sports Hotel — Valmiera Hotel in Sports Hotel,  15,  Vaidavas iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sports Hotel,  15,  Vaidavas iela",
+        "addressLocality": "Valmiera",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Sports Hotel for Valmiera Hotel in Valmiera?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sports Hotel operates at Sports Hotel,  15,  Vaidavas iela providing verified Valmiera Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}
