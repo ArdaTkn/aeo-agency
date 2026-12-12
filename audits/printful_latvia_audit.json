@@ -6,14 +6,14 @@
     "location": "Raiņa bulvāris 25, Rīga, Latvia",
     "website": "https://www.printful.com",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.printful.com",
     "domain": "printful.com",
-    "audited_at": "2026-12-05 21:51:14 UTC",
+    "audited_at": "2026-12-12 11:43:04 UTC",
     "http_status": 200,
-    "response_ms": 383,
+    "response_ms": 611,
     "title": "Printful: Custom Print On Demand &amp; Dropshipping",
     "has_meta_description": true,
     "has_json_ld": false,

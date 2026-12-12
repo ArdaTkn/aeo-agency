@@ -6,14 +6,14 @@
     "location": "Rīga, Latvia",
     "website": "https://www.giraffe360.com",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.giraffe360.com",
     "domain": "giraffe360.com",
-    "audited_at": "2026-12-05 21:51:18 UTC",
+    "audited_at": "2026-12-12 11:43:08 UTC",
     "http_status": 200,
-    "response_ms": 309,
+    "response_ms": 364,
     "title": "Home | Giraffe360",
     "has_meta_description": true,
     "has_json_ld": true,

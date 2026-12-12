@@ -6,14 +6,14 @@
     "location": "Rīga, Latvia",
     "website": "https://www.lokalise.com",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.lokalise.com",
     "domain": "lokalise.com",
-    "audited_at": "2026-12-05 21:51:11 UTC",
+    "audited_at": "2026-12-12 11:42:59 UTC",
     "http_status": 200,
-    "response_ms": 418,
+    "response_ms": 559,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,
