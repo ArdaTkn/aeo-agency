@@ -6,14 +6,14 @@
     "location": "Skanstes iela 50, Rīga, Latvia",
     "website": "https://www.mintos.com",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.mintos.com",
     "domain": "mintos.com",
-    "audited_at": "2026-12-06 02:57:30 UTC",
+    "audited_at": "2026-12-13 03:54:11 UTC",
     "http_status": 200,
-    "response_ms": 555,
+    "response_ms": 243,
     "title": "Mintos | Invest in Loans, Bonds, ETFs, Real Estate &amp; More",
     "has_meta_description": true,
     "has_json_ld": true,
