@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.printful.com",
     "domain": "printful.com",
-    "audited_at": "2026-12-13 03:54:05 UTC",
+    "audited_at": "2026-12-13 18:49:59 UTC",
     "http_status": 200,
-    "response_ms": 340,
+    "response_ms": 670,
     "title": "Printful: Custom Print On Demand &amp; Dropshipping",
     "has_meta_description": true,
     "has_json_ld": false,

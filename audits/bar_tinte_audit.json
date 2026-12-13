@@ -1,0 +1,42 @@
+{
+  "business": {
+    "name": "Bar Tinte",
+    "category": "Valmiera Bar",
+    "city": "Valmiera",
+    "location": "Bar Tinte,  4,  Tērbatas iela",
+    "website": "https://barstinte.lv",
+    "osm_phone": "+371 26602033",
+    "discovery_source": "OpenStreetMap Nominatim ('bar Valmiera Latvia')"
+  },
+  "audit": {
+    "url": "https://barstinte.lv",
+    "domain": "barstinte.lv",
+    "audited_at": "2026-12-13 18:49:42 UTC",
+    "http_status": 200,
+    "response_ms": 4604,
+    "title": "Bārs Tinte",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [
+      "gptbot",
+      "claudebot"
+    ],
+    "discovered_email": "info@barstinte.lv",
+    "phone": "+371 26602033",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Bar+Tinte+Bar+Tinte%2C++4%2C++T%C4%93rbatas+iela",
+    "aeo_score": 20,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file",
+      "robots.txt blocks AI crawlers: gptbot, claudebot"
+    ]
+  }
+}

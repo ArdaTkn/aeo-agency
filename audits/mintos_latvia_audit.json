@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.mintos.com",
     "domain": "mintos.com",
-    "audited_at": "2026-12-13 03:54:11 UTC",
+    "audited_at": "2026-12-13 18:50:06 UTC",
     "http_status": 200,
-    "response_ms": 243,
+    "response_ms": 427,
     "title": "Mintos | Invest in Loans, Bonds, ETFs, Real Estate &amp; More",
     "has_meta_description": true,
     "has_json_ld": true,
