@@ -6,14 +6,14 @@
     "location": "Bulduru prospekts 64/68, Jūrmala, Latvia",
     "website": "https://lielupe.semarahhotels.com",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://lielupe.semarahhotels.com",
     "domain": "lielupe.semarahhotels.com",
-    "audited_at": "2026-12-06 02:57:40 UTC",
+    "audited_at": "2026-12-14 08:30:03 UTC",
     "http_status": 200,
-    "response_ms": 102,
+    "response_ms": 992,
     "title": "Viesnīca LIELUPE by Semarah hotels - SPA atpūta Jūrmalā",
     "has_meta_description": true,
     "has_json_ld": true,

@@ -6,14 +6,14 @@
     "location": "Kokneses prospekts 18A, Rīga, Latvia",
     "website": "https://www.lazermedicinasklinika.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.lazermedicinasklinika.lv",
     "domain": "lazermedicinasklinika.lv",
-    "audited_at": "2026-12-06 02:57:34 UTC",
+    "audited_at": "2026-12-14 08:29:57 UTC",
     "http_status": 200,
-    "response_ms": 1422,
+    "response_ms": 1555,
     "title": "Zinātnē un pieredzē balstīta ārstēšana - Dr. Mauriņa klīnika",
     "has_meta_description": true,
     "has_json_ld": true,
