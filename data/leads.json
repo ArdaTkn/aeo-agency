@@ -1560,7 +1560,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/printful_latvia_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/printful_latvia_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/printful_latvia_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 40,
@@ -1588,10 +1589,10 @@
     "defects": [
       "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
     ],
-    "draft_id": "DRF-1797236973-2",
+    "draft_id": "DRF-1797312878-2",
     "email_subject": "AEO Audit (100/100) & Silver Proposal for Giraffe360 — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Giraffe360 Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on giraffe360.com to see how ChatGPT, Perplexity, and Claude recommend PropTech Camera & SaaS businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 100/100\nDetected Technical Findings:\n- Needs enhanced FAQPage schema & third-party Reddit citation consensus\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Giraffe360 ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-14 08:29:50 UTC",
+    "discovered_at": "2026-12-15 05:34:57 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/giraffe360_robots_patch.txt",
@@ -1626,10 +1627,10 @@
     "defects": [
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1797236973-3",
+    "draft_id": "DRF-1797312878-3",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Mintos Latvia — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Mintos Latvia Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on mintos.com to see how ChatGPT, Perplexity, and Claude recommend FinTech Investment Platform businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Mintos Latvia ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-14 08:29:54 UTC",
+    "discovered_at": "2026-12-15 05:35:02 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/mintos_latvia_robots_patch.txt",
@@ -1664,10 +1665,10 @@
     "defects": [
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1797236973-4",
+    "draft_id": "DRF-1797312878-4",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Dr. Mauriņa Lāzermedicīnas Klīnika — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Dr. Mauriņa Lāzermedicīnas Klīnika Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lazermedicinasklinika.lv to see how ChatGPT, Perplexity, and Claude recommend Specialized Medical Clinic businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Dr. Mauriņa Lāzermedicīnas Klīnika ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-14 08:30:00 UTC",
+    "discovered_at": "2026-12-15 05:35:09 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/dr_mauri_a_l_zermedic_nas_kl_nika_robots_patch.txt",
@@ -1683,7 +1684,7 @@
     "website": "https://lielupe.semarahhotels.com",
     "phone": "+371 67752755",
     "fb acc": "https://www.facebook.com/GrandPoetHotel",
-    "insta acc": "https://www.instagram.com/lielupehotel",
+    "insta acc": "None detected",
     "x acc": "None detected",
     "reddit": "0 brand citations (AEO gap)",
     "google map": "https://www.google.com/maps/search/?api=1&query=Lielupe+by+Semarah+Hotels+Bulduru+prospekts+64%2F68%2C+J%C5%ABrmala%2C+Latvia",
@@ -1702,10 +1703,10 @@
     "defects": [
       "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
     ],
-    "draft_id": "DRF-1797236973-5",
+    "draft_id": "DRF-1797312878-5",
     "email_subject": "AEO Audit (100/100) & Silver Proposal for Lielupe by Semarah Hotels — ChatGPT & Perplexity in Jūrmala, Latvia",
     "email_body": "Hello Lielupe by Semarah Hotels Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lielupe.semarahhotels.com to see how ChatGPT, Perplexity, and Claude recommend Spa & Conference Resort businesses in Jūrmala, Latvia.\n\nYour Live AEO Readiness Score: 100/100\nDetected Technical Findings:\n- Needs enhanced FAQPage schema & third-party Reddit citation consensus\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Lielupe by Semarah Hotels ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-14 08:30:07 UTC",
+    "discovered_at": "2026-12-15 05:35:14 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lielupe_by_semarah_hotels_robots_patch.txt",
@@ -2442,5 +2443,43 @@
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/bar_tinte_cms_snippet.html"
     },
     "ready_to_send": "Pending Review"
+  },
+  {
+    "number": 62,
+    "name": "SPA viesnīca Ezeri",
+    "email": "info@hotelezeri.lv",
+    "website": "https://hotelezeri.lv/en",
+    "phone": "+371 67973009",
+    "fb acc": "https://www.facebook.com/SpaHotelEzeri",
+    "insta acc": "https://www.instagram.com/spahotelezeri",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=SPA+viesn%C4%ABca+Ezeri+SPA+viesn%C4%ABca+Ezeri%2C++32%2C++Saltavota+iela",
+    "Remark": "Sigulda Spa | SPA viesnīca Ezeri,  32,  Saltavota iela",
+    "AEO Score & Extra Info": "AEO Score: 80/100 | Pkg: Silver | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/spa_viesn_ca_ezeri_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/spa_viesn_ca_ezeri_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "hotelezeri.lv",
+    "category": "Sigulda Spa",
+    "location": "SPA viesnīca Ezeri,  32,  Saltavota iela",
+    "aeo_score": 80,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers"
+    ],
+    "draft_id": "DRF-1797312878-1",
+    "email_subject": "AEO Audit (80/100) & Silver Proposal for SPA viesnīca Ezeri — ChatGPT & Perplexity in Sigulda, Latvia",
+    "email_body": "Hello SPA viesnīca Ezeri Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelezeri.lv to see how ChatGPT, Perplexity, and Claude recommend Sigulda Spa businesses in Sigulda, Latvia.\n\nYour Live AEO Readiness Score: 80/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite SPA viesnīca Ezeri ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-15 05:34:53 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('spa Sigulda Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/spa_viesn_ca_ezeri_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/spa_viesn_ca_ezeri_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/spa_viesn_ca_ezeri_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/spa_viesn_ca_ezeri_cms_snippet.html"
+    }
   }
 ]

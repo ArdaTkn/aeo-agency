@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "SPA viesnīca Ezeri",
+    "category": "Sigulda Spa",
+    "city": "Sigulda",
+    "location": "SPA viesnīca Ezeri,  32,  Saltavota iela",
+    "website": "https://hotelezeri.lv/en",
+    "osm_phone": "+371 67973009",
+    "discovery_source": "OpenStreetMap Nominatim ('spa Sigulda Latvia')"
+  },
+  "audit": {
+    "url": "https://hotelezeri.lv/en",
+    "domain": "hotelezeri.lv",
+    "audited_at": "2026-12-15 05:34:48 UTC",
+    "http_status": 200,
+    "response_ms": 2069,
+    "title": "Homepage | hotelezeri.lv",
+    "has_meta_description": false,
+    "has_json_ld": true,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@hotelezeri.lv",
+    "phone": "+371 67973009",
+    "fb_acc": "https://www.facebook.com/SpaHotelEzeri",
+    "insta_acc": "https://www.instagram.com/spahotelezeri",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=SPA+viesn%C4%ABca+Ezeri+SPA+viesn%C4%ABca+Ezeri%2C++32%2C++Saltavota+iela",
+    "aeo_score": 80,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers"
+    ]
+  }
+}
