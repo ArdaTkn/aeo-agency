@@ -20,6 +20,7 @@ from autonomous_daemon import (
     ensure_default_client_profiles,
     run_autonomous_cycle,
 )
+from aeo_studio import render_aeo_services_studio
 from orchestration_helper import decompose_boss_directive
 
 RAW_GITHUB_BASE = "https://raw.githubusercontent.com/ArdaTkn/aeo-agency/main/data"
@@ -542,6 +543,7 @@ if st.session_state.portal_role == "boss":
     pending_badge = f" ({len(pending_drafts)})" if pending_drafts else ""
     nav_tabs = [
         "📊 Dashboard",
+        "⚡ AEO Studio (5 Services)",
         "📋 Leads CRM (1,000)",
         f"📬 Proposals{pending_badge}",
         "👥 8 Agents & Tasks",
@@ -700,6 +702,12 @@ if st.session_state.portal_role == "boss":
             st.markdown("</div>", unsafe_allow_html=True)
 
         render_boss_home()
+
+    # ---------------------------------------------------------
+    # TAB 1.5: AEO STUDIO (5 CORE AEO SERVICES)
+    # ---------------------------------------------------------
+    elif active_tab.startswith("⚡"):
+        render_aeo_services_studio(leads, clients, post_sheet_row, portal_mode="boss")
 
     # ---------------------------------------------------------
     # TAB 2: LEADS CRM (BOOK1.XLSX EXACT 17-COLUMN SCHEMA)
@@ -1118,7 +1126,7 @@ else:
             st.session_state.portal_role = None
             st.rerun()
 
-    c_tabs = ["📊 My AEO Dashboard", "👋 Welcome & Profile Setup", "💎 My Profile & Package", "📤 Upload Assets & Suggestions"]
+    c_tabs = ["📊 My AEO Dashboard", "⚡ AEO Services Lab", "👋 Welcome & Profile Setup", "💎 My Profile & Package", "📤 Upload Assets & Suggestions"]
     c_active = st.radio("Client Navigation", c_tabs, horizontal=True, label_visibility="collapsed")
 
     # ---------------------------------------------------------
@@ -1187,6 +1195,12 @@ else:
             f"- [🔌 Drop-In CMS Header Snippet](https://github.com/ArdaTkn/aeo-agency/blob/main/specs/neiburgs_hotel_restaurant_cms_snippet.html)"
         )
         st.markdown("</div>", unsafe_allow_html=True)
+
+    # ---------------------------------------------------------
+    # CLIENT TAB 1.5: AEO SERVICES LAB (5 CORE AEO SERVICES)
+    # ---------------------------------------------------------
+    elif c_active == "⚡ AEO Services Lab":
+        render_aeo_services_studio(leads, clients, post_sheet_row, default_brand=client_profile.get("company_name"), portal_mode="client")
 
     # ---------------------------------------------------------
     # CLIENT TAB 2: WELCOME & PROFILE SETUP
