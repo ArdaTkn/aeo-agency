@@ -1,18 +1,19 @@
 {
   "business": {
     "name": "The Botanist Riga",
-    "category": "Riga Restaurant",
-    "location": "The Botanist Riga,  37,  Brīvības iela",
-    "website": "https://www.thebotanistriga.com/",
-    "osm_phone": "25433200",
-    "discovery_source": "OpenStreetMap Nominatim ('restaurant Riga Latvia')"
+    "category": "Craft Gin Bar & Restaurant",
+    "city": "Rīga",
+    "location": "Lāčplēša iela 20, Rīga, Latvia",
+    "website": "https://www.thebotanistriga.com",
+    "osm_phone": "",
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
-    "url": "https://www.thebotanistriga.com/",
+    "url": "https://www.thebotanistriga.com",
     "domain": "thebotanistriga.com",
-    "audited_at": "2026-12-03 12:26:04 UTC",
+    "audited_at": "2026-12-16 01:53:48 UTC",
     "http_status": 403,
-    "response_ms": 92,
+    "response_ms": 131,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,
@@ -23,12 +24,12 @@
       "claudebot"
     ],
     "discovered_email": "info@thebotanistriga.com",
-    "phone": "25433200",
+    "phone": "Not listed",
     "fb_acc": "None detected",
     "insta_acc": "None detected",
     "x_acc": "None detected",
     "reddit": "0 brand citations (AEO gap)",
-    "google_map": "https://www.google.com/maps/search/?api=1&query=The+Botanist+Riga+The+Botanist+Riga%2C++37%2C++Br%C4%ABv%C4%ABbas+iela",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=The+Botanist+Riga+L%C4%81%C4%8Dpl%C4%93%C5%A1a+iela+20%2C+R%C4%ABga%2C+Latvia",
     "aeo_score": 0,
     "recommended_package": "Platinum",
     "defects": [

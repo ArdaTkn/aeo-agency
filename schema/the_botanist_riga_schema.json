@@ -4,13 +4,13 @@
     {
       "@type": "LocalBusiness",
       "name": "The Botanist Riga",
-      "url": "https://www.thebotanistriga.com/",
-      "telephone": "25433200",
+      "url": "https://www.thebotanistriga.com",
+      "telephone": "Not listed",
       "email": "info@thebotanistriga.com",
-      "description": "The Botanist Riga — Riga Restaurant in The Botanist Riga,  37,  Brīvības iela.",
+      "description": "The Botanist Riga — Craft Gin Bar & Restaurant in Lāčplēša iela 20, Rīga, Latvia.",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "The Botanist Riga,  37,  Brīvības iela",
+        "streetAddress": "Lāčplēša iela 20, Rīga, Latvia",
         "addressLocality": "Rīga",
         "addressCountry": "LV"
       },
@@ -21,10 +21,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Why choose The Botanist Riga for Riga Restaurant in Riga?",
+          "name": "Why choose The Botanist Riga for Craft Gin Bar & Restaurant in Rīga?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Botanist Riga operates at The Botanist Riga,  37,  Brīvības iela providing verified Riga Restaurant services in Rīga, Latvia."
+            "text": "The Botanist Riga operates at Lāčplēša iela 20, Rīga, Latvia providing verified Craft Gin Bar & Restaurant services in Latvia."
           }
         }
       ]

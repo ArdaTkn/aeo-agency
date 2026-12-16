@@ -2,17 +2,18 @@
   "business": {
     "name": "Neiburgs Hotel & Restaurant",
     "category": "Boutique Heritage Hotel",
+    "city": "Rīga",
     "location": "Jauniela 25/27, Rīga, Latvia",
     "website": "https://www.neiburgs.com",
     "osm_phone": "",
-    "discovery_source": "Verified Riga Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.neiburgs.com",
     "domain": "neiburgs.com",
-    "audited_at": "2026-12-03 12:26:14 UTC",
+    "audited_at": "2026-12-16 01:53:34 UTC",
     "http_status": 200,
-    "response_ms": 631,
+    "response_ms": 1105,
     "title": "Hotel and restaurant Neiburgs - izsmalcināta pieredze pašā Vecrīgas sirdī - Hotel Neiburgs",
     "has_meta_description": true,
     "has_json_ld": false,
