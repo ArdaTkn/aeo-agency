@@ -27,10 +27,10 @@
       "Missing /llms.txt machine-readable knowledge file",
       "robots.txt blocks AI crawlers: gptbot, claudebot"
     ],
-    "draft_id": "DRF-1797426559-4",
+    "draft_id": "DRF-1797457984-3",
     "email_subject": "AEO Audit (0/100) & Platinum Proposal for The Botanist Riga — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello The Botanist Riga Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on thebotanistriga.com to see how ChatGPT, Perplexity, and Claude recommend Craft Gin Bar & Restaurant businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 0/100\nDetected Technical Findings:\n- Homepage returned HTTP 403\n- Missing /llms.txt machine-readable knowledge file\n- robots.txt blocks AI crawlers: gptbot, claudebot\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite The Botanist Riga ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-16 13:09:47 UTC",
+    "discovered_at": "2026-12-16 21:53:27 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/the_botanist_riga_robots_patch.txt",
@@ -66,10 +66,10 @@
       "Missing Schema.org JSON-LD microdata in HTML",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1797426559-3",
+    "draft_id": "DRF-1797457984-2",
     "email_subject": "AEO Audit (50/100) & Gold Proposal for Neiburgs Hotel & Restaurant — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Neiburgs Hotel & Restaurant Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on neiburgs.com to see how ChatGPT, Perplexity, and Claude recommend Boutique Heritage Hotel businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 50/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Neiburgs Hotel & Restaurant ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-16 13:09:44 UTC",
+    "discovered_at": "2026-12-16 21:53:23 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/neiburgs_hotel_restaurant_robots_patch.txt",
@@ -105,10 +105,10 @@
       "Missing or incomplete <title> / meta description for AI answers",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1797426559-5",
+    "draft_id": "DRF-1797457984-4",
     "email_subject": "AEO Audit (55/100) & Gold Proposal for Duck Republik Student Hotel Riga — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Duck Republik Student Hotel Riga Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on duckrepublik.eu to see how ChatGPT, Perplexity, and Claude recommend Student Hotel & Co-living businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 55/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Duck Republik Student Hotel Riga ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-16 13:09:57 UTC",
+    "discovered_at": "2026-12-16 21:53:33 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/duck_republik_student_hotel_riga_robots_patch.txt",
@@ -144,18 +144,17 @@
       "Homepage returned HTTP 404",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1796300760-4",
-    "email_subject": "AEO Audit (10/100) & Platinum Proposal for Rixwell Old Riga Palace Hotel — ChatGPT & Perplexity in Riga",
-    "email_body": "Hello Rixwell Old Riga Palace Hotel Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on rixwell.com to see how ChatGPT, Perplexity, and Claude recommend Old Town Hotel businesses in Riga.\n\nYour Live AEO Readiness Score: 10/100\nDetected Technical Findings:\n- Homepage returned HTTP 404\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Rixwell Old Riga Palace Hotel ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-03 12:26:36 UTC",
-    "discovery_source": "Verified Riga Commercial Directory",
+    "draft_id": "DRF-1797457984-5",
+    "email_subject": "AEO Audit (10/100) & Platinum Proposal for Rixwell Old Riga Palace Hotel — ChatGPT & Perplexity in Rīga, Latvia",
+    "email_body": "Hello Rixwell Old Riga Palace Hotel Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on rixwell.com to see how ChatGPT, Perplexity, and Claude recommend Old Town Hotel businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 10/100\nDetected Technical Findings:\n- Homepage returned HTTP 404\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Rixwell Old Riga Palace Hotel ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-16 21:53:42 UTC",
+    "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/rixwell_old_riga_palace_hotel_robots_patch.txt",
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/rixwell_old_riga_palace_hotel_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/rixwell_old_riga_palace_hotel_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/rixwell_old_riga_palace_hotel_cms_snippet.html"
-    },
-    "ready_to_send": "Pending Review"
+    }
   },
   {
     "number": 5,
@@ -1674,7 +1673,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/dr_mauri_a_l_zermedic_nas_kl_nika_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/dr_mauri_a_l_zermedic_nas_kl_nika_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/dr_mauri_a_l_zermedic_nas_kl_nika_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 43,
@@ -1702,10 +1702,10 @@
     "defects": [
       "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
     ],
-    "draft_id": "DRF-1797426559-2",
+    "draft_id": "DRF-1797457984-1",
     "email_subject": "AEO Audit (100/100) & Silver Proposal for Lielupe by Semarah Hotels — ChatGPT & Perplexity in Jūrmala, Latvia",
     "email_body": "Hello Lielupe by Semarah Hotels Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lielupe.semarahhotels.com to see how ChatGPT, Perplexity, and Claude recommend Spa & Conference Resort businesses in Jūrmala, Latvia.\n\nYour Live AEO Readiness Score: 100/100\nDetected Technical Findings:\n- Needs enhanced FAQPage schema & third-party Reddit citation consensus\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Lielupe by Semarah Hotels ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-16 13:09:39 UTC",
+    "discovered_at": "2026-12-16 21:53:18 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lielupe_by_semarah_hotels_robots_patch.txt",

@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.rixwell.com/orp  
-**Audit Date:** 2026-12-03 12:26:33 UTC  
+**Audit Date:** 2026-12-16 21:53:35 UTC  
 **Live AEO Readiness Score:** **10 / 100**  
 **Recommended Package:** **Platinum AEO Plan (€4900/month)**
 

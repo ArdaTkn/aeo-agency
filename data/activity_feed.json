@@ -1,82 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08 11:07:58 UTC",
-    "agent": "Jordan Hayes (Lead Gen)",
-    "department": "Sales",
-    "action": "Added Lead #29/1000: LIDO Recreation Centre (Score 50/100, Gold tier).",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lido_recreation_centre_audit.json"
-  },
-  {
-    "timestamp": "2026-12-08 11:07:58 UTC",
-    "agent": "Chloe Martin & Alex Rivera",
-    "department": "Creative & Production",
-    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for LIDO Recreation Centre.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/lido_recreation_centre_proposal.md"
-  },
-  {
-    "timestamp": "2026-12-08 11:08:03 UTC",
-    "agent": "Jordan Hayes (Lead Gen)",
-    "department": "Sales",
-    "action": "Added Lead #30/1000: Barents Restaurant (Score 30/100, Gold tier).",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/barents_restaurant_audit.json"
-  },
-  {
-    "timestamp": "2026-12-08 11:08:03 UTC",
-    "agent": "Chloe Martin & Alex Rivera",
-    "department": "Creative & Production",
-    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Barents Restaurant.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/barents_restaurant_proposal.md"
-  },
-  {
-    "timestamp": "2026-12-08 11:08:08 UTC",
-    "agent": "Jordan Hayes (Lead Gen)",
-    "department": "Sales",
-    "action": "Added Lead #31/1000: 3 Pavāru Restorāns (Score 30/100, Gold tier).",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/3_pav_ru_restor_ns_audit.json"
-  },
-  {
-    "timestamp": "2026-12-08 11:08:08 UTC",
-    "agent": "Chloe Martin & Alex Rivera",
-    "department": "Creative & Production",
-    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for 3 Pavāru Restorāns.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/3_pav_ru_restor_ns_proposal.md"
-  },
-  {
-    "timestamp": "2026-12-08 11:08:13 UTC",
-    "agent": "Sarah Jenkins (PM)",
-    "department": "Management",
-    "action": "Cycle #15 synced (54/1000 Latvia leads, 75 proposals pending Boss review).",
-    "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
-  },
-  {
-    "timestamp": "2026-12-08 22:32:17 UTC",
-    "agent": "Jordan Hayes (Lead Gen)",
-    "department": "Sales",
-    "action": "Added Lead #55/1000: FitSpot Gym Jelgava (Score 50/100, Gold tier).",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/fitspot_gym_jelgava_audit.json"
-  },
-  {
-    "timestamp": "2026-12-08 22:32:17 UTC",
-    "agent": "Chloe Martin & Alex Rivera",
-    "department": "Creative & Production",
-    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for FitSpot Gym Jelgava.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/fitspot_gym_jelgava_proposal.md"
-  },
-  {
-    "timestamp": "2026-12-08 22:32:26 UTC",
-    "agent": "Jordan Hayes (Lead Gen)",
-    "department": "Sales",
-    "action": "Added Lead #56/1000: Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija (Score 30/100, Gold tier).",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/latvijas_dzelzce_a_v_stures_muzejs_jelgavas_eksp_audit.json"
-  },
-  {
-    "timestamp": "2026-12-08 22:32:26 UTC",
-    "agent": "Chloe Martin & Alex Rivera",
-    "department": "Creative & Production",
-    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Latvijas Dzelzceļa vēstures muzejs, Jelgavas ekspozīcija.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/latvijas_dzelzce_a_v_stures_muzejs_jelgavas_eksp_proposal.md"
-  },
-  {
     "timestamp": "2026-12-08 22:32:30 UTC",
     "agent": "Jordan Hayes (Lead Gen)",
     "department": "Sales",
@@ -1047,6 +970,83 @@
     "agent": "Sarah Jenkins (PM)",
     "department": "Management",
     "action": "Cycle #28 synced (62/1000 Latvia leads, 140 proposals pending Boss review).",
+    "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
+  },
+  {
+    "timestamp": "2026-12-16 21:53:21 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #43/1000: Lielupe by Semarah Hotels (Score 100/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lielupe_by_semarah_hotels_audit.json"
+  },
+  {
+    "timestamp": "2026-12-16 21:53:21 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for Lielupe by Semarah Hotels.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/lielupe_by_semarah_hotels_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-16 21:53:27 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #2/1000: Neiburgs Hotel & Restaurant (Score 50/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/neiburgs_hotel_restaurant_audit.json"
+  },
+  {
+    "timestamp": "2026-12-16 21:53:27 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Neiburgs Hotel & Restaurant.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/neiburgs_hotel_restaurant_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-16 21:53:30 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #1/1000: The Botanist Riga (Score 0/100, Platinum tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/the_botanist_riga_audit.json"
+  },
+  {
+    "timestamp": "2026-12-16 21:53:30 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Platinum proposal for The Botanist Riga.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/the_botanist_riga_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-16 21:53:35 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #3/1000: Duck Republik Student Hotel Riga (Score 55/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/duck_republik_student_hotel_riga_audit.json"
+  },
+  {
+    "timestamp": "2026-12-16 21:53:35 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Duck Republik Student Hotel Riga.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/duck_republik_student_hotel_riga_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-16 21:53:45 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #4/1000: Rixwell Old Riga Palace Hotel (Score 10/100, Platinum tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/rixwell_old_riga_palace_hotel_audit.json"
+  },
+  {
+    "timestamp": "2026-12-16 21:53:45 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Platinum proposal for Rixwell Old Riga Palace Hotel.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/rixwell_old_riga_palace_hotel_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-16 21:53:50 UTC",
+    "agent": "Sarah Jenkins (PM)",
+    "department": "Management",
+    "action": "Cycle #29 synced (62/1000 Latvia leads, 145 proposals pending Boss review).",
     "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
   }
 ]

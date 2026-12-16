@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.thebotanistriga.com  
-**Audit Date:** 2026-12-16 13:09:47 UTC  
+**Audit Date:** 2026-12-16 21:53:27 UTC  
 **Live AEO Readiness Score:** **0 / 100**  
 **Recommended Package:** **Platinum AEO Plan (€4900/month)**
 
