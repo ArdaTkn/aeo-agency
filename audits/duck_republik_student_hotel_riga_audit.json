@@ -2,17 +2,18 @@
   "business": {
     "name": "Duck Republik Student Hotel Riga",
     "category": "Student Hotel & Co-living",
+    "city": "Rīga",
     "location": "Lauku iela 1, Rīga, Latvia",
     "website": "https://duckrepublik.eu",
     "osm_phone": "",
-    "discovery_source": "Verified Riga Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://duckrepublik.eu",
     "domain": "duckrepublik.eu",
-    "audited_at": "2026-12-03 12:26:24 UTC",
+    "audited_at": "2026-12-16 13:09:54 UTC",
     "http_status": 200,
-    "response_ms": 115,
+    "response_ms": 740,
     "title": "Front Page - Duck Republik",
     "has_meta_description": false,
     "has_json_ld": true,
