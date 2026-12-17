@@ -6,14 +6,14 @@
     "location": "Jūras iela 23/25, Jūrmala, Latvia",
     "website": "https://www.balticbeach.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.balticbeach.lv",
     "domain": "balticbeach.lv",
-    "audited_at": "2026-12-04 16:15:28 UTC",
+    "audited_at": "2026-12-17 20:16:43 UTC",
     "http_status": 200,
-    "response_ms": 1308,
+    "response_ms": 1250,
     "title": "Baltic Beach Hotel &amp; SPA | 5* luksus viesnīca pie Baltijas jūras",
     "has_meta_description": true,
     "has_json_ld": false,

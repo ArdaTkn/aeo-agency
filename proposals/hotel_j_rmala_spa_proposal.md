@@ -1,8 +1,8 @@
 # AEO Growth & Visibility Proposal: Hotel Jūrmala SPA
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
-**Target Website:** https://www.hoteljurmala.com/  
-**Audit Date:** 2026-12-04 07:22:36 UTC  
+**Target Website:** https://www.hoteljurmala.com  
+**Audit Date:** 2026-12-17 20:16:50 UTC  
 **Live AEO Readiness Score:** **30 / 100**  
 **Recommended Package:** **Gold AEO Plan (€2490/month)**
 
