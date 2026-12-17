@@ -1,0 +1,39 @@
+{
+  "business": {
+    "name": "Ziemeļu dabas medicīnas muzejs",
+    "category": "Cesis Museum",
+    "city": "Cesis",
+    "location": "Ziemeļu dabas medicīnas muzejs,  15,  Pils laukums",
+    "website": "https://naturemedicine.lv/",
+    "osm_phone": "",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Cesis Latvia')"
+  },
+  "audit": {
+    "url": "https://naturemedicine.lv/",
+    "domain": "naturemedicine.lv",
+    "audited_at": "2026-12-17 08:43:20 UTC",
+    "http_status": 202,
+    "response_ms": 419,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 202,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@naturemedicine.lv",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Zieme%C4%BCu+dabas+medic%C4%ABnas+muzejs+Zieme%C4%BCu+dabas+medic%C4%ABnas+muzejs%2C++15%2C++Pils+laukums",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file",
+      "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
+    ]
+  }
+}
