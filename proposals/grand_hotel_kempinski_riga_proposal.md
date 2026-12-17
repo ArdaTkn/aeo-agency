@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.kempinski.com/en/riga/grand-hotel-kempinski-riga/  
-**Audit Date:** 2026-12-03 12:26:43 UTC  
+**Audit Date:** 2026-12-17 02:02:39 UTC  
 **Live AEO Readiness Score:** **100 / 100**  
 **Recommended Package:** **Silver AEO Plan (€1290/month)**
 
