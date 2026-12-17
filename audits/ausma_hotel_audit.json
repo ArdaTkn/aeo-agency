@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Ausma hotel",
+    "category": "Kuldiga Hotel",
+    "city": "Kuldiga",
+    "location": "Ausma hotel,  14,  Kalna iela",
+    "website": "https://ausmahotel.com/",
+    "osm_phone": "+371 22770016",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Kuldiga Latvia')"
+  },
+  "audit": {
+    "url": "https://ausmahotel.com/",
+    "domain": "ausmahotel.com",
+    "audited_at": "2026-12-17 15:36:43 UTC",
+    "http_status": 200,
+    "response_ms": 89,
+    "title": "Ausma hotel | Boutique viesnÄ«ca KuldÄ«gÄ",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@ausmahotel.com",
+    "phone": "+371 22770016",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Ausma+hotel+Ausma+hotel%2C++14%2C++Kalna+iela",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

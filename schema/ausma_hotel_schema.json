@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Ausma hotel",
+      "url": "https://ausmahotel.com/",
+      "telephone": "+371 22770016",
+      "email": "info@ausmahotel.com",
+      "description": "Ausma hotel — Kuldiga Hotel in Ausma hotel,  14,  Kalna iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Ausma hotel,  14,  Kalna iela",
+        "addressLocality": "Kuldiga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Ausma hotel for Kuldiga Hotel in Kuldiga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ausma hotel operates at Ausma hotel,  14,  Kalna iela providing verified Kuldiga Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}
