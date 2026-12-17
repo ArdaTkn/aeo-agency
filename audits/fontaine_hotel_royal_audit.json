@@ -6,14 +6,14 @@
     "location": "Stūrmaņu iela 1, Liepāja, Latvia",
     "website": "https://www.fontaine.lv",
     "osm_phone": "",
-    "discovery_source": "Verified Latvia Commercial Directory"
+    "discovery_source": "24/7 Re-Audit Refresh"
   },
   "audit": {
     "url": "https://www.fontaine.lv",
     "domain": "fontaine.lv",
-    "audited_at": "2026-12-04 16:15:44 UTC",
+    "audited_at": "2026-12-17 23:45:56 UTC",
     "http_status": 200,
-    "response_ms": 929,
+    "response_ms": 532,
     "title": "Fontaine Enterprises. Hotels, Restaurants, Rock Clubs",
     "has_meta_description": false,
     "has_json_ld": false,

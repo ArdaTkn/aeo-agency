@@ -11,28 +11,26 @@
   "audit": {
     "url": "https://www.promenadehotel.lv",
     "domain": "promenadehotel.lv",
-    "audited_at": "2026-12-17 20:16:54 UTC",
+    "audited_at": "2026-12-17 23:45:52 UTC",
     "http_status": 200,
-    "response_ms": 910,
-    "title": "One moment, please...",
-    "has_meta_description": false,
+    "response_ms": 990,
+    "title": "Viesnīca – Promenade Hotel Liepaja",
+    "has_meta_description": true,
     "has_json_ld": false,
-    "has_llms_txt": false,
+    "has_llms_txt": true,
     "robots_status": 200,
     "robots_blocks_ai": [],
     "discovered_email": "info@promenadehotel.lv",
-    "phone": "Not listed",
-    "fb_acc": "None detected",
-    "insta_acc": "None detected",
+    "phone": "+371 63488288",
+    "fb_acc": "https://www.facebook.com/promenadehotel.lv",
+    "insta_acc": "https://www.instagram.com/promenadehotel",
     "x_acc": "None detected",
     "reddit": "0 brand citations (AEO gap)",
     "google_map": "https://www.google.com/maps/search/?api=1&query=Promenade+Hotel+Liep%C4%81ja+Vec%C4%81+ostmala+40%2C+Liep%C4%81ja%2C+Latvia",
-    "aeo_score": 30,
-    "recommended_package": "Gold",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
     "defects": [
-      "Missing or incomplete <title> / meta description for AI answers",
-      "Missing Schema.org JSON-LD microdata in HTML",
-      "Missing /llms.txt machine-readable knowledge file"
+      "Missing Schema.org JSON-LD microdata in HTML"
     ]
   }
 }
