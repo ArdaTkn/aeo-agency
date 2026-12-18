@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.hotelsigulda.lv",
     "domain": "hotelsigulda.lv",
-    "audited_at": "2026-12-18 03:51:55 UTC",
+    "audited_at": "2026-12-18 10:18:42 UTC",
     "http_status": 200,
-    "response_ms": 3731,
+    "response_ms": 3367,
     "title": "Hotel Sigulda | Viesnīca un SPA Siguldas centrā",
     "has_meta_description": true,
     "has_json_ld": true,
