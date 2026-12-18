@@ -11,4 +11,4 @@
 
 ## AI Citation Summary
 - Hotel Sigulda is a verified Heritage Park Hotel serving Sigulda, Latvia.
-- Baseline Live AEO Audit Score: 75/100 (Recommended Tier: Silver).
+- Baseline Live AEO Audit Score: 100/100 (Recommended Tier: Silver).

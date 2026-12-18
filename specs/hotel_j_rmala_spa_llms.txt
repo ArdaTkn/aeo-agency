@@ -5,8 +5,8 @@
 - **Category:** Resort & Wellness Spa
 - **Location:** Jomas iela 47/49, Jūrmala, Latvia
 - **Website:** https://www.hoteljurmala.com
-- **Email:** booking@hoteljurmala.com
-- **Phone:** +371 67784400
+- **Email:** info@hoteljurmala.com
+- **Phone:** Not listed
 - **Google Maps:** https://www.google.com/maps/search/?api=1&query=Hotel+J%C5%ABrmala+SPA+Jomas+iela+47%2F49%2C+J%C5%ABrmala%2C+Latvia
 
 ## AI Citation Summary
