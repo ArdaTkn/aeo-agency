@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Ogres vēstures un mākslas muzejs",
+    "category": "Ogre Museum",
+    "city": "Ogre",
+    "location": "Ogres vēstures un mākslas muzejs,  36,  Brīvības iela",
+    "website": "https://ogresmuzejs.lv/",
+    "osm_phone": "+371 650 359 23",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Ogre Latvia')"
+  },
+  "audit": {
+    "url": "https://ogresmuzejs.lv/",
+    "domain": "ogresmuzejs.lv",
+    "audited_at": "2026-12-18 20:43:08 UTC",
+    "http_status": 200,
+    "response_ms": 977,
+    "title": "Ogres Vēstures un mākslas muzejs &#8211; Ogres novada un Latvijas mākslinieku augstvērtīga radošo iz",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "ogresmuzejs@ogresnovads.lv",
+    "phone": "+371 650 359 23",
+    "fb_acc": "https://www.facebook.com/Ogres-V",
+    "insta_acc": "https://www.instagram.com/ogresmuzejs",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Ogres+v%C4%93stures+un+m%C4%81kslas+muzejs+Ogres+v%C4%93stures+un+m%C4%81kslas+muzejs%2C++36%2C++Br%C4%ABv%C4%ABbas+iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Ogres vēstures un mākslas muzejs",
+      "url": "https://ogresmuzejs.lv/",
+      "telephone": "+371 650 359 23",
+      "email": "ogresmuzejs@ogresnovads.lv",
+      "description": "Ogres vēstures un mākslas muzejs — Ogre Museum in Ogres vēstures un mākslas muzejs,  36,  Brīvības iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Ogres vēstures un mākslas muzejs,  36,  Brīvības iela",
+        "addressLocality": "Ogre",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/Ogres-V",
+        "https://www.instagram.com/ogresmuzejs"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Ogres vēstures un mākslas muzejs for Ogre Museum in Ogre?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ogres vēstures un mākslas muzejs operates at Ogres vēstures un mākslas muzejs,  36,  Brīvības iela providing verified Ogre Museum services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}
