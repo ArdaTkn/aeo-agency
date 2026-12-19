@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.wolmar.lv  
-**Audit Date:** 2026-12-19 05:35:38 UTC  
+**Audit Date:** 2026-12-19 11:28:28 UTC  
 **Live AEO Readiness Score:** **10 / 100**  
 **Recommended Package:** **Platinum AEO Plan (€4900/month)**
 

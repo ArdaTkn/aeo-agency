@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.wolmar.lv",
     "domain": "wolmar.lv",
-    "audited_at": "2026-12-19 05:35:38 UTC",
+    "audited_at": "2026-12-19 11:28:28 UTC",
     "http_status": 403,
-    "response_ms": 1539,
+    "response_ms": 2167,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,
