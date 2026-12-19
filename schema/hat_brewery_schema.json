@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "HAT Brewery",
+      "url": "https://veikals.hatbrewery.lv/",
+      "telephone": "Not listed",
+      "email": "info@veikals.hatbrewery.lv",
+      "description": "HAT Brewery — Riga Brewery in HAT Brewery,  Rumbas iela,  Rumbula.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "HAT Brewery,  Rumbas iela,  Rumbula",
+        "addressLocality": "Riga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose HAT Brewery for Riga Brewery in Riga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HAT Brewery operates at HAT Brewery,  Rumbas iela,  Rumbula providing verified Riga Brewery services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

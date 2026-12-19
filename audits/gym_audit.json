@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Gym!",
+    "category": "Riga Gym",
+    "city": "Riga",
+    "location": "Gym!,  46,  Krišjāņa Barona iela",
+    "website": "https://INFO@GYMLATVIJA.LV",
+    "osm_phone": "",
+    "discovery_source": "OpenStreetMap Nominatim ('gym Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://INFO@GYMLATVIJA.LV",
+    "domain": "info@gymlatvija.lv",
+    "audited_at": "2026-12-19 22:45:20 UTC",
+    "http_status": 200,
+    "response_ms": 3085,
+    "title": "Gym! - 24/7 sporta klubi Rīgā un Daugavpilī no 22 €/mēn.",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@gymlatvija.lv",
+    "phone": "Not listed",
+    "fb_acc": "https://www.facebook.com/gymlatvija",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Gym%21+Gym%21%2C++46%2C++Kri%C5%A1j%C4%81%C5%86a+Barona+iela",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

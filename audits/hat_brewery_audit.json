@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "HAT Brewery",
+    "category": "Riga Brewery",
+    "city": "Riga",
+    "location": "HAT Brewery,  Rumbas iela,  Rumbula",
+    "website": "https://veikals.hatbrewery.lv/",
+    "osm_phone": "",
+    "discovery_source": "OpenStreetMap Nominatim ('brewery Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://veikals.hatbrewery.lv/",
+    "domain": "veikals.hatbrewery.lv",
+    "audited_at": "2026-12-19 22:45:08 UTC",
+    "http_status": 404,
+    "response_ms": 425,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@veikals.hatbrewery.lv",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=HAT+Brewery+HAT+Brewery%2C++Rumbas+iela%2C++Rumbula",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 404",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Gym!",
+      "url": "https://INFO@GYMLATVIJA.LV",
+      "telephone": "Not listed",
+      "email": "info@gymlatvija.lv",
+      "description": "Gym! — Riga Gym in Gym!,  46,  Krišjāņa Barona iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gym!,  46,  Krišjāņa Barona iela",
+        "addressLocality": "Riga",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/gymlatvija"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Gym! for Riga Gym in Riga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gym! operates at Gym!,  46,  Krišjāņa Barona iela providing verified Riga Gym services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

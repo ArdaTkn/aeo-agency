@@ -948,18 +948,17 @@
       "Homepage connection error (ConnectionError)",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1797696015-3",
+    "draft_id": "DRF-1797720292-5",
     "email_subject": "AEO Audit (5/100) & Platinum Proposal for Virkas Muiža Hotel — ChatGPT & Perplexity in Kuldīga, Latvia",
     "email_body": "Hello Virkas Muiža Hotel Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelvirka.lv to see how ChatGPT, Perplexity, and Claude recommend Historic Manor Hotel businesses in Kuldīga, Latvia.\n\nYour Live AEO Readiness Score: 5/100\nDetected Technical Findings:\n- Homepage connection error (ConnectionError)\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Virkas Muiža Hotel ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-19 16:00:37 UTC",
+    "discovered_at": "2026-12-19 22:45:33 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/virkas_mui_a_hotel_robots_patch.txt",
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/virkas_mui_a_hotel_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/virkas_mui_a_hotel_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/virkas_mui_a_hotel_cms_snippet.html"
-    },
-    "ready_to_send": "Pending Review"
+    }
   },
   {
     "number": 25,
@@ -2767,7 +2766,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/wellton_hotel_riga_spa_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/wellton_hotel_riga_spa_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/wellton_hotel_riga_spa_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 70,
@@ -2806,7 +2806,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/bellevue_park_hotel_riga_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/bellevue_park_hotel_riga_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/bellevue_park_hotel_riga_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 71,
@@ -2845,7 +2846,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/tallink_hotel_r_ga_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/tallink_hotel_r_ga_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/tallink_hotel_r_ga_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 72,
@@ -2884,7 +2886,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/mercure_riga_centre_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/mercure_riga_centre_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/mercure_riga_centre_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 73,
@@ -2924,6 +2927,161 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/radisson_old_town_riga_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/radisson_old_town_riga_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/radisson_old_town_riga_cms_snippet.html"
+    },
+    "ready_to_send": "Pending Review"
+  },
+  {
+    "number": 74,
+    "name": "HAT Brewery Taproom",
+    "email": "info@hatbrewery.lv",
+    "website": "https://www.hatbrewery.lv/",
+    "phone": "+37128001185",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=HAT+Brewery+Taproom+HAT+Brewery+Taproom%2C++66%2C++Dzirnavu+iela",
+    "Remark": "Riga Brewery | HAT Brewery Taproom,  66,  Dzirnavu iela",
+    "AEO Score & Extra Info": "AEO Score: 50/100 | Pkg: Gold | Top Gap: Missing Schema.org JSON-LD microdata in HTML",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hat_brewery_taproom_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hat_brewery_taproom_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "hatbrewery.lv",
+    "category": "Riga Brewery",
+    "location": "HAT Brewery Taproom,  66,  Dzirnavu iela",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1797720292-1",
+    "email_subject": "AEO Audit (50/100) & Gold Proposal for HAT Brewery Taproom — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello HAT Brewery Taproom Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hatbrewery.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Brewery businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 50/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite HAT Brewery Taproom ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-19 22:45:05 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('brewery Riga Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hat_brewery_taproom_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hat_brewery_taproom_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hat_brewery_taproom_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hat_brewery_taproom_cms_snippet.html"
+    }
+  },
+  {
+    "number": 75,
+    "name": "HAT Brewery",
+    "email": "info@veikals.hatbrewery.lv",
+    "website": "https://veikals.hatbrewery.lv/",
+    "phone": "Not listed",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=HAT+Brewery+HAT+Brewery%2C++Rumbas+iela%2C++Rumbula",
+    "Remark": "Riga Brewery | HAT Brewery,  Rumbas iela,  Rumbula",
+    "AEO Score & Extra Info": "AEO Score: 10/100 | Pkg: Platinum | Top Gap: Homepage returned HTTP 404",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hat_brewery_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hat_brewery_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "veikals.hatbrewery.lv",
+    "category": "Riga Brewery",
+    "location": "HAT Brewery,  Rumbas iela,  Rumbula",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 404",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1797720292-2",
+    "email_subject": "AEO Audit (10/100) & Platinum Proposal for HAT Brewery — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello HAT Brewery Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on veikals.hatbrewery.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Brewery businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 10/100\nDetected Technical Findings:\n- Homepage returned HTTP 404\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite HAT Brewery ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-19 22:45:09 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('brewery Riga Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hat_brewery_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hat_brewery_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hat_brewery_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hat_brewery_cms_snippet.html"
+    }
+  },
+  {
+    "number": 76,
+    "name": "Gym!",
+    "email": "info@gymlatvija.lv",
+    "website": "https://www.gymlatvija.lv/gym-imanta",
+    "phone": "Not listed",
+    "fb acc": "https://www.facebook.com/gymlatvija",
+    "insta acc": "https://www.instagram.com/gymlatvija",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Gym%21+Gym%21%2C++3%2C++Kurzemes+prospekts",
+    "Remark": "Riga Gym | Gym!,  3,  Kurzemes prospekts",
+    "AEO Score & Extra Info": "AEO Score: 75/100 | Pkg: Silver | Top Gap: Missing /llms.txt machine-readable knowledge file",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/gym_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/gym_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "gymlatvija.lv",
+    "category": "Riga Gym",
+    "location": "Gym!,  3,  Kurzemes prospekts",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1797720292-3",
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Gym! — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Gym! Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on gymlatvija.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Gym businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Gym! ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-19 22:45:17 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('gym Riga Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/gym_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/gym_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gym_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gym_cms_snippet.html"
+    }
+  },
+  {
+    "number": 77,
+    "name": "Gym!",
+    "email": "info@gymlatvija.lv",
+    "website": "https://INFO@GYMLATVIJA.LV",
+    "phone": "Not listed",
+    "fb acc": "https://www.facebook.com/gymlatvija",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Gym%21+Gym%21%2C++46%2C++Kri%C5%A1j%C4%81%C5%86a+Barona+iela",
+    "Remark": "Riga Gym | Gym!,  46,  Krišjāņa Barona iela",
+    "AEO Score & Extra Info": "AEO Score: 75/100 | Pkg: Silver | Top Gap: Missing /llms.txt machine-readable knowledge file",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/gym_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/gym_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "info@gymlatvija.lv",
+    "category": "Riga Gym",
+    "location": "Gym!,  46,  Krišjāņa Barona iela",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "draft_id": "DRF-1797720292-4",
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Gym! — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Gym! Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on info@gymlatvija.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Gym businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Gym! ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-19 22:45:29 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('gym Riga Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/gym_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/gym_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gym_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/gym_cms_snippet.html"
     }
   }
 ]

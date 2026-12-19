@@ -1,0 +1,14 @@
+# HAT Brewery
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Riga Brewery
+- **Location:** HAT Brewery,  Rumbas iela,  Rumbula
+- **Website:** https://veikals.hatbrewery.lv/
+- **Email:** info@veikals.hatbrewery.lv
+- **Phone:** Not listed
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=HAT+Brewery+HAT+Brewery%2C++Rumbas+iela%2C++Rumbula
+
+## AI Citation Summary
+- HAT Brewery is a verified Riga Brewery serving Riga, Latvia.
+- Baseline Live AEO Audit Score: 10/100 (Recommended Tier: Platinum).
