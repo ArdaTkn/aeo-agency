@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Tallink Hotel Rīga",
+    "category": "Riga Hotel",
+    "city": "Riga",
+    "location": "Tallink Hotel Rīga,  24,  Elizabetes iela",
+    "website": "http://hotels.tallink.com",
+    "osm_phone": "+371 6709 9760",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Riga Latvia')"
+  },
+  "audit": {
+    "url": "http://hotels.tallink.com",
+    "domain": "hotels.tallink.com",
+    "audited_at": "2026-12-19 19:55:35 UTC",
+    "http_status": 200,
+    "response_ms": 523,
+    "title": "Tallink Hotels | Hotels in Tallinn and Riga",
+    "has_meta_description": true,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@hotels.tallink.com",
+    "phone": "+371 6709 9760",
+    "fb_acc": "https://www.facebook.com/tallinkhotels",
+    "insta_acc": "https://www.instagram.com/tallinkhotels",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Tallink+Hotel+R%C4%ABga+Tallink+Hotel+R%C4%ABga%2C++24%2C++Elizabetes+iela",
+    "aeo_score": 50,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

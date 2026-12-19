@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Bellevue Park Hotel Riga",
+      "url": "https://www.hotelbellevue.lv/",
+      "telephone": "Not listed",
+      "email": "info@hotelbellevue.lv",
+      "description": "Bellevue Park Hotel Riga — Riga Hotel in Bellevue Park Hotel Riga,  1 k-1,  Slokas iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bellevue Park Hotel Riga,  1 k-1,  Slokas iela",
+        "addressLocality": "Riga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Bellevue Park Hotel Riga for Riga Hotel in Riga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bellevue Park Hotel Riga operates at Bellevue Park Hotel Riga,  1 k-1,  Slokas iela providing verified Riga Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

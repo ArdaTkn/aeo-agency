@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Radisson Old Town Riga",
+    "category": "Riga Hotel",
+    "city": "Riga",
+    "location": "Radisson Old Town Riga,  10,  Zigfrīda Annas Meierovica bulvāris",
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-riga",
+    "osm_phone": "+371 67217777",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://www.radissonhotels.com/en-us/hotels/radisson-riga",
+    "domain": "radissonhotels.com",
+    "audited_at": "2026-12-19 19:55:42 UTC",
+    "http_status": 403,
+    "response_ms": 143,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 403,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@radissonhotels.com",
+    "phone": "+371 67217777",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Radisson+Old+Town+Riga+Radisson+Old+Town+Riga%2C++10%2C++Zigfr%C4%ABda+Annas+Meierovica+bulv%C4%81ris",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 403",
+      "Missing /llms.txt machine-readable knowledge file",
+      "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
+    ]
+  }
+}

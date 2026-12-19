@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Wellton Hotel Riga & SPA",
+    "category": "Riga Hotel",
+    "city": "Riga",
+    "location": "Wellton Hotel Riga & SPA,  49,  Vaļņu iela",
+    "website": "https://www.wellton.com/riga",
+    "osm_phone": "+371 67869950",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://www.wellton.com/riga",
+    "domain": "wellton.com",
+    "audited_at": "2026-12-19 19:55:26 UTC",
+    "http_status": 404,
+    "response_ms": 1489,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@wellton.com",
+    "phone": "+371 67869950",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Wellton+Hotel+Riga+%26+SPA+Wellton+Hotel+Riga+%26+SPA%2C++49%2C++Va%C4%BC%C5%86u+iela",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 404",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Bellevue Park Hotel Riga",
+    "category": "Riga Hotel",
+    "city": "Riga",
+    "location": "Bellevue Park Hotel Riga,  1 k-1,  Slokas iela",
+    "website": "https://www.hotelbellevue.lv/",
+    "osm_phone": "",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://www.hotelbellevue.lv/",
+    "domain": "hotelbellevue.lv",
+    "audited_at": "2026-12-19 19:55:32 UTC",
+    "http_status": null,
+    "response_ms": null,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": null,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@hotelbellevue.lv",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Bellevue+Park+Hotel+Riga+Bellevue+Park+Hotel+Riga%2C++1+k-1%2C++Slokas+iela",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage connection error (SSLError)",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

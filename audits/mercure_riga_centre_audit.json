@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Mercure Riga Centre",
+    "category": "Riga Hotel",
+    "city": "Riga",
+    "location": "Mercure Riga Centre,  101,  Elizabetes iela",
+    "website": "http://www.mercure.com/gb/hotel-9436-mercure-riga-centre/index.shtml",
+    "osm_phone": "+37167869900",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Riga Latvia')"
+  },
+  "audit": {
+    "url": "http://www.mercure.com/gb/hotel-9436-mercure-riga-centre/index.shtml",
+    "domain": "mercure.com",
+    "audited_at": "2026-12-19 19:55:39 UTC",
+    "http_status": 404,
+    "response_ms": 147,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@mercure.com",
+    "phone": "+37167869900",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Mercure+Riga+Centre+Mercure+Riga+Centre%2C++101%2C++Elizabetes+iela",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 404",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

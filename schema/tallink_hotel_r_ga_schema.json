@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Tallink Hotel Rīga",
+      "url": "http://hotels.tallink.com",
+      "telephone": "+371 6709 9760",
+      "email": "info@hotels.tallink.com",
+      "description": "Tallink Hotel Rīga — Riga Hotel in Tallink Hotel Rīga,  24,  Elizabetes iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Tallink Hotel Rīga,  24,  Elizabetes iela",
+        "addressLocality": "Riga",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/tallinkhotels",
+        "https://www.instagram.com/tallinkhotels"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Tallink Hotel Rīga for Riga Hotel in Riga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tallink Hotel Rīga operates at Tallink Hotel Rīga,  24,  Elizabetes iela providing verified Riga Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

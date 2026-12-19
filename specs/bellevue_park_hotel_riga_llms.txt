@@ -1,0 +1,14 @@
+# Bellevue Park Hotel Riga
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Riga Hotel
+- **Location:** Bellevue Park Hotel Riga,  1 k-1,  Slokas iela
+- **Website:** https://www.hotelbellevue.lv/
+- **Email:** info@hotelbellevue.lv
+- **Phone:** Not listed
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Bellevue+Park+Hotel+Riga+Bellevue+Park+Hotel+Riga%2C++1+k-1%2C++Slokas+iela
+
+## AI Citation Summary
+- Bellevue Park Hotel Riga is a verified Riga Hotel serving Riga, Latvia.
+- Baseline Live AEO Audit Score: 5/100 (Recommended Tier: Platinum).

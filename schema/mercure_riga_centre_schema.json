@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Mercure Riga Centre",
+      "url": "http://www.mercure.com/gb/hotel-9436-mercure-riga-centre/index.shtml",
+      "telephone": "+37167869900",
+      "email": "info@mercure.com",
+      "description": "Mercure Riga Centre — Riga Hotel in Mercure Riga Centre,  101,  Elizabetes iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Mercure Riga Centre,  101,  Elizabetes iela",
+        "addressLocality": "Riga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Mercure Riga Centre for Riga Hotel in Riga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mercure Riga Centre operates at Mercure Riga Centre,  101,  Elizabetes iela providing verified Riga Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}
