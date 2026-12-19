@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.vanadzinamaja.lv  
-**Audit Date:** 2026-12-19 00:05:38 UTC  
+**Audit Date:** 2026-12-19 05:35:15 UTC  
 **Live AEO Readiness Score:** **75 / 100**  
 **Recommended Package:** **Silver AEO Plan (€1290/month)**
 
