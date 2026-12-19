@@ -1,0 +1,37 @@
+{
+  "business": {
+    "name": "Hotel Kolonna Rēzekne",
+    "category": "Rezekne Hotel",
+    "city": "Rezekne",
+    "location": "Hotel Kolonna Rēzekne,  2,  Brīvības iela",
+    "website": "https://www.hotelkolonna.com/lv/rezekne/",
+    "osm_phone": "",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Rezekne Latvia')"
+  },
+  "audit": {
+    "url": "https://www.hotelkolonna.com/lv/rezekne/",
+    "domain": "hotelkolonna.com",
+    "audited_at": "2026-12-19 00:05:18 UTC",
+    "http_status": 200,
+    "response_ms": 1774,
+    "title": "Rezekne Info &#8211; KOLONNA Hotels Group.",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "reservationrezekne@kolonna.com",
+    "phone": "+371 64607820",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Hotel+Kolonna+R%C4%93zekne+Hotel+Kolonna+R%C4%93zekne%2C++2%2C++Br%C4%ABv%C4%ABbas+iela",
+    "aeo_score": 55,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ]
+  }
+}

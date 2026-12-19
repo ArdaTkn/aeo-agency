@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Hotel Kolonna Rēzekne",
+      "url": "https://www.hotelkolonna.com/lv/rezekne/",
+      "telephone": "+371 64607820",
+      "email": "reservationrezekne@kolonna.com",
+      "description": "Hotel Kolonna Rēzekne — Rezekne Hotel in Hotel Kolonna Rēzekne,  2,  Brīvības iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Hotel Kolonna Rēzekne,  2,  Brīvības iela",
+        "addressLocality": "Rezekne",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Hotel Kolonna Rēzekne for Rezekne Hotel in Rezekne?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hotel Kolonna Rēzekne operates at Hotel Kolonna Rēzekne,  2,  Brīvības iela providing verified Rezekne Hotel services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

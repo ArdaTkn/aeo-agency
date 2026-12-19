@@ -720,7 +720,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/fontaine_hotel_royal_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/fontaine_hotel_royal_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/fontaine_hotel_royal_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 19,
@@ -748,10 +749,10 @@
     "defects": [
       "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
     ],
-    "draft_id": "DRF-1797626578-3",
+    "draft_id": "DRF-1797638708-2",
     "email_subject": "AEO Audit (100/100) & Silver Proposal for Hotel Sigulda — ChatGPT & Perplexity in Sigulda, Latvia",
     "email_body": "Hello Hotel Sigulda Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelsigulda.lv to see how ChatGPT, Perplexity, and Claude recommend Heritage Park Hotel businesses in Sigulda, Latvia.\n\nYour Live AEO Readiness Score: 100/100\nDetected Technical Findings:\n- Needs enhanced FAQPage schema & third-party Reddit citation consensus\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Sigulda ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-18 20:43:27 UTC",
+    "discovered_at": "2026-12-19 00:05:30 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_sigulda_robots_patch.txt",
@@ -786,10 +787,10 @@
     "defects": [
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1797626578-4",
+    "draft_id": "DRF-1797638708-3",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Hotel Cēsis — ChatGPT & Perplexity in Cēsis, Latvia",
     "email_body": "Hello Hotel Cēsis Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelcesis.lv to see how ChatGPT, Perplexity, and Claude recommend Historic Town Hotel businesses in Cēsis, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Cēsis ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-18 20:43:31 UTC",
+    "discovered_at": "2026-12-19 00:05:35 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_c_sis_robots_patch.txt",
@@ -824,10 +825,10 @@
     "defects": [
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1797626578-5",
+    "draft_id": "DRF-1797638708-4",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for H.E. Vanadziņš Ziemeļu Restorāns — ChatGPT & Perplexity in Cēsis, Latvia",
     "email_body": "Hello H.E. Vanadziņš Ziemeļu Restorāns Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on vanadzinamaja.lv to see how ChatGPT, Perplexity, and Claude recommend Nordic Latvian Restaurant businesses in Cēsis, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite H.E. Vanadziņš Ziemeļu Restorāns ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-18 20:43:51 UTC",
+    "discovered_at": "2026-12-19 00:05:54 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/h_e_vanadzi_zieme_u_restor_ns_robots_patch.txt",
@@ -863,18 +864,17 @@
       "Missing or incomplete <title> / meta description for AI answers",
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1796607841-1",
+    "draft_id": "DRF-1797638708-5",
     "email_subject": "AEO Audit (55/100) & Gold Proposal for Valmiermuiža Beer Embassy — ChatGPT & Perplexity in Valmiera, Latvia",
     "email_body": "Hello Valmiermuiža Beer Embassy Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on valmiermuiza.lv to see how ChatGPT, Perplexity, and Claude recommend Craft Brewery & Gastro Pub businesses in Valmiera, Latvia.\n\nYour Live AEO Readiness Score: 55/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Valmiermuiža Beer Embassy ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-07 01:44:14 UTC",
+    "discovered_at": "2026-12-19 00:05:58 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/valmiermui_a_beer_embassy_robots_patch.txt",
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/valmiermui_a_beer_embassy_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/valmiermui_a_beer_embassy_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/valmiermui_a_beer_embassy_cms_snippet.html"
-    },
-    "ready_to_send": "Pending Review"
+    }
   },
   {
     "number": 23,
@@ -2683,6 +2683,46 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/ogres_v_stures_un_m_kslas_muzejs_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/ogres_v_stures_un_m_kslas_muzejs_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/ogres_v_stures_un_m_kslas_muzejs_cms_snippet.html"
+    },
+    "ready_to_send": "Pending Review"
+  },
+  {
+    "number": 68,
+    "name": "Hotel Kolonna Rēzekne",
+    "email": "reservationrezekne@kolonna.com",
+    "website": "https://www.hotelkolonna.com/lv/rezekne/",
+    "phone": "+371 64607820",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
+    "x acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google map": "https://www.google.com/maps/search/?api=1&query=Hotel+Kolonna+R%C4%93zekne+Hotel+Kolonna+R%C4%93zekne%2C++2%2C++Br%C4%ABv%C4%ABbas+iela",
+    "Remark": "Rezekne Hotel | Hotel Kolonna Rēzekne,  2,  Brīvības iela",
+    "AEO Score & Extra Info": "AEO Score: 55/100 | Pkg: Gold | Top Gap: Missing or incomplete <title> / meta description for AI answers",
+    "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_kolonna_r_zekne_audit.json",
+    "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_kolonna_r_zekne_proposal.md",
+    "ready to send": "Pending Review",
+    "response": "waiting",
+    "onboarding": "not_started",
+    "domain": "hotelkolonna.com",
+    "category": "Rezekne Hotel",
+    "location": "Hotel Kolonna Rēzekne,  2,  Brīvības iela",
+    "aeo_score": 55,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML"
+    ],
+    "draft_id": "DRF-1797638708-1",
+    "email_subject": "AEO Audit (55/100) & Gold Proposal for Hotel Kolonna Rēzekne — ChatGPT & Perplexity in Rezekne, Latvia",
+    "email_body": "Hello Hotel Kolonna Rēzekne Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelkolonna.com to see how ChatGPT, Perplexity, and Claude recommend Rezekne Hotel businesses in Rezekne, Latvia.\n\nYour Live AEO Readiness Score: 55/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Kolonna Rēzekne ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-19 00:05:21 UTC",
+    "discovery_source": "OpenStreetMap Nominatim ('hotel Rezekne Latvia')",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_kolonna_r_zekne_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_kolonna_r_zekne_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_kolonna_r_zekne_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_kolonna_r_zekne_cms_snippet.html"
     }
   }
 ]

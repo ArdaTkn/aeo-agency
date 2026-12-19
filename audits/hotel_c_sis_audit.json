@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.hotelcesis.lv",
     "domain": "hotelcesis.lv",
-    "audited_at": "2026-12-18 20:43:30 UTC",
+    "audited_at": "2026-12-19 00:05:34 UTC",
     "http_status": 200,
-    "response_ms": 488,
+    "response_ms": 418,
     "title": "HOTEL CĒSIS | Viesnīca Cēsīs | Cēsu pilsētas centrā",
     "has_meta_description": true,
     "has_json_ld": false,
