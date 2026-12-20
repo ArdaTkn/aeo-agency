@@ -1118,7 +1118,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/kalve_coffee_roastery_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/kalve_coffee_roastery_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/kalve_coffee_roastery_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 29,
@@ -1147,10 +1148,10 @@
       "Missing Schema.org JSON-LD microdata in HTML",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1797752085-3",
+    "draft_id": "DRF-1797775379-1",
     "email_subject": "AEO Audit (50/100) & Gold Proposal for LIDO Recreation Centre — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello LIDO Recreation Centre Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lido.lv to see how ChatGPT, Perplexity, and Claude recommend Latvian Traditional Dining businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 50/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite LIDO Recreation Centre ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-20 07:35:05 UTC",
+    "discovered_at": "2026-12-20 14:03:11 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lido_recreation_centre_robots_patch.txt",
@@ -1188,10 +1189,10 @@
       "Missing /llms.txt machine-readable knowledge file",
       "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
     ],
-    "draft_id": "DRF-1797752085-4",
+    "draft_id": "DRF-1797775379-2",
     "email_subject": "AEO Audit (30/100) & Gold Proposal for Barents Restaurant — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Barents Restaurant Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on barents.lv to see how ChatGPT, Perplexity, and Claude recommend Fine Dining & Seafood businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n- No robots.txt explicit Allow directive for GPTBot/PerplexityBot\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Barents Restaurant ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-20 07:35:08 UTC",
+    "discovered_at": "2026-12-20 14:03:16 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/barents_restaurant_robots_patch.txt",
@@ -1229,10 +1230,10 @@
       "Missing /llms.txt machine-readable knowledge file",
       "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
     ],
-    "draft_id": "DRF-1797752085-5",
+    "draft_id": "DRF-1797775379-3",
     "email_subject": "AEO Audit (30/100) & Gold Proposal for 3 Pavāru Restorāns — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello 3 Pavāru Restorāns Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on 3pavari.lv to see how ChatGPT, Perplexity, and Claude recommend Contemporary Latvian Cuisine businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n- No robots.txt explicit Allow directive for GPTBot/PerplexityBot\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite 3 Pavāru Restorāns ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-20 07:35:13 UTC",
+    "discovered_at": "2026-12-20 14:03:21 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/3_pav_ru_restor_ns_robots_patch.txt",
@@ -1267,18 +1268,17 @@
     "defects": [
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1796963697-2",
+    "draft_id": "DRF-1797775379-4",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for MÁDARA Organic Skincare — ChatGPT & Perplexity in Mārupe, Latvia",
     "email_body": "Hello MÁDARA Organic Skincare Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on madaracosmetics.com to see how ChatGPT, Perplexity, and Claude recommend Organic Cosmetics Brand businesses in Mārupe, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite MÁDARA Organic Skincare ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-11 04:35:14 UTC",
+    "discovered_at": "2026-12-20 14:03:25 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/m_dara_organic_skincare_robots_patch.txt",
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/m_dara_organic_skincare_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/m_dara_organic_skincare_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/m_dara_organic_skincare_cms_snippet.html"
-    },
-    "ready_to_send": "Pending Review"
+    }
   },
   {
     "number": 33,
@@ -1308,18 +1308,17 @@
       "Missing Schema.org JSON-LD microdata in HTML",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1797025290-4",
+    "draft_id": "DRF-1797775379-5",
     "email_subject": "AEO Audit (30/100) & Gold Proposal for STENDERS Bath & Body — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello STENDERS Bath & Body Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on stenders-cosmetics.com to see how ChatGPT, Perplexity, and Claude recommend Natural Cosmetics Retail businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite STENDERS Bath & Body ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-11 21:41:55 UTC",
+    "discovered_at": "2026-12-20 14:03:30 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/stenders_bath_body_robots_patch.txt",
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/stenders_bath_body_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/stenders_bath_body_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/stenders_bath_body_cms_snippet.html"
-    },
-    "ready_to_send": "Pending Review"
+    }
   },
   {
     "number": 34,
@@ -3283,6 +3282,7 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/m_ku_riga_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/m_ku_riga_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/m_ku_riga_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   }
 ]
