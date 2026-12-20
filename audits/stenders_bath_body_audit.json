@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.stenders-cosmetics.com",
     "domain": "stenders-cosmetics.com",
-    "audited_at": "2026-12-20 14:03:28 UTC",
+    "audited_at": "2026-12-20 18:42:41 UTC",
     "http_status": 200,
-    "response_ms": 911,
+    "response_ms": 562,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,

@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.barents.lv  
-**Audit Date:** 2026-12-20 14:03:14 UTC  
+**Audit Date:** 2026-12-20 18:42:28 UTC  
 **Live AEO Readiness Score:** **30 / 100**  
 **Recommended Package:** **Gold AEO Plan (€2490/month)**
 
