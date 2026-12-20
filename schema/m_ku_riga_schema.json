@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Möku Riga",
+      "url": "https://moku.ee/",
+      "telephone": "27728113",
+      "email": "info@moku.ee",
+      "description": "Möku Riga — Riga Bar in Möku Riga,  35,  Skolas iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Möku Riga,  35,  Skolas iela",
+        "addressLocality": "Riga",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "http://facebook.com/mokubaar",
+        "https://www.instagram.com/moku_bar"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Möku Riga for Riga Bar in Riga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Möku Riga operates at Möku Riga,  35,  Skolas iela providing verified Riga Bar services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Möku Riga",
+    "category": "Riga Bar",
+    "city": "Riga",
+    "location": "Möku Riga,  35,  Skolas iela",
+    "website": "https://moku.ee/",
+    "osm_phone": "27728113",
+    "discovery_source": "OpenStreetMap Nominatim ('bar Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://moku.ee/",
+    "domain": "moku.ee",
+    "audited_at": "2026-12-20 07:34:55 UTC",
+    "http_status": 200,
+    "response_ms": 23,
+    "title": "Kõrtsiblogi -",
+    "has_meta_description": false,
+    "has_json_ld": true,
+    "has_llms_txt": true,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@moku.ee",
+    "phone": "27728113",
+    "fb_acc": "http://facebook.com/mokubaar",
+    "insta_acc": "https://www.instagram.com/moku_bar",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=M%C3%B6ku+Riga+M%C3%B6ku+Riga%2C++35%2C++Skolas+iela",
+    "aeo_score": 80,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers"
+    ]
+  }
+}
