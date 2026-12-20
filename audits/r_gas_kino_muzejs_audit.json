@@ -1,0 +1,41 @@
+{
+  "business": {
+    "name": "Rīgas Kino muzejs",
+    "category": "Riga Museum",
+    "city": "Riga",
+    "location": "Rīgas Kino muzejs,  58A,  Miera iela",
+    "website": "https://www.kinomuzejs.lv",
+    "osm_phone": "+371 29119544",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://www.kinomuzejs.lv",
+    "domain": "kinomuzejs.lv",
+    "audited_at": "2026-12-20 01:40:21 UTC",
+    "http_status": 403,
+    "response_ms": 212,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [
+      "gptbot",
+      "claudebot"
+    ],
+    "discovered_email": "info@kinomuzejs.lv",
+    "phone": "+371 29119544",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+Kino+muzejs+R%C4%ABgas+Kino+muzejs%2C++58A%2C++Miera+iela",
+    "aeo_score": 0,
+    "recommended_package": "Platinum",
+    "defects": [
+      "Homepage returned HTTP 403",
+      "Missing /llms.txt machine-readable knowledge file",
+      "robots.txt blocks AI crawlers: gptbot, claudebot"
+    ]
+  }
+}

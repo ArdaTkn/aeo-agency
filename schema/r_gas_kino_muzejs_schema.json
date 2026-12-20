@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Rīgas Kino muzejs",
+      "url": "https://www.kinomuzejs.lv",
+      "telephone": "+371 29119544",
+      "email": "info@kinomuzejs.lv",
+      "description": "Rīgas Kino muzejs — Riga Museum in Rīgas Kino muzejs,  58A,  Miera iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rīgas Kino muzejs,  58A,  Miera iela",
+        "addressLocality": "Riga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Rīgas Kino muzejs for Riga Museum in Riga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rīgas Kino muzejs operates at Rīgas Kino muzejs,  58A,  Miera iela providing verified Riga Museum services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

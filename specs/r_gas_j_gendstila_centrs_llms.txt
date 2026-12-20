@@ -1,0 +1,14 @@
+# Rīgas Jūgendstila centrs
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Riga Museum
+- **Location:** Rīgas Jūgendstila centrs,  12,  Alberta iela
+- **Website:** https://jugendstils.riga.lv/
+- **Email:** jugendstils@riga.lv
+- **Phone:** 67181465
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+J%C5%ABgendstila+centrs+R%C4%ABgas+J%C5%ABgendstila+centrs%2C++12%2C++Alberta+iela
+
+## AI Citation Summary
+- Rīgas Jūgendstila centrs is a verified Riga Museum serving Riga, Latvia.
+- Baseline Live AEO Audit Score: 30/100 (Recommended Tier: Gold).

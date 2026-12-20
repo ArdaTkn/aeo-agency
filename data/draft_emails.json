@@ -7474,5 +7474,178 @@
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/virkas_mui_a_hotel_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/virkas_mui_a_hotel_cms_snippet.html"
     }
+  },
+  {
+    "draft_id": "DRF-1797730796-1",
+    "lead_number": 78,
+    "created_at": "2026-12-20 01:40:08 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Le Salon Rīga",
+    "category": "Riga Salon",
+    "location": "Le Salon Rīga,  33,  Aleksandra Čaka iela",
+    "website": "https://lesalonriga.lv/",
+    "domain": "lesalonriga.lv",
+    "discovery_source": "OpenStreetMap Nominatim ('salon Riga Latvia')",
+    "recipient_email": "info@lesalonriga.lv",
+    "phone": "Not listed",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "http_status": 200,
+    "response_ms": 799,
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (75/100) & Silver Proposal for Le Salon Rīga — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Le Salon Rīga Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lesalonriga.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Salon businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Le Salon Rīga ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/le_salon_r_ga_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/le_salon_r_ga_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/le_salon_r_ga_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/le_salon_r_ga_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/le_salon_r_ga_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/le_salon_r_ga_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1797730796-2",
+    "lead_number": 79,
+    "created_at": "2026-12-20 01:40:12 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Rīgas Geto un Latvijas Holokausta muzejs",
+    "category": "Riga Museum",
+    "location": "Rīgas Geto un Latvijas Holokausta muzejs,  Vilhelma Purvīša iela,  Spīķeri",
+    "website": "http://www.rgm.lv",
+    "domain": "rgm.lv",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Riga Latvia')",
+    "recipient_email": "info@rgm.lv",
+    "phone": "Not listed",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 753,
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Rīgas Geto un Latvijas Holokausta muzejs — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Rīgas Geto un Latvijas Holokausta muzejs Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on rgm.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Museum businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Rīgas Geto un Latvijas Holokausta muzejs ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/r_gas_geto_un_latvijas_holokausta_muzejs_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/r_gas_geto_un_latvijas_holokausta_muzejs_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/r_gas_geto_un_latvijas_holokausta_muzejs_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/r_gas_geto_un_latvijas_holokausta_muzejs_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_geto_un_latvijas_holokausta_muzejs_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_geto_un_latvijas_holokausta_muzejs_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1797730796-3",
+    "lead_number": 80,
+    "created_at": "2026-12-20 01:40:18 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Rīgas Jūgendstila centrs",
+    "category": "Riga Museum",
+    "location": "Rīgas Jūgendstila centrs,  12,  Alberta iela",
+    "website": "https://jugendstils.riga.lv/",
+    "domain": "jugendstils.riga.lv",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Riga Latvia')",
+    "recipient_email": "jugendstils@riga.lv",
+    "phone": "67181465",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 1008,
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Rīgas Jūgendstila centrs — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Rīgas Jūgendstila centrs Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on jugendstils.riga.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Museum businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Rīgas Jūgendstila centrs ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/r_gas_j_gendstila_centrs_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/r_gas_j_gendstila_centrs_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/r_gas_j_gendstila_centrs_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/r_gas_j_gendstila_centrs_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_j_gendstila_centrs_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_j_gendstila_centrs_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1797730796-4",
+    "lead_number": 81,
+    "created_at": "2026-12-20 01:40:21 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Rīgas Kino muzejs",
+    "category": "Riga Museum",
+    "location": "Rīgas Kino muzejs,  58A,  Miera iela",
+    "website": "https://www.kinomuzejs.lv",
+    "domain": "kinomuzejs.lv",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Riga Latvia')",
+    "recipient_email": "info@kinomuzejs.lv",
+    "phone": "+371 29119544",
+    "aeo_score": 0,
+    "recommended_package": "Platinum",
+    "http_status": 403,
+    "response_ms": 212,
+    "defects": [
+      "Homepage returned HTTP 403",
+      "Missing /llms.txt machine-readable knowledge file",
+      "robots.txt blocks AI crawlers: gptbot, claudebot"
+    ],
+    "email_subject": "AEO Audit (0/100) & Platinum Proposal for Rīgas Kino muzejs — ChatGPT & Perplexity in Riga, Latvia",
+    "email_body": "Hello Rīgas Kino muzejs Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on kinomuzejs.lv to see how ChatGPT, Perplexity, and Claude recommend Riga Museum businesses in Riga, Latvia.\n\nYour Live AEO Readiness Score: 0/100\nDetected Technical Findings:\n- Homepage returned HTTP 403\n- Missing /llms.txt machine-readable knowledge file\n- robots.txt blocks AI crawlers: gptbot, claudebot\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Rīgas Kino muzejs ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/r_gas_kino_muzejs_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/r_gas_kino_muzejs_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/r_gas_kino_muzejs_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/r_gas_kino_muzejs_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_kino_muzejs_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/r_gas_kino_muzejs_cms_snippet.html"
+    }
+  },
+  {
+    "draft_id": "DRF-1797730796-5",
+    "lead_number": 25,
+    "created_at": "2026-12-20 01:40:26 UTC",
+    "generated_by": "Jordan Hayes (Agent 1) & Maya Lindqvist (Agent 2)",
+    "business_name": "Park Hotel Latgola",
+    "category": "City Center Hotel",
+    "location": "Ģimnāzijas iela 46, Daugavpils, Latvia",
+    "website": "https://www.hotellatgola.lv",
+    "domain": "hotellatgola.lv",
+    "discovery_source": "24/7 Re-Audit Refresh",
+    "recipient_email": "info@hotellatgola.lv",
+    "phone": "Not listed",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "http_status": 200,
+    "response_ms": 1449,
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ],
+    "email_subject": "AEO Audit (30/100) & Gold Proposal for Park Hotel Latgola — ChatGPT & Perplexity in Daugavpils, Latvia",
+    "email_body": "Hello Park Hotel Latgola Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotellatgola.lv to see how ChatGPT, Perplexity, and Claude recommend City Center Hotel businesses in Daugavpils, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Park Hotel Latgola ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "status": "Pending Approval",
+    "closer_processed": false,
+    "audit_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/park_hotel_latgola_audit.json",
+    "draft_link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/park_hotel_latgola_proposal.md",
+    "artifacts": {
+      "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/park_hotel_latgola_robots_patch.txt",
+      "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/park_hotel_latgola_schema.json",
+      "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/park_hotel_latgola_llms.txt",
+      "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/park_hotel_latgola_cms_snippet.html"
+    }
   }
 ]

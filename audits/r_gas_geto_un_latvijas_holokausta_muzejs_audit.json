@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Rīgas Geto un Latvijas Holokausta muzejs",
+    "category": "Riga Museum",
+    "city": "Riga",
+    "location": "Rīgas Geto un Latvijas Holokausta muzejs,  Vilhelma Purvīša iela,  Spīķeri",
+    "website": "http://www.rgm.lv",
+    "osm_phone": "",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Riga Latvia')"
+  },
+  "audit": {
+    "url": "http://www.rgm.lv",
+    "domain": "rgm.lv",
+    "audited_at": "2026-12-20 01:40:11 UTC",
+    "http_status": 200,
+    "response_ms": 753,
+    "title": "One moment, please...",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@rgm.lv",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+Geto+un+Latvijas+Holokausta+muzejs+R%C4%ABgas+Geto+un+Latvijas+Holokausta+muzejs%2C++Vilhelma+Purv%C4%AB%C5%A1a+iela%2C++Sp%C4%AB%C4%B7eri",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Le Salon Rīga",
+      "url": "https://lesalonriga.lv/",
+      "telephone": "Not listed",
+      "email": "info@lesalonriga.lv",
+      "description": "Le Salon Rīga — Riga Salon in Le Salon Rīga,  33,  Aleksandra Čaka iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Le Salon Rīga,  33,  Aleksandra Čaka iela",
+        "addressLocality": "Riga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Le Salon Rīga for Riga Salon in Riga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le Salon Rīga operates at Le Salon Rīga,  33,  Aleksandra Čaka iela providing verified Riga Salon services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

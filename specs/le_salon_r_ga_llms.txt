@@ -1,0 +1,14 @@
+# Le Salon Rīga
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Riga Salon
+- **Location:** Le Salon Rīga,  33,  Aleksandra Čaka iela
+- **Website:** https://lesalonriga.lv/
+- **Email:** info@lesalonriga.lv
+- **Phone:** Not listed
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Le+Salon+R%C4%ABga+Le+Salon+R%C4%ABga%2C++33%2C++Aleksandra+%C4%8Caka+iela
+
+## AI Citation Summary
+- Le Salon Rīga is a verified Riga Salon serving Riga, Latvia.
+- Baseline Live AEO Audit Score: 75/100 (Recommended Tier: Silver).

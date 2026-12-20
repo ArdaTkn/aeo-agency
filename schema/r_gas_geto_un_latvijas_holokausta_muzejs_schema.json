@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Rīgas Geto un Latvijas Holokausta muzejs",
+      "url": "http://www.rgm.lv",
+      "telephone": "Not listed",
+      "email": "info@rgm.lv",
+      "description": "Rīgas Geto un Latvijas Holokausta muzejs — Riga Museum in Rīgas Geto un Latvijas Holokausta muzejs,  Vilhelma Purvīša iela,  Spīķeri.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rīgas Geto un Latvijas Holokausta muzejs,  Vilhelma Purvīša iela,  Spīķeri",
+        "addressLocality": "Riga",
+        "addressCountry": "LV"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Rīgas Geto un Latvijas Holokausta muzejs for Riga Museum in Riga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rīgas Geto un Latvijas Holokausta muzejs operates at Rīgas Geto un Latvijas Holokausta muzejs,  Vilhelma Purvīša iela,  Spīķeri providing verified Riga Museum services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}

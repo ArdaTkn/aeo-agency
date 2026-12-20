@@ -1,0 +1,38 @@
+{
+  "business": {
+    "name": "Rīgas Jūgendstila centrs",
+    "category": "Riga Museum",
+    "city": "Riga",
+    "location": "Rīgas Jūgendstila centrs,  12,  Alberta iela",
+    "website": "https://jugendstils.riga.lv/",
+    "osm_phone": "67181465",
+    "discovery_source": "OpenStreetMap Nominatim ('museum Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://jugendstils.riga.lv/",
+    "domain": "jugendstils.riga.lv",
+    "audited_at": "2026-12-20 01:40:16 UTC",
+    "http_status": 200,
+    "response_ms": 1008,
+    "title": "Rīgas Jūgendstila Centrs",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "jugendstils@riga.lv",
+    "phone": "67181465",
+    "fb_acc": "https://www.facebook.com/RigaArtNouveau",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+J%C5%ABgendstila+centrs+R%C4%ABgas+J%C5%ABgendstila+centrs%2C++12%2C++Alberta+iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

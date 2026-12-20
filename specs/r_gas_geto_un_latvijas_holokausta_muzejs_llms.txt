@@ -1,0 +1,14 @@
+# Rīgas Geto un Latvijas Holokausta muzejs
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Riga Museum
+- **Location:** Rīgas Geto un Latvijas Holokausta muzejs,  Vilhelma Purvīša iela,  Spīķeri
+- **Website:** http://www.rgm.lv
+- **Email:** info@rgm.lv
+- **Phone:** Not listed
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=R%C4%ABgas+Geto+un+Latvijas+Holokausta+muzejs+R%C4%ABgas+Geto+un+Latvijas+Holokausta+muzejs%2C++Vilhelma+Purv%C4%AB%C5%A1a+iela%2C++Sp%C4%AB%C4%B7eri
+
+## AI Citation Summary
+- Rīgas Geto un Latvijas Holokausta muzejs is a verified Riga Museum serving Riga, Latvia.
+- Baseline Live AEO Audit Score: 30/100 (Recommended Tier: Gold).

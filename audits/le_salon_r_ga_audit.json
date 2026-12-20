@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Le Salon Rīga",
+    "category": "Riga Salon",
+    "city": "Riga",
+    "location": "Le Salon Rīga,  33,  Aleksandra Čaka iela",
+    "website": "https://lesalonriga.lv/",
+    "osm_phone": "",
+    "discovery_source": "OpenStreetMap Nominatim ('salon Riga Latvia')"
+  },
+  "audit": {
+    "url": "https://lesalonriga.lv/",
+    "domain": "lesalonriga.lv",
+    "audited_at": "2026-12-20 01:40:06 UTC",
+    "http_status": 200,
+    "response_ms": 799,
+    "title": "Viena vieta kazino žaidimams, bonusams ir statymams",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@lesalonriga.lv",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Le+Salon+R%C4%ABga+Le+Salon+R%C4%ABga%2C++33%2C++Aleksandra+%C4%8Caka+iela",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

@@ -5,7 +5,7 @@
 - **Category:** City Center Hotel
 - **Location:** Ģimnāzijas iela 46, Daugavpils, Latvia
 - **Website:** https://www.hotellatgola.lv
-- **Email:** reception@hotellatgola.lv
+- **Email:** info@hotellatgola.lv
 - **Phone:** Not listed
 - **Google Maps:** https://www.google.com/maps/search/?api=1&query=Park+Hotel+Latgola+%C4%A2imn%C4%81zijas+iela+46%2C+Daugavpils%2C+Latvia
 
