@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.madaracosmetics.com",
     "domain": "madaracosmetics.com",
-    "audited_at": "2026-12-20 22:06:41 UTC",
+    "audited_at": "2026-12-21 01:27:45 UTC",
     "http_status": 200,
-    "response_ms": 742,
+    "response_ms": 1002,
     "title": "Award-winning organic skincare and makeup | MÁDARA",
     "has_meta_description": true,
     "has_json_ld": false,
