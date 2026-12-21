@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.pullmanriga.lv  
-**Audit Date:** 2026-12-21 01:27:54 UTC  
+**Audit Date:** 2026-12-21 07:43:16 UTC  
 **Live AEO Readiness Score:** **75 / 100**  
 **Recommended Package:** **Silver AEO Plan (€1290/month)**
 
