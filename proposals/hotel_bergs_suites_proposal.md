@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.hotelbergs.lv  
-**Audit Date:** 2026-12-21 07:43:22 UTC  
+**Audit Date:** 2026-12-21 17:33:29 UTC  
 **Live AEO Readiness Score:** **100 / 100**  
 **Recommended Package:** **Silver AEO Plan (€1290/month)**
 
