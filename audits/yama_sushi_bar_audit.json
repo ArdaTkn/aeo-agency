@@ -1,0 +1,36 @@
+{
+  "business": {
+    "name": "Yama Sushi Bar",
+    "category": "Daugavpils Bar",
+    "city": "Daugavpils",
+    "location": "Yama Sushi Bar,  60,  Cietokšņa iela",
+    "website": "https://yamasushi.lv/",
+    "osm_phone": "+371 29 905 005",
+    "discovery_source": "OpenStreetMap Nominatim ('bar Daugavpils Latvia')"
+  },
+  "audit": {
+    "url": "https://yamasushi.lv/",
+    "domain": "yamasushi.lv",
+    "audited_at": "2026-12-22 20:40:19 UTC",
+    "http_status": 200,
+    "response_ms": 1755,
+    "title": "GAMMA restorāns - Japāņu un Eiropas virtuve - Suši piegāde Daugavpilī",
+    "has_meta_description": true,
+    "has_json_ld": true,
+    "has_llms_txt": false,
+    "robots_status": 200,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@gammarest.lv",
+    "phone": "+371 29 905 005",
+    "fb_acc": "https://www.facebook.com/GammaRestorans",
+    "insta_acc": "https://www.instagram.com/gammarest.lv",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Yama+Sushi+Bar+Yama+Sushi+Bar%2C++60%2C++Cietok%C5%A1%C5%86a+iela",
+    "aeo_score": 75,
+    "recommended_package": "Silver",
+    "defects": [
+      "Missing /llms.txt machine-readable knowledge file"
+    ]
+  }
+}

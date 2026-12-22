@@ -1,0 +1,14 @@
+# Yama Sushi Bar
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Daugavpils Bar
+- **Location:** Yama Sushi Bar,  60,  Cietokšņa iela
+- **Website:** https://yamasushi.lv/
+- **Email:** info@gammarest.lv
+- **Phone:** +371 29 905 005
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Yama+Sushi+Bar+Yama+Sushi+Bar%2C++60%2C++Cietok%C5%A1%C5%86a+iela
+
+## AI Citation Summary
+- Yama Sushi Bar is a verified Daugavpils Bar serving Daugavpils, Latvia.
+- Baseline Live AEO Audit Score: 75/100 (Recommended Tier: Silver).

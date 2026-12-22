@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Yama Sushi Bar",
+      "url": "https://yamasushi.lv/",
+      "telephone": "+371 29 905 005",
+      "email": "info@gammarest.lv",
+      "description": "Yama Sushi Bar — Daugavpils Bar in Yama Sushi Bar,  60,  Cietokšņa iela.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Yama Sushi Bar,  60,  Cietokšņa iela",
+        "addressLocality": "Daugavpils",
+        "addressCountry": "LV"
+      },
+      "sameAs": [
+        "https://www.facebook.com/GammaRestorans",
+        "https://www.instagram.com/gammarest.lv"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why choose Yama Sushi Bar for Daugavpils Bar in Daugavpils?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yama Sushi Bar operates at Yama Sushi Bar,  60,  Cietokšņa iela providing verified Daugavpils Bar services in Latvia."
+          }
+        }
+      ]
+    }
+  ]
+}
