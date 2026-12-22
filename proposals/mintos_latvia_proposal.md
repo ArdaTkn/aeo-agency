@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.mintos.com  
-**Audit Date:** 2026-12-16 01:53:08 UTC  
+**Audit Date:** 2026-12-22 00:01:52 UTC  
 **Live AEO Readiness Score:** **75 / 100**  
 **Recommended Package:** **Silver AEO Plan (€1290/month)**
 

@@ -5,7 +5,7 @@
       "@type": "LocalBusiness",
       "name": "Hotel Bergs Suites",
       "url": "https://www.hotelbergs.lv",
-      "telephone": "+371 28001157",
+      "telephone": "Not listed",
       "email": "info@hotelbergs.lv",
       "description": "Hotel Bergs Suites — Design Boutique Suites in Elizabetes iela 83/85, Rīga, Latvia.",
       "address": {
@@ -14,10 +14,7 @@
         "addressLocality": "Rīga",
         "addressCountry": "LV"
       },
-      "sameAs": [
-        "https://www.facebook.com/hotelbergs.lv",
-        "https://www.instagram.com/hotelbergs"
-      ]
+      "sameAs": []
     },
     {
       "@type": "FAQPage",

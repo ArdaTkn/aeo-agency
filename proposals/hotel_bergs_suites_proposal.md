@@ -2,22 +2,23 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.hotelbergs.lv  
-**Audit Date:** 2026-12-21 17:33:29 UTC  
-**Live AEO Readiness Score:** **100 / 100**  
-**Recommended Package:** **Silver AEO Plan (€1290/month)**
+**Audit Date:** 2026-12-22 00:01:16 UTC  
+**Live AEO Readiness Score:** **5 / 100**  
+**Recommended Package:** **Platinum AEO Plan (€4900/month)**
 
 ---
 
 ## 1. Executive Diagnostic Findings
 Our automated AEO crawler audited `hotelbergs.lv` across generative search readiness signals:
-- Needs enhanced FAQPage schema & third-party Reddit citation consensus
+- Homepage connection error (ConnectTimeout)
+- Missing /llms.txt machine-readable knowledge file
 
-## 2. Recommended Silver AEO Deliverables
-- 100 LLM prompt audits/mo, /llms.txt setup, LocalBusiness JSON-LD, monthly SoM report.
-- **Monthly AI Prompt Audits:** 100 queries across ChatGPT, Perplexity & Claude
-- **Structured Schemas Deployed:** 5 JSON-LD entity graphs/mo
-- **AEO Knowledge Assets:** 6 comparison tables, FAQs & `/llms.txt` updates/mo
-- **Authority Citations:** 4 Reddit / industry consensus placements/mo
+## 2. Recommended Platinum AEO Deliverables
+- Unlimited prompt suite + 24/7 Hallucination Guard, 30+ authority citations & comparison assets, live CMS webhook sync, dedicated Account Director.
+- **Monthly AI Prompt Audits:** 2000 queries across ChatGPT, Perplexity & Claude
+- **Structured Schemas Deployed:** 40 JSON-LD entity graphs/mo
+- **AEO Knowledge Assets:** 35 comparison tables, FAQs & `/llms.txt` updates/mo
+- **Authority Citations:** 30 Reddit / industry consensus placements/mo
 
 ## 3. Ready-to-Deploy Starter Assets Included
 We have already prepared starter `Schema.org JSON-LD`, `/llms.txt`, `robots.txt` AI patch, and a CMS `<head>` snippet for `Hotel Bergs Suites`.

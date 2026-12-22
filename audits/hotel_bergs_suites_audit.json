@@ -11,26 +11,27 @@
   "audit": {
     "url": "https://www.hotelbergs.lv",
     "domain": "hotelbergs.lv",
-    "audited_at": "2026-12-21 17:33:29 UTC",
-    "http_status": 200,
-    "response_ms": 3247,
-    "title": "Four-star hotel in Riga center | Hotel Bergs",
-    "has_meta_description": true,
-    "has_json_ld": true,
-    "has_llms_txt": true,
-    "robots_status": 200,
+    "audited_at": "2026-12-22 00:01:16 UTC",
+    "http_status": null,
+    "response_ms": null,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": null,
     "robots_blocks_ai": [],
     "discovered_email": "info@hotelbergs.lv",
-    "phone": "+371 28001157",
-    "fb_acc": "https://www.facebook.com/hotelbergs.lv",
-    "insta_acc": "https://www.instagram.com/hotelbergs",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
     "x_acc": "None detected",
     "reddit": "0 brand citations (AEO gap)",
     "google_map": "https://www.google.com/maps/search/?api=1&query=Hotel+Bergs+Suites+Elizabetes+iela+83%2F85%2C+R%C4%ABga%2C+Latvia",
-    "aeo_score": 100,
-    "recommended_package": "Silver",
+    "aeo_score": 5,
+    "recommended_package": "Platinum",
     "defects": [
-      "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
+      "Homepage connection error (ConnectTimeout)",
+      "Missing /llms.txt machine-readable knowledge file"
     ]
   }
 }

@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.giraffe360.com",
     "domain": "giraffe360.com",
-    "audited_at": "2026-12-21 17:33:50 UTC",
+    "audited_at": "2026-12-22 00:01:48 UTC",
     "http_status": 200,
-    "response_ms": 240,
+    "response_ms": 235,
     "title": "Home | Giraffe360",
     "has_meta_description": true,
     "has_json_ld": true,
