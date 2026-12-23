@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.thebotanistriga.com",
     "domain": "thebotanistriga.com",
-    "audited_at": "2026-12-23 01:00:12 UTC",
+    "audited_at": "2026-12-23 07:03:26 UTC",
     "http_status": 403,
-    "response_ms": 100,
+    "response_ms": 110,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,

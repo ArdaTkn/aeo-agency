@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.neiburgs.com  
-**Audit Date:** 2026-12-23 01:00:04 UTC  
+**Audit Date:** 2026-12-23 07:03:18 UTC  
 **Live AEO Readiness Score:** **50 / 100**  
 **Recommended Package:** **Gold AEO Plan (€2490/month)**
 
