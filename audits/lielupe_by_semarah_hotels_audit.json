@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://lielupe.semarahhotels.com",
     "domain": "lielupe.semarahhotels.com",
-    "audited_at": "2026-12-23 07:03:11 UTC",
+    "audited_at": "2026-12-23 15:02:50 UTC",
     "http_status": 200,
-    "response_ms": 811,
+    "response_ms": 1013,
     "title": "Viesnīca LIELUPE by Semarah hotels - SPA atpūta Jūrmalā",
     "has_meta_description": true,
     "has_json_ld": true,
