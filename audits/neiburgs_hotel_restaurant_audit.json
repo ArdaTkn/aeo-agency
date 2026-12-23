@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.neiburgs.com",
     "domain": "neiburgs.com",
-    "audited_at": "2026-12-23 15:02:57 UTC",
+    "audited_at": "2026-12-23 20:50:21 UTC",
     "http_status": 200,
-    "response_ms": 834,
+    "response_ms": 865,
     "title": "Hotel and restaurant Neiburgs - izsmalcināta pieredze pašā Vecrīgas sirdī - Hotel Neiburgs",
     "has_meta_description": true,
     "has_json_ld": false,

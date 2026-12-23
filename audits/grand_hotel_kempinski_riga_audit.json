@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.kempinski.com/en/riga/grand-hotel-kempinski-riga/",
     "domain": "kempinski.com",
-    "audited_at": "2026-12-17 23:45:39 UTC",
+    "audited_at": "2026-12-23 20:50:42 UTC",
     "http_status": 200,
-    "response_ms": 535,
+    "response_ms": 979,
     "title": "5 Star Luxury Hotel in Riga, Latvia | Grand Hotel Kempinski Riga",
     "has_meta_description": true,
     "has_json_ld": true,
