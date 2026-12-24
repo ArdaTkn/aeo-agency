@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.rixwell.com/orp",
     "domain": "rixwell.com",
-    "audited_at": "2026-12-24 07:41:12 UTC",
+    "audited_at": "2026-12-24 15:24:03 UTC",
     "http_status": 404,
-    "response_ms": 2004,
+    "response_ms": 1698,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,

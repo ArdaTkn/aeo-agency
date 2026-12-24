@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.hoteljurmala.com",
     "domain": "hoteljurmala.com",
-    "audited_at": "2026-12-24 07:41:31 UTC",
+    "audited_at": "2026-12-24 15:24:21 UTC",
     "http_status": 200,
-    "response_ms": 635,
+    "response_ms": 672,
     "title": "Jūrmala SPA Hotel | Jūrmala SPA Hotel",
     "has_meta_description": false,
     "has_json_ld": false,
