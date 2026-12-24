@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.balticbeach.lv",
     "domain": "balticbeach.lv",
-    "audited_at": "2026-12-24 15:24:15 UTC",
+    "audited_at": "2026-12-24 20:46:34 UTC",
     "http_status": 200,
-    "response_ms": 1349,
+    "response_ms": 1046,
     "title": "Baltic Beach Hotel &amp; SPA | 5* luksus viesnīca pie Baltijas jūras",
     "has_meta_description": true,
     "has_json_ld": false,
