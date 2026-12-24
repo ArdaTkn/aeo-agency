@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.balticbeach.lv  
-**Audit Date:** 2026-12-24 01:08:52 UTC  
+**Audit Date:** 2026-12-24 07:41:26 UTC  
 **Live AEO Readiness Score:** **50 / 100**  
 **Recommended Package:** **Gold AEO Plan (€2490/month)**
 

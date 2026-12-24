@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://duckrepublik.eu",
     "domain": "duckrepublik.eu",
-    "audited_at": "2026-12-24 01:08:33 UTC",
+    "audited_at": "2026-12-24 07:41:06 UTC",
     "http_status": 200,
-    "response_ms": 2034,
+    "response_ms": 755,
     "title": "Front Page - Duck Republik",
     "has_meta_description": false,
     "has_json_ld": true,

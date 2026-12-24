@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://duckrepublik.eu  
-**Audit Date:** 2026-12-24 01:08:33 UTC  
+**Audit Date:** 2026-12-24 07:41:06 UTC  
 **Live AEO Readiness Score:** **55 / 100**  
 **Recommended Package:** **Gold AEO Plan (€2490/month)**
 
