@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.fontaine.lv",
     "domain": "fontaine.lv",
-    "audited_at": "2026-12-25 15:27:22 UTC",
+    "audited_at": "2026-12-25 20:45:58 UTC",
     "http_status": 200,
-    "response_ms": 871,
+    "response_ms": 949,
     "title": "Fontaine Enterprises. Hotels, Restaurants, Rock Clubs",
     "has_meta_description": false,
     "has_json_ld": false,
