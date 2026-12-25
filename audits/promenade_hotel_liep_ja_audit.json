@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.promenadehotel.lv",
     "domain": "promenadehotel.lv",
-    "audited_at": "2026-12-25 01:03:38 UTC",
+    "audited_at": "2026-12-25 07:54:02 UTC",
     "http_status": 200,
-    "response_ms": 1150,
+    "response_ms": 692,
     "title": "Viesnīca – Promenade Hotel Liepaja",
     "has_meta_description": true,
     "has_json_ld": false,

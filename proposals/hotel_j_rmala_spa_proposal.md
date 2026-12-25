@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.hoteljurmala.com  
-**Audit Date:** 2026-12-25 01:03:34 UTC  
+**Audit Date:** 2026-12-25 07:53:58 UTC  
 **Live AEO Readiness Score:** **30 / 100**  
 **Recommended Package:** **Gold AEO Plan (€2490/month)**
 

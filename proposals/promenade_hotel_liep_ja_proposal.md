@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.promenadehotel.lv  
-**Audit Date:** 2026-12-25 01:03:38 UTC  
+**Audit Date:** 2026-12-25 07:54:02 UTC  
 **Live AEO Readiness Score:** **75 / 100**  
 **Recommended Package:** **Silver AEO Plan (€1290/month)**
 
