@@ -196,7 +196,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/grand_hotel_kempinski_riga_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/grand_hotel_kempinski_riga_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/grand_hotel_kempinski_riga_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 6,
@@ -467,10 +468,10 @@
       "Missing Schema.org JSON-LD microdata in HTML",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1798145179-3",
+    "draft_id": "DRF-1798160598-2",
     "email_subject": "AEO Audit (30/100) & Gold Proposal for Hotel Jūrmala SPA — ChatGPT & Perplexity in Jūrmala, Latvia",
     "email_body": "Hello Hotel Jūrmala SPA Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hoteljurmala.com to see how ChatGPT, Perplexity, and Claude recommend Resort & Wellness Spa businesses in Jūrmala, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Jūrmala SPA ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-24 20:46:40 UTC",
+    "discovered_at": "2026-12-25 01:03:35 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_j_rmala_spa_robots_patch.txt",
@@ -628,10 +629,10 @@
       "Missing /llms.txt machine-readable knowledge file",
       "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
     ],
-    "draft_id": "DRF-1798145179-2",
+    "draft_id": "DRF-1798160598-1",
     "email_subject": "AEO Audit (50/100) & Gold Proposal for Baltic Beach Hotel & SPA — ChatGPT & Perplexity in Jūrmala, Latvia",
     "email_body": "Hello Baltic Beach Hotel & SPA Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on balticbeach.lv to see how ChatGPT, Perplexity, and Claude recommend Luxury Beachfront Spa Hotel businesses in Jūrmala, Latvia.\n\nYour Live AEO Readiness Score: 50/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n- No robots.txt explicit Allow directive for GPTBot/PerplexityBot\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Baltic Beach Hotel & SPA ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-24 20:46:36 UTC",
+    "discovered_at": "2026-12-25 01:03:31 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/baltic_beach_hotel_spa_robots_patch.txt",
@@ -666,10 +667,10 @@
     "defects": [
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1798145179-4",
+    "draft_id": "DRF-1798160598-3",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Promenade Hotel Liepāja — ChatGPT & Perplexity in Liepāja, Latvia",
     "email_body": "Hello Promenade Hotel Liepāja Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on promenadehotel.lv to see how ChatGPT, Perplexity, and Claude recommend Boutique Harbor Hotel businesses in Liepāja, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Promenade Hotel Liepāja ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-24 20:46:45 UTC",
+    "discovered_at": "2026-12-25 01:03:41 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/promenade_hotel_liep_ja_robots_patch.txt",
@@ -706,10 +707,10 @@
       "Missing Schema.org JSON-LD microdata in HTML",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1798145179-5",
+    "draft_id": "DRF-1798160598-4",
     "email_subject": "AEO Audit (30/100) & Gold Proposal for Fontaine Hotel & Royal — ChatGPT & Perplexity in Liepāja, Latvia",
     "email_body": "Hello Fontaine Hotel & Royal Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on fontaine.lv to see how ChatGPT, Perplexity, and Claude recommend Boutique Hotel & Music Venue businesses in Liepāja, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Fontaine Hotel & Royal ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-24 20:46:49 UTC",
+    "discovered_at": "2026-12-25 01:03:46 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/fontaine_hotel_royal_robots_patch.txt",
@@ -744,18 +745,17 @@
     "defects": [
       "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
     ],
-    "draft_id": "DRF-1797638708-2",
+    "draft_id": "DRF-1798160598-5",
     "email_subject": "AEO Audit (100/100) & Silver Proposal for Hotel Sigulda — ChatGPT & Perplexity in Sigulda, Latvia",
     "email_body": "Hello Hotel Sigulda Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelsigulda.lv to see how ChatGPT, Perplexity, and Claude recommend Heritage Park Hotel businesses in Sigulda, Latvia.\n\nYour Live AEO Readiness Score: 100/100\nDetected Technical Findings:\n- Needs enhanced FAQPage schema & third-party Reddit citation consensus\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Sigulda ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-19 00:05:30 UTC",
+    "discovered_at": "2026-12-25 01:03:57 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_sigulda_robots_patch.txt",
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_sigulda_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_sigulda_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_sigulda_cms_snippet.html"
-    },
-    "ready_to_send": "Pending Review"
+    }
   },
   {
     "number": 20,
