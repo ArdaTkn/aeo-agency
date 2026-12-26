@@ -11,26 +11,28 @@
   "audit": {
     "url": "https://www.vanadzinamaja.lv",
     "domain": "vanadzinamaja.lv",
-    "audited_at": "2026-12-26 00:53:23 UTC",
-    "http_status": 200,
-    "response_ms": 9168,
-    "title": "Vanadziņa Restorāns &amp; Viesnīca Cēsīs",
-    "has_meta_description": true,
-    "has_json_ld": true,
+    "audited_at": "2026-12-26 06:57:53 UTC",
+    "http_status": 503,
+    "response_ms": 3268,
+    "title": "",
+    "has_meta_description": false,
+    "has_json_ld": false,
     "has_llms_txt": false,
-    "robots_status": 200,
+    "robots_status": 503,
     "robots_blocks_ai": [],
-    "discovered_email": "info@vanadzinarestorans.lv",
-    "phone": "+37124771771",
-    "fb_acc": "https://www.facebook.com/h.e.vanadzins",
-    "insta_acc": "https://www.instagram.com/h.e.vanadzins",
+    "discovered_email": "info@vanadzinamaja.lv",
+    "phone": "Not listed",
+    "fb_acc": "None detected",
+    "insta_acc": "None detected",
     "x_acc": "None detected",
     "reddit": "0 brand citations (AEO gap)",
     "google_map": "https://www.google.com/maps/search/?api=1&query=H.E.+Vanadzi%C5%86%C5%A1+Zieme%C4%BCu+Restor%C4%81ns+R%C4%ABgas+iela+15%2C+C%C4%93sis%2C+Latvia",
-    "aeo_score": 75,
-    "recommended_package": "Silver",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
     "defects": [
-      "Missing /llms.txt machine-readable knowledge file"
+      "Homepage returned HTTP 503",
+      "Missing /llms.txt machine-readable knowledge file",
+      "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
     ]
   }
 }

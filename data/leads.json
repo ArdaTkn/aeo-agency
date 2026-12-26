@@ -759,7 +759,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_sigulda_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_sigulda_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_sigulda_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 20,
@@ -787,10 +788,10 @@
     "defects": [
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1798246380-2",
+    "draft_id": "DRF-1798268261-1",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Hotel Cēsis — ChatGPT & Perplexity in Cēsis, Latvia",
     "email_body": "Hello Hotel Cēsis Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelcesis.lv to see how ChatGPT, Perplexity, and Claude recommend Historic Town Hotel businesses in Cēsis, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Cēsis ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-26 00:53:20 UTC",
+    "discovered_at": "2026-12-26 06:57:51 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_c_sis_robots_patch.txt",
@@ -802,16 +803,16 @@
   {
     "number": 21,
     "name": "H.E. Vanadziņš Ziemeļu Restorāns",
-    "email": "info@vanadzinarestorans.lv",
+    "email": "info@vanadzinamaja.lv",
     "website": "https://www.vanadzinamaja.lv",
-    "phone": "+37124771771",
-    "fb acc": "https://www.facebook.com/h.e.vanadzins",
-    "insta acc": "https://www.instagram.com/h.e.vanadzins",
+    "phone": "Not listed",
+    "fb acc": "None detected",
+    "insta acc": "None detected",
     "x acc": "None detected",
     "reddit": "0 brand citations (AEO gap)",
     "google map": "https://www.google.com/maps/search/?api=1&query=H.E.+Vanadzi%C5%86%C5%A1+Zieme%C4%BCu+Restor%C4%81ns+R%C4%ABgas+iela+15%2C+C%C4%93sis%2C+Latvia",
     "Remark": "Nordic Latvian Restaurant | Rīgas iela 15, Cēsis, Latvia",
-    "AEO Score & Extra Info": "AEO Score: 75/100 | Pkg: Silver | Top Gap: Missing /llms.txt machine-readable knowledge file",
+    "AEO Score & Extra Info": "AEO Score: 10/100 | Pkg: Platinum | Top Gap: Homepage returned HTTP 503",
     "report": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/h_e_vanadzi_zieme_u_restor_ns_audit.json",
     "proposal": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/h_e_vanadzi_zieme_u_restor_ns_proposal.md",
     "ready to send": "Pending Review",
@@ -820,15 +821,17 @@
     "domain": "vanadzinamaja.lv",
     "category": "Nordic Latvian Restaurant",
     "location": "Rīgas iela 15, Cēsis, Latvia",
-    "aeo_score": 75,
-    "recommended_package": "Silver",
+    "aeo_score": 10,
+    "recommended_package": "Platinum",
     "defects": [
-      "Missing /llms.txt machine-readable knowledge file"
+      "Homepage returned HTTP 503",
+      "Missing /llms.txt machine-readable knowledge file",
+      "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
     ],
-    "draft_id": "DRF-1798246380-3",
-    "email_subject": "AEO Audit (75/100) & Silver Proposal for H.E. Vanadziņš Ziemeļu Restorāns — ChatGPT & Perplexity in Cēsis, Latvia",
-    "email_body": "Hello H.E. Vanadziņš Ziemeļu Restorāns Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on vanadzinamaja.lv to see how ChatGPT, Perplexity, and Claude recommend Nordic Latvian Restaurant businesses in Cēsis, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite H.E. Vanadziņš Ziemeļu Restorāns ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-26 00:53:42 UTC",
+    "draft_id": "DRF-1798268261-2",
+    "email_subject": "AEO Audit (10/100) & Platinum Proposal for H.E. Vanadziņš Ziemeļu Restorāns — ChatGPT & Perplexity in Cēsis, Latvia",
+    "email_body": "Hello H.E. Vanadziņš Ziemeļu Restorāns Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on vanadzinamaja.lv to see how ChatGPT, Perplexity, and Claude recommend Nordic Latvian Restaurant businesses in Cēsis, Latvia.\n\nYour Live AEO Readiness Score: 10/100\nDetected Technical Findings:\n- Homepage returned HTTP 503\n- Missing /llms.txt machine-readable knowledge file\n- No robots.txt explicit Allow directive for GPTBot/PerplexityBot\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite H.E. Vanadziņš Ziemeļu Restorāns ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
+    "discovered_at": "2026-12-26 06:57:59 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/h_e_vanadzi_zieme_u_restor_ns_robots_patch.txt",
@@ -864,10 +867,10 @@
       "Missing or incomplete <title> / meta description for AI answers",
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1798246380-4",
+    "draft_id": "DRF-1798268261-3",
     "email_subject": "AEO Audit (55/100) & Gold Proposal for Valmiermuiža Beer Embassy — ChatGPT & Perplexity in Valmiera, Latvia",
     "email_body": "Hello Valmiermuiža Beer Embassy Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on valmiermuiza.lv to see how ChatGPT, Perplexity, and Claude recommend Craft Brewery & Gastro Pub businesses in Valmiera, Latvia.\n\nYour Live AEO Readiness Score: 55/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Valmiermuiža Beer Embassy ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-26 00:53:47 UTC",
+    "discovered_at": "2026-12-26 06:58:04 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/valmiermui_a_beer_embassy_robots_patch.txt",
@@ -904,10 +907,10 @@
       "Missing /llms.txt machine-readable knowledge file",
       "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
     ],
-    "draft_id": "DRF-1798246380-5",
+    "draft_id": "DRF-1798268261-4",
     "email_subject": "AEO Audit (10/100) & Platinum Proposal for Hotel Wolmar — ChatGPT & Perplexity in Valmiera, Latvia",
     "email_body": "Hello Hotel Wolmar Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on wolmar.lv to see how ChatGPT, Perplexity, and Claude recommend Boutique Business Hotel businesses in Valmiera, Latvia.\n\nYour Live AEO Readiness Score: 10/100\nDetected Technical Findings:\n- Homepage returned HTTP 403\n- Missing /llms.txt machine-readable knowledge file\n- No robots.txt explicit Allow directive for GPTBot/PerplexityBot\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Wolmar ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-26 00:53:52 UTC",
+    "discovered_at": "2026-12-26 06:58:09 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_wolmar_robots_patch.txt",
@@ -943,18 +946,17 @@
       "Homepage connection error (ConnectionError)",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1797720292-5",
+    "draft_id": "DRF-1798268261-5",
     "email_subject": "AEO Audit (5/100) & Platinum Proposal for Virkas Muiža Hotel — ChatGPT & Perplexity in Kuldīga, Latvia",
     "email_body": "Hello Virkas Muiža Hotel Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelvirka.lv to see how ChatGPT, Perplexity, and Claude recommend Historic Manor Hotel businesses in Kuldīga, Latvia.\n\nYour Live AEO Readiness Score: 5/100\nDetected Technical Findings:\n- Homepage connection error (ConnectionError)\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Virkas Muiža Hotel ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-19 22:45:33 UTC",
+    "discovered_at": "2026-12-26 06:58:12 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/virkas_mui_a_hotel_robots_patch.txt",
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/virkas_mui_a_hotel_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/virkas_mui_a_hotel_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/virkas_mui_a_hotel_cms_snippet.html"
-    },
-    "ready_to_send": "Pending Review"
+    }
   },
   {
     "number": 25,
