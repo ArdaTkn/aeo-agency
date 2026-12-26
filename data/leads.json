@@ -839,7 +839,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/h_e_vanadzi_zieme_u_restor_ns_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/h_e_vanadzi_zieme_u_restor_ns_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/h_e_vanadzi_zieme_u_restor_ns_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 22,
@@ -868,10 +869,10 @@
       "Missing or incomplete <title> / meta description for AI answers",
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1798293597-2",
+    "draft_id": "DRF-1798310706-1",
     "email_subject": "AEO Audit (55/100) & Gold Proposal for Valmiermuiža Beer Embassy — ChatGPT & Perplexity in Valmiera, Latvia",
     "email_body": "Hello Valmiermuiža Beer Embassy Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on valmiermuiza.lv to see how ChatGPT, Perplexity, and Claude recommend Craft Brewery & Gastro Pub businesses in Valmiera, Latvia.\n\nYour Live AEO Readiness Score: 55/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Valmiermuiža Beer Embassy ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-26 14:00:21 UTC",
+    "discovered_at": "2026-12-26 18:45:17 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/valmiermui_a_beer_embassy_robots_patch.txt",
@@ -908,10 +909,10 @@
       "Missing /llms.txt machine-readable knowledge file",
       "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
     ],
-    "draft_id": "DRF-1798293597-3",
+    "draft_id": "DRF-1798310706-2",
     "email_subject": "AEO Audit (10/100) & Platinum Proposal for Hotel Wolmar — ChatGPT & Perplexity in Valmiera, Latvia",
     "email_body": "Hello Hotel Wolmar Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on wolmar.lv to see how ChatGPT, Perplexity, and Claude recommend Boutique Business Hotel businesses in Valmiera, Latvia.\n\nYour Live AEO Readiness Score: 10/100\nDetected Technical Findings:\n- Homepage returned HTTP 403\n- Missing /llms.txt machine-readable knowledge file\n- No robots.txt explicit Allow directive for GPTBot/PerplexityBot\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Hotel Wolmar ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-26 14:00:27 UTC",
+    "discovered_at": "2026-12-26 18:45:24 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_wolmar_robots_patch.txt",
@@ -947,10 +948,10 @@
       "Homepage connection error (ConnectionError)",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1798293597-4",
+    "draft_id": "DRF-1798310706-3",
     "email_subject": "AEO Audit (5/100) & Platinum Proposal for Virkas Muiža Hotel — ChatGPT & Perplexity in Kuldīga, Latvia",
     "email_body": "Hello Virkas Muiža Hotel Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotelvirka.lv to see how ChatGPT, Perplexity, and Claude recommend Historic Manor Hotel businesses in Kuldīga, Latvia.\n\nYour Live AEO Readiness Score: 5/100\nDetected Technical Findings:\n- Homepage connection error (ConnectionError)\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Platinum AEO Proposal (€4900/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Virkas Muiža Hotel ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-26 14:00:32 UTC",
+    "discovered_at": "2026-12-26 18:45:29 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/virkas_mui_a_hotel_robots_patch.txt",
@@ -987,10 +988,10 @@
       "Missing Schema.org JSON-LD microdata in HTML",
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1798293597-5",
+    "draft_id": "DRF-1798310706-4",
     "email_subject": "AEO Audit (30/100) & Gold Proposal for Park Hotel Latgola — ChatGPT & Perplexity in Daugavpils, Latvia",
     "email_body": "Hello Park Hotel Latgola Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on hotellatgola.lv to see how ChatGPT, Perplexity, and Claude recommend City Center Hotel businesses in Daugavpils, Latvia.\n\nYour Live AEO Readiness Score: 30/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Park Hotel Latgola ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-26 14:00:42 UTC",
+    "discovered_at": "2026-12-26 18:45:40 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/park_hotel_latgola_robots_patch.txt",
@@ -1105,18 +1106,17 @@
     "defects": [
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1797752085-2",
+    "draft_id": "DRF-1798310706-5",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Kalve Coffee Roastery — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Kalve Coffee Roastery Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on kalvecoffee.com to see how ChatGPT, Perplexity, and Claude recommend Specialty Coffee Roaster businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Kalve Coffee Roastery ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-20 07:35:00 UTC",
+    "discovered_at": "2026-12-26 18:45:44 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/kalve_coffee_roastery_robots_patch.txt",
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/kalve_coffee_roastery_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/kalve_coffee_roastery_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/kalve_coffee_roastery_cms_snippet.html"
-    },
-    "ready_to_send": "Pending Review"
+    }
   },
   {
     "number": 29,

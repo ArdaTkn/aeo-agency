@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.hotelvirka.lv  
-**Audit Date:** 2026-12-26 14:00:31 UTC  
+**Audit Date:** 2026-12-26 18:45:28 UTC  
 **Live AEO Readiness Score:** **5 / 100**  
 **Recommended Package:** **Platinum AEO Plan (€4900/month)**
 
