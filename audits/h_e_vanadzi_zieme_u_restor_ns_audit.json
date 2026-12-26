@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.vanadzinamaja.lv",
     "domain": "vanadzinamaja.lv",
-    "audited_at": "2026-12-26 06:57:53 UTC",
+    "audited_at": "2026-12-26 14:00:07 UTC",
     "http_status": 503,
-    "response_ms": 3268,
+    "response_ms": 4433,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,
