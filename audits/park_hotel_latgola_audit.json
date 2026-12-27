@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.hotellatgola.lv",
     "domain": "hotellatgola.lv",
-    "audited_at": "2026-12-27 02:14:26 UTC",
+    "audited_at": "2026-12-27 09:11:30 UTC",
     "http_status": 200,
-    "response_ms": 2662,
+    "response_ms": 3595,
     "title": "Park Hotel Latgola",
     "has_meta_description": false,
     "has_json_ld": false,
