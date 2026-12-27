@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.barents.lv",
     "domain": "barents.lv",
-    "audited_at": "2026-12-20 18:42:28 UTC",
+    "audited_at": "2026-12-27 02:14:42 UTC",
     "http_status": 200,
-    "response_ms": 609,
+    "response_ms": 683,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,
