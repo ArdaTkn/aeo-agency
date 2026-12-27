@@ -2,7 +2,7 @@
 
 **Prepared by:** Maya Lindqvist (Lead Closer) & Chloe Martin (AEO Creative Director)  
 **Target Website:** https://www.lido.lv  
-**Audit Date:** 2026-12-27 09:11:43 UTC  
+**Audit Date:** 2026-12-27 16:28:14 UTC  
 **Live AEO Readiness Score:** **50 / 100**  
 **Recommended Package:** **Gold AEO Plan (€2490/month)**
 
