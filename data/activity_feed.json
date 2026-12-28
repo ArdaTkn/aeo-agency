@@ -1,82 +1,5 @@
 [
   {
-    "timestamp": "2026-12-24 20:46:43 UTC",
-    "agent": "Jordan Hayes (Lead Gen)",
-    "department": "Sales",
-    "action": "Added Lead #12/1000: Hotel Jūrmala SPA (Score 30/100, Gold tier).",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_j_rmala_spa_audit.json"
-  },
-  {
-    "timestamp": "2026-12-24 20:46:43 UTC",
-    "agent": "Chloe Martin & Alex Rivera",
-    "department": "Creative & Production",
-    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Hotel Jūrmala SPA.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_j_rmala_spa_proposal.md"
-  },
-  {
-    "timestamp": "2026-12-24 20:46:47 UTC",
-    "agent": "Jordan Hayes (Lead Gen)",
-    "department": "Sales",
-    "action": "Added Lead #17/1000: Promenade Hotel Liepāja (Score 75/100, Silver tier).",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/promenade_hotel_liep_ja_audit.json"
-  },
-  {
-    "timestamp": "2026-12-24 20:46:47 UTC",
-    "agent": "Chloe Martin & Alex Rivera",
-    "department": "Creative & Production",
-    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for Promenade Hotel Liepāja.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/promenade_hotel_liep_ja_proposal.md"
-  },
-  {
-    "timestamp": "2026-12-24 20:46:52 UTC",
-    "agent": "Jordan Hayes (Lead Gen)",
-    "department": "Sales",
-    "action": "Added Lead #18/1000: Fontaine Hotel & Royal (Score 30/100, Gold tier).",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/fontaine_hotel_royal_audit.json"
-  },
-  {
-    "timestamp": "2026-12-24 20:46:52 UTC",
-    "agent": "Chloe Martin & Alex Rivera",
-    "department": "Creative & Production",
-    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Fontaine Hotel & Royal.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/fontaine_hotel_royal_proposal.md"
-  },
-  {
-    "timestamp": "2026-12-24 20:46:56 UTC",
-    "agent": "Sarah Jenkins (PM)",
-    "department": "Management",
-    "action": "Cycle #64 synced (83/1000 Latvia leads, 320 proposals pending Boss review).",
-    "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
-  },
-  {
-    "timestamp": "2026-12-25 01:03:34 UTC",
-    "agent": "Jordan Hayes (Lead Gen)",
-    "department": "Sales",
-    "action": "Added Lead #16/1000: Baltic Beach Hotel & SPA (Score 50/100, Gold tier).",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/baltic_beach_hotel_spa_audit.json"
-  },
-  {
-    "timestamp": "2026-12-25 01:03:34 UTC",
-    "agent": "Chloe Martin & Alex Rivera",
-    "department": "Creative & Production",
-    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Baltic Beach Hotel & SPA.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/baltic_beach_hotel_spa_proposal.md"
-  },
-  {
-    "timestamp": "2026-12-25 01:03:38 UTC",
-    "agent": "Jordan Hayes (Lead Gen)",
-    "department": "Sales",
-    "action": "Added Lead #12/1000: Hotel Jūrmala SPA (Score 30/100, Gold tier).",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/hotel_j_rmala_spa_audit.json"
-  },
-  {
-    "timestamp": "2026-12-25 01:03:38 UTC",
-    "agent": "Chloe Martin & Alex Rivera",
-    "department": "Creative & Production",
-    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Hotel Jūrmala SPA.",
-    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/hotel_j_rmala_spa_proposal.md"
-  },
-  {
     "timestamp": "2026-12-25 01:03:44 UTC",
     "agent": "Jordan Hayes (Lead Gen)",
     "department": "Sales",
@@ -1047,6 +970,83 @@
     "agent": "Sarah Jenkins (PM)",
     "department": "Management",
     "action": "Cycle #77 synced (83/1000 Latvia leads, 385 proposals pending Boss review).",
+    "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
+  },
+  {
+    "timestamp": "2026-12-28 00:33:38 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #30/1000: Barents Restaurant (Score 30/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/barents_restaurant_audit.json"
+  },
+  {
+    "timestamp": "2026-12-28 00:33:38 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for Barents Restaurant.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/barents_restaurant_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-28 00:33:41 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #31/1000: 3 Pavāru Restorāns (Score 30/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/3_pav_ru_restor_ns_audit.json"
+  },
+  {
+    "timestamp": "2026-12-28 00:33:41 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for 3 Pavāru Restorāns.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/3_pav_ru_restor_ns_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-28 00:33:45 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #32/1000: MÁDARA Organic Skincare (Score 75/100, Silver tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/m_dara_organic_skincare_audit.json"
+  },
+  {
+    "timestamp": "2026-12-28 00:33:45 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Silver proposal for MÁDARA Organic Skincare.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/m_dara_organic_skincare_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-28 00:33:49 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #33/1000: STENDERS Bath & Body (Score 30/100, Gold tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/stenders_bath_body_audit.json"
+  },
+  {
+    "timestamp": "2026-12-28 00:33:49 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Gold proposal for STENDERS Bath & Body.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/stenders_bath_body_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-28 00:33:54 UTC",
+    "agent": "Jordan Hayes (Lead Gen)",
+    "department": "Sales",
+    "action": "Added Lead #34/1000: Pullman Riga Old Town (Score 10/100, Platinum tier).",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/pullman_riga_old_town_audit.json"
+  },
+  {
+    "timestamp": "2026-12-28 00:33:54 UTC",
+    "agent": "Chloe Martin & Alex Rivera",
+    "department": "Creative & Production",
+    "action": "Produced /llms.txt, JSON-LD schema, robots patch & Platinum proposal for Pullman Riga Old Town.",
+    "link": "https://github.com/ArdaTkn/aeo-agency/blob/main/proposals/pullman_riga_old_town_proposal.md"
+  },
+  {
+    "timestamp": "2026-12-28 00:33:57 UTC",
+    "agent": "Sarah Jenkins (PM)",
+    "department": "Management",
+    "action": "Cycle #78 synced (83/1000 Latvia leads, 390 proposals pending Boss review).",
     "link": "https://docs.google.com/spreadsheets/d/1gg-cqQ1Fctq1Cmq1PFBdkBdMntjxho6NtMOg9IJhk2E/edit?usp=sharing"
   }
 ]
