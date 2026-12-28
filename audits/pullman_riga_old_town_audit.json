@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.pullmanriga.lv",
     "domain": "pullmanriga.lv",
-    "audited_at": "2026-12-28 07:42:11 UTC",
+    "audited_at": "2026-12-28 18:31:33 UTC",
     "http_status": 405,
-    "response_ms": 1052,
+    "response_ms": 868,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,

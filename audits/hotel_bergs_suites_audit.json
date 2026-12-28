@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.hotelbergs.lv",
     "domain": "hotelbergs.lv",
-    "audited_at": "2026-12-28 07:42:16 UTC",
+    "audited_at": "2026-12-28 18:31:38 UTC",
     "http_status": 200,
-    "response_ms": 2559,
+    "response_ms": 4252,
     "title": "Four-star hotel in Riga center | Hotel Bergs",
     "has_meta_description": true,
     "has_json_ld": true,
