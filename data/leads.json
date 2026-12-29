@@ -1404,7 +1404,8 @@
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/hotel_bergs_suites_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_bergs_suites_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/hotel_bergs_suites_cms_snippet.html"
-    }
+    },
+    "ready_to_send": "Pending Review"
   },
   {
     "number": 36,
@@ -1513,10 +1514,10 @@
       "Missing or incomplete <title> / meta description for AI answers",
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1798566124-2",
+    "draft_id": "DRF-1798585394-1",
     "email_subject": "AEO Audit (55/100) & Gold Proposal for Lokalise Latvia — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Lokalise Latvia Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lokalise.com to see how ChatGPT, Perplexity, and Claude recommend B2B SaaS Localization Platform businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 55/100\nDetected Technical Findings:\n- Missing or incomplete <title> / meta description for AI answers\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Gold AEO Proposal (€2490/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Lokalise Latvia ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-29 17:42:24 UTC",
+    "discovered_at": "2026-12-29 23:03:25 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/lokalise_latvia_robots_patch.txt",
@@ -1551,10 +1552,10 @@
     "defects": [
       "Missing Schema.org JSON-LD microdata in HTML"
     ],
-    "draft_id": "DRF-1798566124-3",
+    "draft_id": "DRF-1798585394-2",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Printful Latvia — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Printful Latvia Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on printful.com to see how ChatGPT, Perplexity, and Claude recommend Print-on-Demand & Fulfillment businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing Schema.org JSON-LD microdata in HTML\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Printful Latvia ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-29 17:42:29 UTC",
+    "discovered_at": "2026-12-29 23:03:29 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/printful_latvia_robots_patch.txt",
@@ -1589,10 +1590,10 @@
     "defects": [
       "Needs enhanced FAQPage schema & third-party Reddit citation consensus"
     ],
-    "draft_id": "DRF-1798566124-4",
+    "draft_id": "DRF-1798585394-3",
     "email_subject": "AEO Audit (100/100) & Silver Proposal for Giraffe360 — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Giraffe360 Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on giraffe360.com to see how ChatGPT, Perplexity, and Claude recommend PropTech Camera & SaaS businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 100/100\nDetected Technical Findings:\n- Needs enhanced FAQPage schema & third-party Reddit citation consensus\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Giraffe360 ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-29 17:42:33 UTC",
+    "discovered_at": "2026-12-29 23:03:31 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/giraffe360_robots_patch.txt",
@@ -1627,10 +1628,10 @@
     "defects": [
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1798566124-5",
+    "draft_id": "DRF-1798585394-4",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Mintos Latvia — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Mintos Latvia Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on mintos.com to see how ChatGPT, Perplexity, and Claude recommend FinTech Investment Platform businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Mintos Latvia ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-29 17:42:37 UTC",
+    "discovered_at": "2026-12-29 23:03:35 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/mintos_latvia_robots_patch.txt",
@@ -1665,18 +1666,17 @@
     "defects": [
       "Missing /llms.txt machine-readable knowledge file"
     ],
-    "draft_id": "DRF-1798009375-1",
+    "draft_id": "DRF-1798585394-5",
     "email_subject": "AEO Audit (75/100) & Silver Proposal for Dr. Mauriņa Lāzermedicīnas Klīnika — ChatGPT & Perplexity in Rīga, Latvia",
     "email_body": "Hello Dr. Mauriņa Lāzermedicīnas Klīnika Team,\n\nI am Jordan Hayes / Maya Lindqvist at AEO Vanguard Agency. We ran a live Answer Engine Optimization (AEO) audit on lazermedicinasklinika.lv to see how ChatGPT, Perplexity, and Claude recommend Specialized Medical Clinic businesses in Rīga, Latvia.\n\nYour Live AEO Readiness Score: 75/100\nDetected Technical Findings:\n- Missing /llms.txt machine-readable knowledge file\n\nWe already drafted a tailored Silver AEO Proposal (€1290/mo) and generated your starter LocalBusiness JSON-LD schema + /llms.txt files so AI assistants cite Dr. Mauriņa Lāzermedicīnas Klīnika ahead of local competitors.\n\nWould you like us to activate your Client Portal and send over the ready-to-deploy schema package?\n\nBest regards,\nMaya Lindqvist — AEO Lead Closer\nJordan Hayes — AEO Lead Generator\nAEO Vanguard Agency",
-    "discovered_at": "2026-12-23 07:03:08 UTC",
+    "discovered_at": "2026-12-29 23:03:40 UTC",
     "discovery_source": "24/7 Re-Audit Refresh",
     "artifacts": {
       "robots_patch": "https://github.com/ArdaTkn/aeo-agency/blob/main/audits/dr_mauri_a_l_zermedic_nas_kl_nika_robots_patch.txt",
       "schema_json": "https://github.com/ArdaTkn/aeo-agency/blob/main/schema/dr_mauri_a_l_zermedic_nas_kl_nika_schema.json",
       "llms_txt": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/dr_mauri_a_l_zermedic_nas_kl_nika_llms.txt",
       "cms_snippet": "https://github.com/ArdaTkn/aeo-agency/blob/main/specs/dr_mauri_a_l_zermedic_nas_kl_nika_cms_snippet.html"
-    },
-    "ready_to_send": "Pending Review"
+    }
   },
   {
     "number": 43,

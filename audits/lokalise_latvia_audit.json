@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.lokalise.com",
     "domain": "lokalise.com",
-    "audited_at": "2026-12-29 17:42:23 UTC",
+    "audited_at": "2026-12-29 23:03:23 UTC",
     "http_status": 200,
-    "response_ms": 579,
+    "response_ms": 424,
     "title": "",
     "has_meta_description": false,
     "has_json_ld": false,
