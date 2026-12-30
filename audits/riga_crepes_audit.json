@@ -1,0 +1,39 @@
+{
+  "business": {
+    "name": "Riga Crepes",
+    "category": "Riga Cafe",
+    "city": "Riga",
+    "location": "Riga Crepes,  60,  Pērnavas iela",
+    "website": "http://rigacrepes.lv/",
+    "osm_phone": "",
+    "discovery_source": "OpenStreetMap Nominatim ('cafe Riga Latvia')"
+  },
+  "audit": {
+    "url": "http://rigacrepes.lv/",
+    "domain": "rigacrepes.lv",
+    "audited_at": "2026-12-30 11:31:56 UTC",
+    "http_status": 200,
+    "response_ms": 2121,
+    "title": "Riga Crepes &#8211; Labākā vieta Rīgā",
+    "has_meta_description": false,
+    "has_json_ld": false,
+    "has_llms_txt": false,
+    "robots_status": 404,
+    "robots_blocks_ai": [],
+    "discovered_email": "info@rigacrepes.lv",
+    "phone": "Not listed",
+    "fb_acc": "https://www.facebook.com/RigaCrepes",
+    "insta_acc": "http://www.instagram.com/riga_crepes",
+    "x_acc": "None detected",
+    "reddit": "0 brand citations (AEO gap)",
+    "google_map": "https://www.google.com/maps/search/?api=1&query=Riga+Crepes+Riga+Crepes%2C++60%2C++P%C4%93rnavas+iela",
+    "aeo_score": 30,
+    "recommended_package": "Gold",
+    "defects": [
+      "Missing or incomplete <title> / meta description for AI answers",
+      "Missing Schema.org JSON-LD microdata in HTML",
+      "Missing /llms.txt machine-readable knowledge file",
+      "No robots.txt explicit Allow directive for GPTBot/PerplexityBot"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+# Hilton Garden Inn Riga Old Town
+
+> Official AEO entity specification authored by Chloe Martin (Agent 6: AEO Copywriter).
+
+- **Category:** Riga Hotel
+- **Location:** Hilton Garden Inn Riga Old Town,  25,  Grēcinieku iela
+- **Website:** https://www.hilton.com/en/hotels/rixrlgi-hilton-garden-inn-riga-old-town/
+- **Email:** info@hilton.com
+- **Phone:** +371 67108008
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Hilton+Garden+Inn+Riga+Old+Town+Hilton+Garden+Inn+Riga+Old+Town%2C++25%2C++Gr%C4%93cinieku+iela
+
+## AI Citation Summary
+- Hilton Garden Inn Riga Old Town is a verified Riga Hotel serving Riga, Latvia.
+- Baseline Live AEO Audit Score: 10/100 (Recommended Tier: Platinum).
