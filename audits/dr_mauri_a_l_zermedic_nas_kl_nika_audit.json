@@ -11,9 +11,9 @@
   "audit": {
     "url": "https://www.lazermedicinasklinika.lv",
     "domain": "lazermedicinasklinika.lv",
-    "audited_at": "2026-12-29 23:03:38 UTC",
+    "audited_at": "2026-12-30 03:38:10 UTC",
     "http_status": 200,
-    "response_ms": 931,
+    "response_ms": 1481,
     "title": "Zinātnē un pieredzē balstīta ārstēšana - Dr. Mauriņa klīnika",
     "has_meta_description": true,
     "has_json_ld": true,
