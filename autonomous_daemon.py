@@ -767,7 +767,7 @@ def append_activity(feed: list, agent: str, dept: str, action: str, link: str = 
     return feed[-150:]
 
 
-def run_autonomous_cycle(max_new_leads: int = 1, send_email_notify: bool = True) -> dict:
+def run_autonomous_cycle(max_new_leads: int = 1, send_email_notify: bool = False) -> dict:
     """Executes one complete 24/7 cycle across all 8 employees."""
     cycle_ts = int(time.time())
     state_path = DATA_DIR / "agency_state.json"
@@ -1066,5 +1066,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Run 24/7 Autonomous AEO Agency Cycle")
     parser.add_argument("--leads", type=int, default=1, help="Number of new Riga leads to discover & audit per cycle")
     parser.add_argument("--no-email", action="store_true", help="Disable email dispatch during dry/seed runs")
+    parser.add_argument("--send-email", action="store_true", help="Explicitly enable executive email notification")
     args = parser.parse_args()
-    run_autonomous_cycle(max_new_leads=args.leads, send_email_notify=not args.no_email)
+    run_autonomous_cycle(max_new_leads=args.leads, send_email_notify=bool(args.send_email and not args.no_email))

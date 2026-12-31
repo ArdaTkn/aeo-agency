@@ -579,7 +579,7 @@ if st.session_state.portal_role == "boss":
                 st.caption(f"📅 {today_lbl} · Cycle #{s.get('cycle_count', 0)}")
                 if st.button("⚡ Run Live Cycle →", type="primary", use_container_width=True):
                     with st.spinner("Agent 1 discovering Latvia businesses & running live HTTP AEO audits..."):
-                        res = run_autonomous_cycle(max_new_leads=2, send_email_notify=True)
+                        res = run_autonomous_cycle(max_new_leads=2, send_email_notify=False)
                         st.session_state.session_cycle_override = res
                         st.cache_data.clear()
                     st.rerun()
